@@ -620,6 +620,78 @@ const BUILDING_EN = {
     summary: "Historic red-brick Cheil Industries mill buildings reborn as a lively civic and creative park.",
     description: "Preserving industrial heritage dormitories and factories alongside expansive lawns and modern cultural pavilions in central Daegu.",
     highlight: "Enjoy the contrast between vintage red-brick halls, open lawns, and crisp modern pavilions."
+  },
+  "kiswire-center": {
+    name: "Kiswire Center (F1963)",
+    architect: "Cho Byung-soo (BCHO Architects)",
+    address: "20 Gurak-ro 123beon-gil, Suyeong-gu, Busan",
+    summary: "A daring steel-and-wire structure hovering over bamboo groves next to Busan's F1963 cultural complex.",
+    description: "Celebrating Kiswire's steel-cable engineering by suspending the roof for column-free interior spans harmoniously integrated into nature.",
+    highlight: "Admire the taut steel cables suspending the gallery mass above serene bamboo gardens."
+  },
+  "namyang-cathedral": {
+    name: "Namyang Shrine Cathedral",
+    architect: "Mario Botta · Basilio Schira",
+    address: "112 Namyangseongji-ro, Namyang-eup, Hwaseong, Gyeonggi",
+    summary: "A monumental red-brick sanctuary by Mario Botta crowned with two sculpted light towers.",
+    description: "Two slanted skylight towers pour dramatic daylight across the curved sanctuary altar, creating a deeply moving space of silence and light.",
+    highlight: "Pause inside beneath the shifting shafts of natural light descending from the twin towers."
+  },
+  "leeahn-gallery-daegu": {
+    name: "Leeahn Gallery Daegu",
+    architect: "Kim Chan-joong (The System Lab) · Design Team",
+    address: "2051 Dalgubeol-daero, Jung-gu, Daegu",
+    summary: "A poised concrete contemporary art gallery shaped for quiet immersion in central Daegu.",
+    description: "Carefully calibrated natural light and austere concrete proportions offer a calm refuge steps from a bustling boulevard.",
+    highlight: "Experience the serene gallery lighting and restrained concrete facade."
+  },
+  "hd-hyundai-grc": {
+    name: "HD Hyundai Global R&D Center",
+    architect: "Nikken Sekkei · Heerim Architects",
+    address: "477 Bundangsuseo-ro, Bundang-gu, Seongnam, Gyeonggi",
+    summary: "A bold cubic R&D headquarters anchored by an exposed structural grid and soaring atrium.",
+    description: "Connecting research teams around an expansive daylight atrium while creating an unmistakable geometric presence along Pangyo's skyline.",
+    highlight: "Take in the crisp structural grid rhythm and monumental interior atrium."
+  },
+  "yoo-dongryong-museum": {
+    name: "Itami Jun Museum",
+    architect: "Yoo Ehwa (ITM Architects)",
+    address: "35 Jeoji 14-gil, Hangyeong-myeon, Jeju City, Jeju",
+    summary: "A soulful Jeju museum honoring 'Architect of the Wind' Itami Jun in board-formed concrete.",
+    description: "Designed by his daughter Yoo Ehwa in Jeoji Art Village, dark pine-textured concrete curves gently around light, wind, and quiet courtyards.",
+    highlight: "Feel the quiet textures of pine-imprinted concrete framing Jeju's sky and breeze."
+  },
+  "odong-forest-library": {
+    name: "Odong Forest Library",
+    architect: "Jang Yoon-gyoo (Unsangdong Architects)",
+    address: "110-10 Hwarang-ro 13ga-gil, Seongbuk-gu, Seoul",
+    summary: "A warm timber-and-glass public library overlooking forest slopes in Odong Park.",
+    description: "Replacing an old industrial depot with rhythmic wood louvers and panoramic glazing so readers relax amid four-season woodland views.",
+    highlight: "Walk along the long timber bookshelf corridor framed entirely by forest windows."
+  },
+  "space-k-seoul": {
+    name: "Space K Seoul",
+    architect: "Cho Min-suk (Mass Studies)",
+    address: "32 Magokjungang 8-ro, Gangseo-gu, Seoul",
+    summary: "A sculptural contemporary art museum introducing rolling hills and arches into flat Magok.",
+    description: "Blending raw concrete and warm brick in sweeping curved forms, the museum carves calm breathing space amid dense urban blocks.",
+    highlight: "Follow the graceful arched entry and gently contoured facade facing the park."
+  },
+  "inwang-shelter": {
+    name: "Inwangsan Forest Shelter",
+    architect: "Cho Nam-ho (Soltozibin Architects)",
+    address: "172 Inwangsan-ro, Jongno-gu, Seoul",
+    summary: "A former military guard post reborn as a tranquil timber reading shelter overlooking Seoul.",
+    description: "Keeping the original concrete base intact rather than demolishing it, a crisp wooden pavilion invites hikers to pause with books and panoramic views.",
+    highlight: "Appreciate the quiet dialogue between historic bunker concrete and warm new timber."
+  },
+  "sinheung-market": {
+    name: "Sinheung Market Regeneration",
+    architect: "Sinheung Market Design Team",
+    address: "95-9 Sinheung-ro, Yongsan-gu, Seoul",
+    summary: "A beloved Haebangchon market revitalized beneath a luminous cloud-like translucent canopy.",
+    description: "Preserving the intimate traditional market alleys while replacing dark aging roofs with a light-filtering canopy full of air and sky.",
+    highlight: "Stroll through the revitalized alleys glowing beneath the translucent arched roof."
   }
 };
 

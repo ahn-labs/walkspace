@@ -1307,5 +1307,205 @@ const BUILDINGS = [
     description:
       "오랜 산업 유산인 제일모직 기숙사와 공장 건물을 보존·리모델링하고 넓은 잔디광장과 현대적 문화시설을 결합해 대구 도심의 활기찬 명소로 탈바꿈시켰습니다.",
     highlight: "고풍스러운 붉은 벽돌 건물들과 넓은 잔디광장, 현대식 파빌리온이 어우러지는 풍경이 매력적입니다."
+  },
+  // === 부산다운 건축상 대상 (2014) & 한국건축가협회상 베스트7 (2021~2024) ===
+  {
+    id: "kiswire-center",
+    name: "부산 키스와이어센터 (F1963)",
+    englishName: "Kiswire Center",
+    region: "부산",
+    address: "부산광역시 수영구 구락로123번길 20",
+    lat: 35.1763,
+    lng: 129.1147,
+    architect: "조병수 (BCHO Architects)",
+    completedYear: 2013,
+    awards: [
+      { category: "부산다운 건축상", label: "2014 부산다운 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20141204_170%2Fksunguni_1417673846878xqo32_JPEG%2FDSC_0581.JPG&type=sc960_832",
+    summary: "고려제강의 와이어 기술을 구조 미학으로 승화시킨 부산 수영구의 대표 현대건축.",
+    description:
+      "철사(와이어)로 지붕을 공중에 매단 듯 띄워 기둥 없는 대공간을 구현하고, 주변 대나무 숲과 옛 공장 부지(F1963)가 어우러져 부산만의 산업·문화 재생 축을 형성합니다.",
+    highlight: "대나무 숲 사이로 드러나는 공중에 뜬 강철 매스와 가느다란 와이어의 긴장감이 압권입니다."
+  },
+  {
+    id: "namyang-cathedral",
+    name: "남양성모성지 대성당",
+    englishName: "Namyang Shrine Cathedral",
+    region: "경기",
+    address: "경기도 화성시 남양읍 남양성지로 112",
+    lat: 37.2116,
+    lng: 126.8294,
+    architect: "마리오 보타 (Mario Botta) · 바실리오 스키라",
+    completedYear: 2021,
+    awards: [
+      { category: "한국건축가협회상", label: "2024 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTNfMjM5%2FMDAxNzYwMzE5NzA0Mjk1.pk4BwcGZsdEnK8KotYiNGhhsxCKc4CbXR_N3P5pOTIIg.qBsqgntopmNJrAvgscOriCEvjsJnGEe6HZE5cW355Ogg.JPEG%2FIMG_1813.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMTNfMjM5%2FMDAxNzYwMzE5NzA0Mjk1.pk4BwcGZsdEnK8KotYiNGhhsxCKc4CbXR_N3P5pOTIIg.qBsqgntopmNJrAvgscOriCEvjsJnGEe6HZE5cW355Ogg.JPEG%2FIMG_1813.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA4MTNfMjMw%2FMDAxNjYwMzc3MDg2Mzk4.t_tTyN98jkqADrs181P7qBagsfva0ApPC7VCP6uASc4g.mX53vcaouttqOm9nzdkcfMrbmp65mCaKVhA5eX6jnX8g.JPEG.bver1112%2FIMG%25A3%25DF20220810%25A3%25DF183134453.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5691%2F2023%2F07%2F01%2F0000007685_001_20230701002206424.jpg&type=sc960_832"
+    ],
+    summary: "세계적 거장 마리오 보타가 붉은 벽돌과 두 개의 빛의 탑으로 빚어낸 경건한 대성당.",
+    description:
+      "거대한 원통형 적벽돌 매스 위로 비스듬히 솟아오른 두 개의 채광탑이 실내 제대 위로 숭고한 자연광을 쏟아냅니다. 침묵과 빛의 건축이 선사하는 깊은 울림을 경험할 수 있습니다.",
+    highlight: "예배당 천창에서 시시각각 내려오는 빛의 기둥과 붉은 벽돌의 압도적인 질감을 느껴보세요."
+  },
+  {
+    id: "leeahn-gallery-daegu",
+    name: "리안갤러리 본관",
+    englishName: "Leeahn Gallery Daegu",
+    region: "대구",
+    address: "대구광역시 중구 달구벌대로 2051",
+    lat: 35.8648,
+    lng: 128.5906,
+    architect: "김찬중 (더시스템랩) · 리안갤러리 설계팀",
+    completedYear: 2023,
+    awards: [
+      { category: "한국건축가협회상", label: "2024 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDA1MjBfMjYw%2FMDAxNzE2MTc5ODc0NzQ0.zAhCNuCmbm7KTMg9OH4twpJzo2KR2uIiAgJqJuzOSfwg.sADli1DwS4sZYsTDF9o0kHMBOUnFPNWou0w_1yhuj-Ig.JPEG%2F1.JPG&type=sc960_832",
+    summary: "절제된 콘크리트와 정교한 자연광 유입으로 작품에 몰입하게 만드는 대구 대표 갤러리.",
+    description:
+      "분주한 도심 대로변에서 한 걸음 들어와 고요한 예술의 시간을 누릴 수 있도록 비례와 빛을 치밀하게 다듬은 현대미술 갤러리입니다.",
+    highlight: "단정한 노출 콘크리트 파사드와 층고 높은 전시실의 차분한 자연광을 감상해 보세요."
+  },
+  {
+    id: "hd-hyundai-grc",
+    name: "HD현대 글로벌 R&D센터 (GRC)",
+    englishName: "HD Hyundai Global R&D Center",
+    region: "경기",
+    address: "경기도 성남시 분당구 분당수서로 477",
+    lat: 37.3679,
+    lng: 127.1072,
+    architect: "니켄 세케이 (Nikken Sekkei) · 희림건축",
+    completedYear: 2022,
+    awards: [
+      { category: "한국건축가협회상", label: "2024 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F003%2F2024%2F12%2F13%2FNISI20241213_0001728119_web_20241213142200_20241213142616069.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F003%2F2024%2F12%2F13%2FNISI20241213_0001728119_web_20241213142200_20241213142616069.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MDVfMTA0%2FMDAxNzU3MDYyMzkwNDUw.XXAZpli9KYJ2L1pJct99CTBsnoYfRVqWleWVm4NHHEog.EmDzWmyexBuNGabBAdjR4xP0PT_sXIlc0CuMlC-4Hogg.JPEG%2FKakaoTalk_20250629_010504596_08.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MDNfMTc3%2FMDAxNzU2OTAzMjY5MjU2.2xe-Ijoy5bkDj2CANr2DwKeN-WfVQxVddkETxDH6Cu8g.Bhzmn6BBUTZtIyM8vGEtnbpI5CCHvkl8I8TUYcKorr0g.JPEG%2FKakaoTalk_20250629_010504596_24.jpg&type=sc960_832"
+    ],
+    summary: "거대한 정방형 큐브 안팎으로 노출된 강렬한 구조 격자가 돋보이는 미래형 R&D 사옥.",
+    description:
+      "거대한 중앙 아트리움을 중심으로 연구·업무 공간이 유연하게 연결되며, 묵직하면서도 정교한 그리드 파사드로 강렬한 도시적 존재감을 드러냅니다.",
+    highlight: "정교한 철골·유리 그리드가 빚어내는 원근감과 압도적인 중앙 아트리움을 살펴보세요."
+  },
+  {
+    id: "yoo-dongryong-museum",
+    name: "유동룡 미술관 (이타미 준 미술관)",
+    englishName: "Itami Jun Museum",
+    region: "제주",
+    address: "제주특별자치도 제주시 한경면 저지14길 35",
+    lat: 33.3375,
+    lng: 126.2591,
+    architect: "유이화 (ITM건축사사무소)",
+    completedYear: 2022,
+    awards: [
+      { category: "한국건축가협회상", label: "2023 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjJfMTUg%2FMDAxNjgyMTMxMjQwNTEx.CgfeSd3UuoOwKeE26mHlqyFZLi12o_u0e-52FHiLj8Ig.Z8ekfbI7btqiD_-J1jEfc0bPmZjd43l3hd0FklSyG3Eg.JPEG.wingsnote2020%2Foutput_2709242174.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjJfMTUg%2FMDAxNjgyMTMxMjQwNTEx.CgfeSd3UuoOwKeE26mHlqyFZLi12o_u0e-52FHiLj8Ig.Z8ekfbI7btqiD_-J1jEfc0bPmZjd43l3hd0FklSyG3Eg.JPEG.wingsnote2020%2Foutput_2709242174.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjEyMjhfMjU2%2FMDAxNjcyMjExOTQ2Njcy.3WA8d3SrjDFbSUs4C4RIelSdrDXsO4UDCqtPE0GIG1gg.td6dhbmB5mSQ8T-1xeU9ErZ2D64NB-WQH6hIPYUgQTEg.JPEG.tmzktl07%2F1672183171284.jpg&type=sc960_832"
+    ],
+    summary: "‘바람의 건축가’ 이타미 준의 정신을 먹빛 소나무 송판 콘크리트와 곡선으로 기린 미술관.",
+    description:
+      "제주 저지문화예술인마을에 자리해 바람과 빛, 흙과 돌의 온기를 섬세하게 담아낸 공간입니다. 이타미 준의 건축 여정을 그의 딸 유이화 건축가가 감동적으로 풀어냈습니다.",
+    highlight: "송판 무늬가 찍힌 어두운 곡선 외피와 하늘을 향해 열린 고요한 중정을 감상해 보세요."
+  },
+  {
+    id: "odong-forest-library",
+    name: "오동 숲속도서관",
+    englishName: "Odong Forest Library",
+    region: "서울",
+    address: "서울특별시 성북구 화랑로13가길 110-10",
+    lat: 37.6064,
+    lng: 127.0398,
+    architect: "장윤규 (운생동건축사사무소)",
+    completedYear: 2023,
+    awards: [
+      { category: "한국건축가협회상", label: "2023 한국건축가협회상" },
+      { category: "서울특별시 건축상", label: "2024 서울특별시 건축상 최우수상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMDZfMjQ2%2FMDAxNjk5Mjc3NDA3MTM2.3NTgQd9isi_za_ldVL1CVn5BBnVwJIGejrzfn1RAFEAg.j3F-rso0Fie3x9BXE_YiomLbxSWhD19QlBYM0f-48Pgg.JPEG.eyeshim%2FIMG_5679.JPG&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMDZfMjQ2%2FMDAxNjk5Mjc3NDA3MTM2.3NTgQd9isi_za_ldVL1CVn5BBnVwJIGejrzfn1RAFEAg.j3F-rso0Fie3x9BXE_YiomLbxSWhD19QlBYM0f-48Pgg.JPEG.eyeshim%2FIMG_5679.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F277%2F2024%2F07%2F31%2F0005453014_001_20240731071113814.jpg&type=sc960_832"
+    ],
+    summary: "오동근린공원의 낡은 파쇄장 부지를 따뜻한 목조 지붕과 통창의 숲속 도서관으로 재생.",
+    description:
+      "산책로를 따라 길게 이어지는 목재 루버와 전면 유리창 덕분에 사계절 숲 풍경 속에서 책을 읽을 수 있는 서울 대표 힐링 공공도서관입니다.",
+    highlight: "길게 뻗은 내부 목재 서가와 통창 너머로 펼쳐지는 사계절 숲 풍경이 매력적입니다."
+  },
+  {
+    id: "space-k-seoul",
+    name: "스페이스 K 서울",
+    englishName: "Space K Seoul",
+    region: "서울",
+    address: "서울특별시 강서구 마곡중앙8로 32",
+    lat: 37.5625,
+    lng: 126.8261,
+    architect: "조민석 (매스스터디스)",
+    completedYear: 2020,
+    awards: [
+      { category: "한국건축가협회상", label: "2021 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDEwMDZfNTMg%2FMDAxNjAxOTY2NzEyNjIz._6H6v4NL12nfNrVVYUOTRvNa5_dmlz0CPJVVn3Zz-Uog.lTA08orQ5kLo6DawFGV59h9aK62jt0Q1G7qABfvV9tcg.PNG.designpress2016%2FspaceK_010.png&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDEwMDZfNTMg%2FMDAxNjAxOTY2NzEyNjIz._6H6v4NL12nfNrVVYUOTRvNa5_dmlz0CPJVVn3Zz-Uog.lTA08orQ5kLo6DawFGV59h9aK62jt0Q1G7qABfvV9tcg.PNG.designpress2016%2FspaceK_010.png&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F008%2F2020%2F09%2F15%2F0004471100_001_20200916041824820.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F469%2F2020%2F09%2F21%2F0000537547_001_20200922061055415.jpg&type=sc960_832"
+    ],
+    summary: "평평한 마곡지구에 4개의 언덕과 3개의 아치로 새로운 지형을 빚어낸 현대미술관.",
+    description:
+      "거대한 빌딩들 사이에서 공원과 어우러지는 부드러운 곡선 매스로 숨 쉴 틈을 만들어 주며, 노출 콘크리트와 벽돌이 조화를 이루는 공간입니다.",
+    highlight: "공원과 이어지는 유려한 곡선 입면과 아치형 진입구의 시원한 개방감을 느껴보세요."
+  },
+  {
+    id: "inwang-shelter",
+    name: "인왕 3분초 숲속쉼터",
+    englishName: "Inwangsan Forest Shelter",
+    region: "서울",
+    address: "서울특별시 종로구 인왕산로 172",
+    lat: 37.5882,
+    lng: 126.9605,
+    architect: "조남호 (솔토지빈건축사사무소)",
+    completedYear: 2020,
+    awards: [
+      { category: "한국건축가협회상", label: "2021 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MDNfMzcg%2FMDAxNzgwNDk1NzY1NDUx.pS-z9jbacmEdjRnsaSzfK8LLlipSuIeffBqLNef2sPQg._DTPqPkc18-25tIXUt-KFeGAcwLyYR0349de-6B-lQgg.PNG%2F%25C0%25CE%25BF%25D5%25BB%25EA_%25BD%25A3%25BC%25D3%25BD%25B0%25C5%25CD.png&type=sc960_832",
+    summary: "군사 초소였던 콘크리트 벙커 위에 따뜻한 목조 서재를 얹어 서울을 내려다보는 숲속 쉼터.",
+    description:
+      "분단과 통제의 흔적이었던 인왕산 3분초를 철거하는 대신, 그 위에 정교한 목조 지붕과 열린 창을 더해 시민들이 사색하고 쉬는 공간으로 재생했습니다.",
+    highlight: "옛 군사 초소의 콘크리트 기단과 새로 얹은 경쾌한 목구조 지붕의 대비를 살펴보세요."
+  },
+  {
+    id: "sinheung-market",
+    name: "해방촌 신흥시장",
+    englishName: "Sinheung Market Regeneration",
+    region: "서울",
+    address: "서울특별시 용산구 신흥로 95-9",
+    lat: 37.5433,
+    lng: 126.9854,
+    architect: "신흥시장 환경개선 설계팀",
+    completedYear: 2021,
+    awards: [
+      { category: "한국건축가협회상", label: "2022 한국건축가협회상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F003%2F2025%2F05%2F14%2FNISI20250514_0001841972_web_20250514114734_20250514142031333.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F003%2F2025%2F05%2F14%2FNISI20250514_0001841972_web_20250514114734_20250514142031333.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAzMThfMjQx%2FMDAxNzQyMjc2NzkxMjIw.Rt_nk-mZe7SHTk7FFP0KCH0nSm1nLTIjOtJlKCk5zlwg.UNRFuwvBxYij-Ia94J4qsYtyPv3hpbaVDBgoeWk1-Vwg.JPEG%2FIMG_1076.JPG&type=sc960_832"
+    ],
+    summary: "낡은 슬레이트 지붕을 반투명 구름 지붕(캐노피)으로 교체해 시장 골목을 되살린 도시재생.",
+    description:
+      "어둡고 낡았던 해방촌 전통시장의 골격은 지키면서도 가볍고 투명한 지붕을 얹어 빛과 바람이 통하는 활기찬 골목 공간으로 거듭났습니다.",
+    highlight: "하늘빛이 은은하게 투과되는 반투명 캐노피 아래의 활기찬 골목 풍경을 걸어보세요."
   }
 ];
