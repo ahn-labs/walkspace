@@ -1,0 +1,380 @@
+// 한국어 / 영어 UI 번역 및 건물 데이터 영문 사전
+const UI_TEXT = {
+  ko: {
+    pageTitle: "공간을 걷다",
+    appTitle: "공간을 걷다",
+    appSubtitle: "수상 건축물의 위치 · 사진 · 해설을 한눈에 보는 답사 가이드",
+    themeDark: "🌙 다크",
+    themeLight: "☀️ 라이트",
+    awardsGuideBtn: "🏆 상 안내",
+    langToggle: "EN",
+    viewGrid: "카드 보기",
+    viewMap: "지도 보기",
+    searchPlaceholder: "건물명, 설계자, 지역, 수상명 검색...",
+    clearSearch: "검색어 지우기",
+    allAwards: "모든 건축상",
+    allRegions: "모든 지역",
+    visitedAll: "전체 (방문 여부)",
+    visitedOnly: "방문 완료만",
+    wishlistOnly: "가보고 싶음만",
+    unvisitedOnly: "미방문만",
+    sortAwardYear: "수상 최신순",
+    sortCompletedYear: "준공 최신순",
+    sortName: "이름순",
+    sortDistance: "가까운 순 (GPS)",
+    btnNearby: "📍 내 주변",
+    btnNearbyOn: "📍 위치 기준 ON",
+    btnBackup: "백업",
+    btnRestore: "복원",
+    gpsLoading: "현재 위치를 확인하는 중...",
+    gpsError: "위치 정보를 가져올 수 없습니다.",
+    gpsReady: "가까운 순으로 정렬했습니다.",
+    backupDone: "답사 기록을 JSON으로 저장했습니다.",
+    restoreDone: "답사 기록을 복원했습니다.",
+    restoreError: "올바른 백업 파일이 아닙니다.",
+    wishAdd: "☆ 가보고 싶음",
+    wishDone: "★ 찜 완료",
+    wishTitleAdd: "가고 싶은 곳으로 찜하기",
+    wishTitleRemove: "찜 해제",
+    noteHeading: "내 답사 기록",
+    notePlaceholder: "한 줄 감상을 남겨보세요...",
+    guideTitle: "한국의 주요 건축상 안내",
+    guideSubtitle: "이 앱에 수록된 대표 건축상들을 간단히 소개합니다.",
+    resultCount: (n) => `총 ${n}개 건축물`,
+    visitedProgress: (done, total, pct) => `방문 ${done} / ${total} (${pct}%)`,
+    resetFilters: "필터 초기화",
+    emptyTitle: "조건에 맞는 건축물이 없습니다.",
+    emptyDesc: "검색어나 필터를 초기화해 다시 확인해 보세요.",
+    mapSidebarTitle: "목록에서 건물 선택",
+    mapDetailBtn: "상세 보기",
+    mapOpenGoogle: "구글맵 크게 열기",
+    visitCheck: "방문 체크",
+    visitDone: "✓ 방문 완료",
+    visitShort: "✓ 방문",
+    visitTitleAdd: "방문 완료로 표시",
+    visitTitleRemove: "방문 완료 취소",
+    photoSearch: "사진 검색 ↗",
+    labelArchitect: "설계자",
+    labelCompleted: "준공",
+    labelLocation: "위치",
+    labelDescription: "건물 설명",
+    labelHighlight: "관람 포인트",
+    yearSuffix: (y) => `${y}년`,
+    btnShowOnMap: "구글맵에서 보기",
+    btnMorePhotos: "사진 더 보기",
+    btnGoogleDir: "구글맵 길찾기",
+    btnNaver: "네이버 지도",
+    btnKakao: "카카오맵",
+    mapLang: "ko"
+  },
+  en: {
+    pageTitle: "Walk the Space",
+    appTitle: "Walk the Space",
+    appSubtitle: "A field guide to award-winning buildings, locations, photos & stories",
+    themeDark: "🌙 Dark",
+    themeLight: "☀️ Light",
+    awardsGuideBtn: "🏆 Awards",
+    langToggle: "한국어",
+    viewGrid: "Grid",
+    viewMap: "Map",
+    searchPlaceholder: "Search building, architect, region, award...",
+    clearSearch: "Clear search",
+    allAwards: "All Awards",
+    allRegions: "All Regions",
+    visitedAll: "All (Visit Status)",
+    visitedOnly: "Visited Only",
+    wishlistOnly: "Wishlist Only",
+    unvisitedOnly: "Not Visited",
+    sortAwardYear: "Latest Award",
+    sortCompletedYear: "Newest Built",
+    sortName: "Name (A–Z)",
+    sortDistance: "Nearest First (GPS)",
+    btnNearby: "📍 Nearby",
+    btnNearbyOn: "📍 GPS On",
+    btnBackup: "Backup",
+    btnRestore: "Restore",
+    gpsLoading: "Getting your location...",
+    gpsError: "Unable to access your location.",
+    gpsReady: "Sorted by distance.",
+    backupDone: "Records exported as JSON.",
+    restoreDone: "Records restored.",
+    restoreError: "Invalid backup file.",
+    wishAdd: "☆ Wishlist",
+    wishDone: "★ Saved",
+    wishTitleAdd: "Save to wishlist",
+    wishTitleRemove: "Remove from wishlist",
+    noteHeading: "My Field Notes",
+    notePlaceholder: "Write a short impression...",
+    guideTitle: "Korean Architecture Awards Guide",
+    guideSubtitle: "A quick overview of the awards featured in this app.",
+    resultCount: (n) => `${n} building${n === 1 ? "" : "s"}`,
+    visitedProgress: (done, total, pct) => `Visited ${done} / ${total} (${pct}%)`,
+    resetFilters: "Reset Filters",
+    emptyTitle: "No buildings match your filters.",
+    emptyDesc: "Try clearing your search or changing the filters.",
+    mapSidebarTitle: "Select a building",
+    mapDetailBtn: "View Details",
+    mapOpenGoogle: "Open in Google Maps",
+    visitCheck: "Mark Visited",
+    visitDone: "✓ Visited",
+    visitShort: "✓ Visited",
+    visitTitleAdd: "Mark as visited",
+    visitTitleRemove: "Remove visited mark",
+    photoSearch: "Search Photos ↗",
+    labelArchitect: "Architect",
+    labelCompleted: "Completed",
+    labelLocation: "Address",
+    labelDescription: "Overview",
+    labelHighlight: "Highlights",
+    yearSuffix: (y) => `${y}`,
+    btnShowOnMap: "View on Map",
+    btnMorePhotos: "More Photos",
+    btnGoogleDir: "Google Maps",
+    btnNaver: "Naver Map",
+    btnKakao: "Kakao Map",
+    mapLang: "en"
+  }
+};
+
+const REGION_EN = {
+  "서울": "Seoul",
+  "인천": "Incheon",
+  "경기": "Gyeonggi",
+  "세종": "Sejong",
+  "부산": "Busan",
+  "충북": "Chungbuk",
+  "경남": "Gyeongnam"
+};
+
+const AWARD_CAT_EN = {
+  "한국건축문화대상": "Korea Architecture Award",
+  "한국건축가협회상": "KIA Prize",
+  "서울특별시 건축상": "Seoul Architecture Award",
+  "김수근건축상": "Kim Swoo Geun Prize",
+  "부산다운 건축상": "Busan Architecture Award"
+};
+
+const BUILDING_EN = {
+  "amorepacific-hq": {
+    name: "Amorepacific Headquarters",
+    architect: "David Chipperfield Architects · Haeahn Architecture",
+    address: "100 Hangang-daero, Yongsan-gu, Seoul",
+    summary: "A calm cubic headquarters inspired by Korean white porcelain moon jars, carved with three urban hanging gardens.",
+    description: "Instead of a reflective glass tower, the building adopts a poised white aluminum-fin volume. A generous central courtyard and three sky gardens bring daylight, wind, and surrounding views of Yongsan deep inside, while opening the atrium, art museum, and library to the public.",
+    highlight: "Experience the open ground-floor atrium, the Amorepacific Museum of Art (APMA), and the airy 5th-floor roof garden."
+  },
+  "oil-tank-culture-park": {
+    name: "Oil Tank Culture Park",
+    architect: "Heo Seo-gu (RoA Architects)",
+    address: "87 Jeungsan-ro, Mapo-gu, Seoul",
+    summary: "An industrial regeneration landmark transforming a 1970s restricted oil depot into an eco-friendly cultural park.",
+    description: "Closed off for over 40 years as a high-security fuel reserve, five giant steel oil tanks were carefully preserved rather than demolished. By retaining weathering marks and concrete retaining walls, the project reimagines industrial heritage as exhibition halls, stages, and community spaces.",
+    highlight: "Each tank offers a distinct light and acoustic mood—especially the glass pavilion T1 and the cavernous T4."
+  },
+  "mmca-seoul": {
+    name: "MMCA Seoul",
+    architect: "Min Hyun-jun (MPArt Architects · SIAPLAN)",
+    address: "30 Samcheong-ro, Jongno-gu, Seoul",
+    summary: "An open urban museum weaving Gyeongbokgung Palace, heritage structures, and modern galleries around shared courtyards.",
+    description: "Rather than imposing a single monumental block, the museum sits low and breaks down into interconnected volumes linked by traditional 'madang' courtyards. Historic Jongchinbu, the former Defense Security Command building, and contemporary galleries flow seamlessly into the surrounding Bukchon alleys.",
+    highlight: "Stroll through the museum's linked courtyards connecting directly to the stone walls of Gyeongbokgung Palace."
+  },
+  "ewha-ecc": {
+    name: "Ewha Campus Complex (ECC)",
+    architect: "Dominique Perrault",
+    address: "52 Ewhayeodae-gil, Seodaemun-gu, Seoul",
+    summary: "A monumental canyon-like subterranean campus uniting green hillside landscaping with contemporary architecture.",
+    description: "By tucking massive academic facilities underground beneath a landscaped roof, the project preserves campus greenery while carving a dramatic central valley lined with mirrored glass. The valley invites daylight underground and frames striking reflections of sky and seasons.",
+    highlight: "Compare the grand axial view looking down from the main entrance with looking skyward from the valley floor."
+  },
+  "seonyudo-park": {
+    name: "Seonyudo Park",
+    architect: "Cho Sung-ryong (Architecture) · Jung Young-sun (Landscape)",
+    address: "343 Seonyu-ro, Yeongdeungpo-gu, Seoul",
+    summary: "Korea's pioneering ecological regeneration park turning a former Han River water filtration plant into a living garden.",
+    description: "Rather than clearing the abandoned filtration facility on Seonyudo Island, concrete columns and basins were left in place for vines and aquatic plants to reclaim over time. The seamless blend of architecture and landscape profoundly shaped Korea's urban regeneration movement.",
+    highlight: "Walk through the 'Garden of Green Columns' wrapped in ivy and take in the Han River viewing deck."
+  },
+  "tri-bowl": {
+    name: "Tri-bowl",
+    architect: "Yoo Kerl (iArc Architects)",
+    address: "250 Incheontower-daero, Yeonsu-gu, Incheon",
+    summary: "Three silver bowl-like inverted shells floating effortlessly over a reflecting pool in Songdo.",
+    description: "Widening upward from narrow bases resting in water, the three curved shells symbolize sky, sea, and land—as well as Incheon's Free Economic Zone districts. The world's first inverted-shell structure creates an iconic silhouette that glows dramatically at dusk.",
+    highlight: "Visit around sunset to see the metallic facade mirrored across the surrounding water plaza."
+  },
+  "national-library-sejong": {
+    name: "National Library of Korea, Sejong",
+    architect: "Samoo Architects & Engineers",
+    address: "48 Dasom 3-ro, Sejong",
+    summary: "A poetic public library whose softly curving roof evokes turning the pages of an open book.",
+    description: "Translating the analog warmth of paper pages into a sweeping contemporary roof curve, the library faces Sejong Lake Park through broad glazed facades. Readers enjoy abundant daylight and panoramic water views inside a welcoming civic landmark.",
+    highlight: "View the undulating facade from the lakeside park and experience the bright central atrium inside."
+  },
+  "busan-cinema-center": {
+    name: "Busan Cinema Center",
+    architect: "Coop Himmelb(l)au · Heerim Architects",
+    address: "120 Suyeonggangbyeon-daero, Haeundae-gu, Busan",
+    summary: "Home of the Busan International Film Festival, crowned by a Guinness-record 85 m cantilevered roof.",
+    description: "Supported dramatically by a single sculptural double-cone pillar, the soaring Big Roof shelters an open civic plaza that transforms into an outdoor theater. At night, tens of thousands of LED lights ripple across its underside.",
+    highlight: "Stand beneath the illuminated LED canopy after dark and admire the bold diagonal lines of the Double Cone."
+  },
+  "seoseoul-museum-of-art": {
+    name: "SeMA, West Seoul",
+    architect: "Lee Chung-ryul (The System Lab)",
+    address: "Geumnarae Central Park area, Geumcheon-gu, Seoul",
+    summary: "A public contemporary art museum tucked gently into the terrain and trees of Geumnarae Central Park.",
+    description: "Designed to merge seamlessly with the surrounding park rather than divide it, the museum features an open, flowing lobby and layered circulation paths that bring everyday art closer to residents of southwest Seoul.",
+    highlight: "Follow the gentle entry promenade extending straight from the park walking paths into sunlit galleries."
+  },
+  "jurye-open-library": {
+    name: "Jurye Open Library",
+    architect: "Lee Dong-gyu (Studio BA) · Jeong Dae-gyo (Jain Architects)",
+    address: "Jurye-dong, Sasang-gu, Busan",
+    summary: "A beloved neighborhood library transforming a steep hillside into stepped terraces and sunlit reading ramps.",
+    description: "Built on a steeply sloped lot originally zoned for apartments, the library turns challenging topography into an asset. Stepped terraces and continuous ramps weave reading zones and community lounges into a warm hillside anchor.",
+    highlight: "Explore the cascading terrace reading levels and the outdoor plaza meeting the surrounding neighborhood."
+  },
+  "white-stripe-kyochon": {
+    name: "WHITE STRIPE (Kyochon 1991 Building)",
+    architect: "In Ui-sik (Yonmi Architects)",
+    address: "Pangyo 2nd Techno Valley, Sujeong-gu, Seongnam, Gyeonggi",
+    summary: "A restrained white headquarters creating rhythmic light and shadow with crisp vertical louvers and printed glass.",
+    description: "Standing out against cold glass neighbors in Pangyo, this office building softens reflections with finely patterned printed glass and rhythmic white vertical louvers, connecting interior workspaces with a central patio garden and green roof.",
+    highlight: "Watch how sunlight shifts crisp linear shadows across the white louver facade throughout the day."
+  },
+  "seoheejae": {
+    name: "Seoheejae Hanok",
+    architect: "Seoheejae Design Team",
+    address: "Jingwan-dong (Eunpyeong Hanok Village), Eunpyeong-gu, Seoul",
+    summary: "A refined modern hanok harmonizing traditional timber eaves and courtyards with contemporary living comfort.",
+    description: "Set beneath Bukhansan Mountain in Eunpyeong Hanok Village, Seoheejae honors the spatial grace of Korean timber architecture while refining insulation, flow, and comfort for modern everyday life.",
+    highlight: "Notice how the curved tiled roofline echoes the Bukhansan ridge and opens warmly toward the inner yard."
+  },
+  "jangji-hana-daycare": {
+    name: "Jangji Hana Daycare Center",
+    architect: "Lim Jae-yong (OCA Architects)",
+    address: "Jangji-dong, Dongtan, Hwaseong, Gyeonggi",
+    summary: "A warm public daycare built to children's scale with bright courtyards, terraces, and natural light.",
+    description: "Breaking away from rigid institutional nurseries, this project arranges cozy rooms around sunny courtyards and safe outdoor terraces. Warm wood tones and child-height windows create a calm, joyful learning environment.",
+    highlight: "Look for the low windows calibrated to children's eye level and seamless indoor–outdoor play yards."
+  },
+  "pole-factory": {
+    name: "POLE Factory",
+    architect: "Kim Su-young (Sumbi Architects)",
+    address: "Cheongwon-gu, Cheongju, Chungbuk",
+    summary: "A sustainable factory conceived as a cluster of varied volumes harmoniously nestled in nature.",
+    description: "Instead of a monolithic industrial box, functions are broken into varied building masses aligned with the site's natural landscape, giving workers generous daylight and outdoor views while redefining industrial architecture.",
+    highlight: "Observe how the segmented masses soften the typical industrial-complex silhouette."
+  },
+  "jingwansa-hanmunhwa": {
+    name: "Jingwansa Korean Culture Center",
+    architect: "Jingwansa Design Team",
+    address: "73 Jingwan-gil, Eunpyeong-gu, Seoul",
+    summary: "A serene public hanok pavilion echoing the heritage of thousand-year-old Jingwansa Temple.",
+    description: "Designed with quiet proportion and natural materials to sit gracefully within Bukhansan's valley and temple precinct, this cultural center adapts traditional hanok craftsmanship into a welcoming public experience space.",
+    highlight: "Appreciate the crisp timber joinery and framed seasonal views along the quiet temple approach."
+  },
+  "fun-ground-jinjeop": {
+    name: "FUN GROUND Jinjeop",
+    architect: "Shin Ho-seop (Architecture Office Shin)",
+    address: "Jinjeop-eup, Namyangju, Gyeonggi",
+    summary: "A lively, multi-level public cultural hub designed freely for teenagers to gather, create, and rest.",
+    description: "Moving beyond stiff community center layouts, the building stacks open lounges and activity zones across varied floor heights so young visitors can claim and reinterpret spaces spontaneously.",
+    highlight: "Notice the playful vertical sightlines replacing conventional enclosed corridors."
+  },
+  "comfort-seoul": {
+    name: "COMFORT SEOUL",
+    architect: "Moon Joo-ho (Boundless Workshop)",
+    address: "45 Duteopbawi-ro 60-gil, Yongsan-gu, Seoul",
+    summary: "A hillside cultural complex bridging two disconnected Huam-dong alleys with open cafes, galleries, and rooftop views.",
+    description: "Positioned on the steep slope below Namsan, this commercial complex generously serves as a public pedestrian link between upper and lower streets, earning acclaim for its open urban attitude.",
+    highlight: "Walk through the public passage connecting the alleys and enjoy panoramic Seoul views from the rooftop."
+  },
+  "naver-1784": {
+    name: "NAVER 1784",
+    architect: "Park Do-kwon (Samoo Architects & Engineers)",
+    address: "95 Jeongjail-ro, Bundang-gu, Seongnam, Gyeonggi",
+    summary: "The world's first robot-friendly building integrating AI, cloud, and autonomous robots into its architecture.",
+    description: "Built as a living tech testbed, NAVER 1784 embeds dedicated robot elevators (Roboport), private 5G, and smart climate systems right into the building's core while meeting strict sustainability standards.",
+    highlight: "Watch service robots navigate smoothly through the open ground-floor lobby alongside visitors."
+  },
+  "singil-middle-school": {
+    name: "Singil Middle School",
+    architect: "Lee Hyun-woo (Ezip Architects)",
+    address: "Singil-dong, Yeongdeungpo-gu, Seoul",
+    summary: "An open, daylight-filled neighborhood school replacing rigid corridor blocks with shared courtyards.",
+    description: "Reimagining Korea's conventional school layout, classrooms open onto friendly yards, terraces, and bright communal spaces—linking learning smoothly with the surrounding community.",
+    highlight: "Notice the intimate human scale where classrooms directly face sunlit outdoor courtyards."
+  },
+  "je-jeong-gu-center": {
+    name: "Je Jeong-gu Community Center",
+    architect: "EM Architects · IROJE",
+    address: "Daega-myeon, Goseong, Gyeongnam",
+    summary: "A humble, contemplative rural community center honoring local life through brick, concrete, and light.",
+    description: "Dedicated to social activist Je Jeong-gu, this civic space strips away ornament in favor of quiet courtyards, brick, exposed concrete, and framed views of the surrounding Goseong fields.",
+    highlight: "Take in the calm horizontal vistas framed like paintings from the interior hall."
+  },
+  "mangrove-sungin": {
+    name: "Mangrove Sungin",
+    architect: "Cho Sung-ik (TRU Architects)",
+    address: "20 Jibong-ro 12-gil, Jongno-gu, Seoul",
+    summary: "A thoughtful co-living residence pairing compact private rooms with vibrant shared lounges and rooftops.",
+    description: "On a tight urban plot, Mangrove Sungin elevates shared kitchens, workspaces, and rooftop terraces to offer young single-person households a connected and airy way of living in central Seoul.",
+    highlight: "Contrast the restrained brick-and-concrete exterior with the lively communal interior spaces."
+  },
+  "national-assembly-sotonggwan": {
+    name: "National Assembly Communication Center",
+    architect: "Yoon Se-han (Haeahn Architecture)",
+    address: "1 Uisadang-daero, Yeongdeungpo-gu, Seoul",
+    summary: "A transparent, low-slung civic press building symbolizing openness within the National Assembly grounds.",
+    description: "Kept deliberately low to respect the axis of the main Assembly Hall, the building uses clear curtain-wall glass and a bright atrium to express transparency and public dialogue.",
+    highlight: "Observe its calm horizontal proportion and open lower level connecting toward Yeouido Park."
+  }
+};
+
+function translateAwardLabel(label, lang) {
+  if (lang !== "en") return label;
+  return label
+    .replace("한국건축문화대상", "Korea Architecture Award")
+    .replace("한국건축가협회상", "KIA Prize")
+    .replace("서울특별시 건축상", "Seoul Architecture Award")
+    .replace("김수근문화상 (건축 부문)", "Kim Swoo Geun Cultural Prize (Architecture)")
+    .replace("부산다운 건축상", "Busan Architecture Award")
+    .replace("공공 대상 (대통령상)", "Public Grand Prize (Presidential Award)")
+    .replace("민간 대상 (대통령상)", "Private Grand Prize (Presidential Award)")
+    .replace("일반주거 대상 (대통령상)", "Residential Grand Prize (Presidential Award)")
+    .replace("한옥 대상 (장관상)", "Hanok Grand Prize (Ministerial Award)")
+    .replace("한옥 대상", "Hanok Grand Prize")
+    .replace("대상 (대통령상)", "Grand Prize (Presidential Award)")
+    .replace("최우수상", "Excellence Award")
+    .replace("우수상", "Merit Award")
+    .replace("대상", "Grand Prize")
+    .replace("본상", "Main Prize");
+}
+
+function getBuildingText(building, lang) {
+  if (lang === "en" && BUILDING_EN[building.id]) {
+    const tr = BUILDING_EN[building.id];
+    return {
+      name: tr.name,
+      subtitle: building.name,
+      region: REGION_EN[building.region] || building.region,
+      architect: tr.architect,
+      address: tr.address,
+      summary: tr.summary,
+      description: tr.description,
+      highlight: tr.highlight
+    };
+  }
+  return {
+    name: building.name,
+    subtitle: building.englishName,
+    region: building.region,
+    architect: building.architect,
+    address: building.address,
+    summary: building.summary,
+    description: building.description,
+    highlight: building.highlight
+  };
+}

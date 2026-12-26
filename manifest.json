@@ -1,0 +1,17 @@
+{
+  "name": "공간을 걷다",
+  "short_name": "공간을 걷다",
+  "description": "한국 건축상 수상작의 위치 · 사진 · 해설을 한눈에 보는 답사 가이드",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#1c1d1f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

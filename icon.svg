@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="42" fill="#1c1d1f"/>
+  <!-- 건축 아치 프레임 (공간) -->
+  <path d="M44 156 V88 C44 56 68 34 96 34 C124 34 148 56 148 88 V156" fill="none" stroke="#f7f6f2" stroke-width="10" stroke-linejoin="round"/>
+  <!-- 안쪽 공간 레이어 -->
+  <path d="M68 156 V96 C68 78 80 64 96 64 C112 64 124 78 124 96 V156" fill="none" stroke="#7d7a72" stroke-width="6"/>
+  <!-- 걸어 들어가는 빛의 길 -->
+  <polygon points="82,156 91,106 101,106 110,156" fill="#df9f70"/>
+  <!-- 바닥 기준선 -->
+  <line x1="30" y1="156" x2="162" y2="156" stroke="#f7f6f2" stroke-width="7" stroke-linecap="round"/>
+</svg>

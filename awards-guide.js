@@ -1,0 +1,56 @@
+const AWARD_GUIDE = {
+  ko: [
+    {
+      name: "한국건축문화대상",
+      org: "국토교통부 등 주최",
+      desc: "1992년부터 이어온 국내 최대 규모·최고 권위의 대표 건축상입니다. 공공·민간·주택·한옥 등 부문별 대상(대통령상 등)과 본상을 선정합니다."
+    },
+    {
+      name: "한국건축가협회상",
+      org: "한국건축가협회",
+      desc: "건축가들이 직접 동료의 작품을 평가해 매년 가장 완성도 높은 건축물(베스트 7 등)을 뽑는 권위 있는 상입니다."
+    },
+    {
+      name: "서울특별시 건축상",
+      org: "서울특별시",
+      desc: "서울의 도시 품격을 높이고 공공적 가치가 뛰어난 우수 건축물을 매년 선정합니다. 사진과 해설 자료가 풍부해 서울 답사에 특히 좋습니다."
+    },
+    {
+      name: "김수근건축상",
+      org: "김수근문화재단",
+      desc: "한국 현대건축의 거장 김수근을 기리며, 건축적 깊이와 작가정신이 돋보이는 작품을 선정하는 상입니다."
+    },
+    {
+      name: "부산다운 건축상",
+      org: "부산광역시",
+      desc: "부산의 지형과 바다·도시 경관에 어울리는 우수한 건축물을 발굴해 시상하는 대표 지자체 건축상입니다."
+    }
+  ],
+  en: [
+    {
+      name: "Korea Architecture Award",
+      org: "Ministry of Land, Infrastructure and Transport",
+      desc: "Held since 1992, Korea's largest and most prestigious national architecture award recognizing excellence across public, private, residential, and hanok categories."
+    },
+    {
+      name: "KIA Prize",
+      org: "Korean Institute of Architects",
+      desc: "A peer-juried annual honor celebrating the most accomplished works of contemporary architecture completed in Korea."
+    },
+    {
+      name: "Seoul Architecture Award",
+      org: "Seoul Metropolitan Government",
+      desc: "Annually honors exemplary buildings in Seoul that elevate urban design quality and contribute generously to the public realm."
+    },
+    {
+      name: "Kim Swoo Geun Prize",
+      org: "Kim Swoo Geun Foundation",
+      desc: "Named after pioneering Korean architect Kim Swoo Geun, honoring works distinguished by spatial depth and architectural integrity."
+    },
+    {
+      name: "Busan Architecture Award",
+      org: "Busan Metropolitan City",
+      desc: "Celebrates standout architecture responding creatively to Busan's dramatic coastline, hills, and civic life."
+    }
+  ]
+};

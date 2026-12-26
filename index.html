@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1c1d1f" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="공간을 걷다" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <title>공간을 걷다</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("korean_arch_theme_v1");
+        var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="app">
+    <!-- 헤더 -->
+    <header class="header">
+      <div class="brand">
+        <img src="icon.svg" alt="공간을 걷다 아이콘" class="brand-mark-img" />
+        <div>
+          <h1>공간을 걷다</h1>
+          <p class="subtitle">수상 건축물의 위치 · 사진 · 해설을 한눈에 보는 답사 가이드</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <button id="btn-awards-guide" class="theme-btn" type="button" aria-label="건축상 안내">
+          🏆 상 안내
+        </button>
+        <button id="btn-lang-toggle" class="theme-btn" type="button" aria-label="Switch language">
+          EN
+        </button>
+        <button id="btn-theme-toggle" class="theme-btn" type="button" aria-label="테마 전환">
+          🌙 다크
+        </button>
+        <div class="view-switch" role="tablist" aria-label="보기 방식 전환">
+          <button id="btn-view-grid" class="switch-btn active" role="tab" aria-selected="true">
+            카드 보기
+          </button>
+          <button id="btn-view-map" class="switch-btn" role="tab" aria-selected="false">
+            지도 보기
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 검색 & 필터 바 -->
+    <section class="toolbar">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="search-input"
+          placeholder="건물명, 설계자, 지역, 수상명 검색..."
+        />
+        <button id="btn-clear-search" class="clear-btn hidden" aria-label="검색어 지우기">×</button>
+      </div>
+
+      <div class="filters">
+        <select id="award-filter" class="select" aria-label="건축상 필터">
+          <option value="ALL">모든 건축상</option>
+        </select>
+        <select id="region-filter" class="select" aria-label="지역 필터">
+          <option value="ALL">모든 지역</option>
+        </select>
+        <select id="visited-filter" class="select" aria-label="방문 여부 필터">
+          <option value="ALL">전체 (방문 여부)</option>
+          <option value="VISITED">방문 완료만</option>
+          <option value="WISHLIST">가보고 싶음만</option>
+          <option value="UNVISITED">미방문만</option>
+        </select>
+        <select id="sort-select" class="select" aria-label="정렬">
+          <option value="awardYear">수상 최신순</option>
+          <option value="completedYear">준공 최신순</option>
+          <option value="name">이름순</option>
+          <option value="distance">가까운 순 (GPS)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- 결과 요약 + 방문 진행률 + 백업 -->
+    <div class="summary-bar">
+      <div class="summary-left">
+        <span id="result-count">총 0개 건축물</span>
+        <span id="visited-progress" class="visited-progress">방문 0 / 0</span>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+      <div class="summary-actions">
+        <button id="btn-nearby" class="mini-btn" type="button">📍 내 주변</button>
+        <button id="btn-export-records" class="mini-btn" type="button">백업</button>
+        <label class="mini-btn file-label">
+          복원
+          <input id="input-import-records" type="file" accept=".json,application/json" hidden />
+        </label>
+        <button id="btn-reset-filters" class="reset-btn hidden">필터 초기화</button>
+      </div>
+    </div>
+
+    <!-- 카드 갤러리 뷰 -->
+    <main id="grid-view" class="card-grid"></main>
+
+    <!-- 빈 상태 -->
+    <div id="empty-state" class="empty-state hidden">
+      <p class="empty-emoji">🏗️️</p>
+      <p class="empty-title">조건에 맞는 건축물이 없습니다.</p>
+      <p class="empty-desc">검색어나 필터를 초기화해 다시 확인해 보세요.</p>
+    </div>
+
+    <!-- 지도 뷰 (구글맵) -->
+    <section id="map-view" class="map-section hidden">
+      <div class="map-layout">
+        <aside class="map-sidebar">
+          <div class="map-sidebar-title">목록에서 건물 선택</div>
+          <ul id="map-building-list" class="map-building-list"></ul>
+        </aside>
+        <div class="map-frame-wrap">
+          <iframe
+            id="google-map-frame"
+            class="map-canvas"
+            title="구글맵 위치"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <div class="map-footer">
+            <div id="map-selected-info" class="map-selected-info"></div>
+            <div class="map-footer-actions">
+              <button id="btn-map-detail" class="btn btn-ghost">상세 보기</button>
+              <a id="link-map-google" class="btn btn-primary" target="_blank" rel="noopener noreferrer">구글맵 크게 열기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- 건물 상세 모달 -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal">
+      <button id="btn-close-modal" class="modal-close" aria-label="닫기">×</button>
+
+      <div id="modal-hero" class="modal-hero"></div>
+      <div id="modal-thumbs" class="gallery-thumbs hidden"></div>
+
+      <div class="modal-body">
+        <div id="modal-awards" class="award-list"></div>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-subtitle" class="modal-subtitle"></p>
+
+        <dl class="info-grid">
+          <div>
+            <dt>설계자</dt>
+            <dd id="modal-architect"></dd>
+          </div>
+          <div>
+            <dt>준공</dt>
+            <dd id="modal-year"></dd>
+          </div>
+          <div class="span-2">
+            <dt>위치</dt>
+            <dd id="modal-address"></dd>
+          </div>
+        </dl>
+
+        <section class="detail-block">
+          <h3>건물 설명</h3>
+          <p id="modal-description"></p>
+        </section>
+
+        <section class="detail-block">
+          <h3>관람 포인트</h3>
+          <p id="modal-highlight"></p>
+        </section>
+
+        <!-- 내 답사 기록 (날짜 · 한 줄 메모) -->
+        <section class="detail-block note-block">
+          <h3 id="modal-note-heading">내 답사 기록</h3>
+          <div class="note-row">
+            <input id="input-visit-date" type="date" class="note-input date-input" aria-label="방문 날짜" />
+            <input id="input-visit-note" type="text" class="note-input" placeholder="한 줄 감상을 남겨보세요..." maxlength="200" />
+          </div>
+        </section>
+
+        <div class="modal-actions">
+          <button id="btn-modal-visited" class="btn btn-visit">방문 체크</button>
+          <button id="btn-modal-wish" class="btn btn-wish">☆ 가보고 싶음</button>
+          <button id="btn-show-on-map" class="btn btn-ghost">구글맵에서 보기</button>
+          <a id="link-photos" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">사진 더 보기</a>
+          <a id="link-google" class="btn btn-primary" target="_blank" rel="noopener noreferrer">구글맵 길찾기</a>
+          <a id="link-naver" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">네이버 지도</a>
+          <a id="link-kakao" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">카카오맵</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 건축상 안내 모달 -->
+  <div id="guide-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="guide-title">
+    <div class="modal guide-modal">
+      <button id="btn-close-guide" class="modal-close" aria-label="닫기">×</button>
+      <div class="modal-body">
+        <h2 id="guide-title" class="modal-title">한국의 주요 건축상 안내</h2>
+        <p id="guide-subtitle" class="modal-subtitle">이 앱에 수록된 대표 건축상들을 간단히 소개합니다.</p>
+        <div id="guide-list" class="guide-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- 건축물 데이터 -->
+  <script src="buildings.js"></script>
+  <!-- 건축상 안내 데이터 -->
+  <script src="awards-guide.js"></script>
+  <!-- 다국어 사전 (KO / EN) -->
+  <script src="i18n.js"></script>
+  <!-- 앱 로직 -->
+  <script src="app.js"></script>
+</body>
+</html>
