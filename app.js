@@ -313,15 +313,19 @@ function applyLanguage(lang) {
   document.title = dict.pageTitle;
   el.appTitle.textContent = dict.appTitle;
   el.appSubtitle.textContent = dict.appSubtitle;
-  el.btnAwardsGuide.textContent = dict.awardsGuideBtn;
-  el.btnLangToggle.textContent = dict.langToggle;
-  el.btnThemeToggle.textContent = getCurrentTheme() === "dark" ? dict.themeLight : dict.themeDark;
+  el.btnAwardsGuide.title = dict.awardsGuideBtn;
+  el.btnAwardsGuide.setAttribute("aria-label", dict.awardsGuideBtn);
+  el.btnLangToggle.textContent = state.lang === "en" ? "한" : "EN";
+  el.btnThemeToggle.textContent = getCurrentTheme() === "dark" ? "☀️" : "🌙";
+  el.btnThemeToggle.title = getCurrentTheme() === "dark" ? dict.themeLight : dict.themeDark;
   el.btnGrid.textContent = dict.viewGrid;
   el.btnMap.textContent = dict.viewMap;
   el.searchInput.placeholder = dict.searchPlaceholder;
   el.btnClearSearch.setAttribute("aria-label", dict.clearSearch);
-  el.btnExportRecords.textContent = dict.btnBackup;
-  el.inputImportRecords.parentElement.childNodes[0].textContent = dict.btnRestore + " ";
+  el.btnExportRecords.title = dict.btnBackup;
+  el.btnExportRecords.setAttribute("aria-label", dict.btnBackup);
+  el.inputImportRecords.parentElement.title = dict.btnRestore;
+  el.inputImportRecords.parentElement.setAttribute("aria-label", dict.btnRestore);
   el.btnReset.textContent = dict.resetFilters;
   el.emptyTitle.textContent = dict.emptyTitle;
   el.emptyDesc.textContent = dict.emptyDesc;
@@ -397,7 +401,8 @@ function applyTheme(theme) {
   document.documentElement.setAttribute("data-theme", theme);
   localStorage.setItem(THEME_STORAGE_KEY, theme);
   const dict = t();
-  el.btnThemeToggle.textContent = theme === "dark" ? dict.themeLight : dict.themeDark;
+  el.btnThemeToggle.textContent = theme === "dark" ? "☀️" : "🌙";
+  el.btnThemeToggle.title = theme === "dark" ? dict.themeLight : dict.themeDark;
 }
 
 function escapeHtml(str) {

@@ -96,35 +96,40 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  flex-wrap: wrap;
+  gap: 10px;
+  flex-wrap: nowrap;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   min-width: 0;
+  flex: 1;
 }
 
 .brand-mark-img {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
   display: block;
   flex-shrink: 0;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+  transition: width 0.2s ease, height 0.2s ease;
 }
 
 .brand h1 {
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 800;
   letter-spacing: -0.02em;
-  line-height: 1.25;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .subtitle {
-  font-size: 12.5px;
+  font-size: 12px;
   color: var(--text-muted);
   white-space: nowrap;
   overflow: hidden;
@@ -134,28 +139,44 @@ body {
 .header-utils {
   display: flex;
   align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
+  gap: 5px;
+  flex-shrink: 0;
 }
 
-.util-btn {
+.icon-util-btn {
+  width: 34px;
+  height: 34px;
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 700;
-  padding: 7px 11px;
-  border-radius: 10px;
+  border-radius: 9px;
   cursor: pointer;
-  white-space: nowrap;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  transition: background 0.15s, border-color 0.15s;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  transition: background 0.15s, border-color 0.15s, width 0.2s, height 0.2s;
 }
 
-.util-btn:hover {
+.icon-util-btn.lang-util {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.icon-util-btn:hover {
   background: var(--surface-muted);
+}
+
+.header.scrolled .icon-util-btn {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+
+.header.scrolled .icon-util-btn.lang-util {
+  font-size: 10px;
 }
 
 .view-switch {
@@ -1313,7 +1334,7 @@ body {
     padding: 0 14px calc(36px + env(safe-area-inset-bottom));
   }
 
-  /* 모바일 고정 헤더 */
+  /* 모바일 고정 헤더 (단일 한 줄) */
   .header {
     margin: 0 -14px 12px;
     padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
@@ -1324,43 +1345,17 @@ body {
   }
 
   .brand {
-    width: 100%;
-    gap: 10px;
+    gap: 8px;
   }
 
   .brand-mark-img {
-    width: 36px;
-    height: 36px;
+    width: 34px;
+    height: 34px;
     border-radius: 10px;
-    transition: width 0.2s ease, height 0.2s ease;
-  }
-
-  .header.scrolled {
-    padding: calc(6px + env(safe-area-inset-top)) 14px 6px;
-  }
-
-  .header.scrolled .header-top {
-    gap: 4px;
-  }
-
-  .header.scrolled .brand-mark-img {
-    width: 24px;
-    height: 24px;
-    border-radius: 7px;
-  }
-
-  .header.scrolled .brand h1 {
-    font-size: 14.5px;
-  }
-
-  .header.scrolled .util-btn {
-    padding: 4px 2px;
-    font-size: 10.5px;
-    min-height: 28px;
   }
 
   .brand h1 {
-    font-size: 17.5px;
+    font-size: 16.5px;
   }
 
   .subtitle {
@@ -1368,17 +1363,34 @@ body {
   }
 
   .header-utils {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 5px;
+    gap: 4px;
   }
 
-  .util-btn {
-    padding: 7px 4px;
-    font-size: 11.5px;
-    min-height: 34px;
+  .icon-util-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
     border-radius: 8px;
+  }
+
+  .header.scrolled {
+    padding: calc(6px + env(safe-area-inset-top)) 14px 6px;
+  }
+
+  .header.scrolled .brand-mark-img {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+  }
+
+  .header.scrolled .brand h1 {
+    font-size: 15px;
+  }
+
+  .header.scrolled .icon-util-btn {
+    width: 28px;
+    height: 28px;
+    font-size: 12px;
   }
 
   /* 모바일 검색 + 뷰 전환 + 2x2 필터 */
