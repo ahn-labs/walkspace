@@ -712,6 +712,47 @@ function loadKakaoSdk(key) {
   return kakaoSdkPromise;
 }
 
+function centerKakaoMap(list, selected) {
+  if (!kakaoMapInstance || !window.kakao?.maps) return;
+
+  const isMobile = window.innerWidth <= 640;
+  const levelOffset = isMobile ? 1 : 0;
+
+  kakaoMapInstance.relayout();
+
+  if (shouldFitMapBounds) {
+    shouldFitMapBounds = false;
+    const regionGroup = state.region !== "ALL"
+      ? REGION_GROUPS.find((g) => g.key === state.region)
+      : null;
+
+    if (list.length === 1) {
+      kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(list[0].lat, list[0].lng));
+      kakaoMapInstance.setLevel(5 + levelOffset);
+    } else if (regionGroup && regionGroup.center && !state.search.trim()) {
+      kakaoMapInstance.setCenter(
+        new window.kakao.maps.LatLng(regionGroup.center.lat, regionGroup.center.lng)
+      );
+      kakaoMapInstance.setLevel(regionGroup.center.level + levelOffset);
+    } else if (list.length > 1) {
+      if (state.region === "ALL" && state.award === "ALL" && state.visitedFilter === "ALL" && !state.search.trim()) {
+        kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(36.35, 127.8));
+        kakaoMapInstance.setLevel(isMobile ? 13 : 12);
+      } else {
+        const bounds = new window.kakao.maps.LatLngBounds();
+        for (const b of list) {
+          bounds.extend(new window.kakao.maps.LatLng(b.lat, b.lng));
+        }
+        kakaoMapInstance.setBounds(bounds, 40, 40, 40, 40);
+      }
+    }
+  } else if (selected) {
+    const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
+    kakaoMapInstance.setLevel(6);
+    kakaoMapInstance.setCenter(targetPos);
+  }
+}
+
 function renderKakaoSdkPins(list, selected) {
   if (!kakaoMapInstance || !window.kakao?.maps) return;
 
@@ -721,8 +762,6 @@ function renderKakaoSdkPins(list, selected) {
   if (!kakaoInfoWindow) {
     kakaoInfoWindow = new window.kakao.maps.InfoWindow({ removable: true });
   }
-
-  const bounds = new window.kakao.maps.LatLngBounds();
 
   for (const b of list) {
     const pos = new window.kakao.maps.LatLng(b.lat, b.lng);
@@ -748,42 +787,12 @@ function renderKakaoSdkPins(list, selected) {
     });
 
     kakaoMarkers.push(marker);
-    bounds.extend(pos);
   }
 
-  if (shouldFitMapBounds) {
-    shouldFitMapBounds = false;
-    setTimeout(() => {
-      if (!kakaoMapInstance) return;
-      kakaoMapInstance.relayout();
-
-      const regionGroup = state.region !== "ALL"
-        ? REGION_GROUPS.find((g) => g.key === state.region)
-        : null;
-
-      if (list.length === 1) {
-        kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(list[0].lat, list[0].lng));
-        kakaoMapInstance.setLevel(5);
-      } else if (regionGroup && regionGroup.center && !state.search.trim()) {
-        kakaoMapInstance.setCenter(
-          new window.kakao.maps.LatLng(regionGroup.center.lat, regionGroup.center.lng)
-        );
-        kakaoMapInstance.setLevel(regionGroup.center.level);
-      } else if (list.length > 1) {
-        // 대한민국 전체일 때는 남한 중심 기준으로 깔끔하게 표시
-        if (state.region === "ALL" && state.award === "ALL" && state.visitedFilter === "ALL" && !state.search.trim()) {
-          kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(36.35, 127.8));
-          kakaoMapInstance.setLevel(13);
-        } else {
-          kakaoMapInstance.setBounds(bounds, 56, 56, 56, 56);
-        }
-      }
-    }, 60);
-  } else if (selected) {
-    const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
-    kakaoMapInstance.setLevel(6);
-    kakaoMapInstance.panTo(targetPos);
-  }
+  // 모바일 flex/order 레이아웃 계산이 끝난 뒤 중심·레벨 적용
+  requestAnimationFrame(() => {
+    setTimeout(() => centerKakaoMap(list, selected), 180);
+  });
 }
 
 // 카카오맵 뷰 렌더링
@@ -1173,6 +1182,11 @@ el.mapBuildingList.addEventListener("click", (e) => {
 });
 
 window.addEventListener("scroll", updateScrollTopButton, { passive: true });
+window.addEventListener("resize", () => {
+  if (state.view === "map" && kakaoMapInstance) {
+    kakaoMapInstance.relayout();
+  }
+});
 el.btnScrollTop.addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
