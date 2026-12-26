@@ -25,6 +25,7 @@ let kakaoSdkPromise = null;
 let kakaoMapInstance = null;
 let kakaoMarkers = [];
 let kakaoInfoWindow = null;
+let shouldFitMapBounds = true;
 
 // DOM 참조
 const el = {
@@ -756,16 +757,18 @@ function renderKakaoSdkPins(list, selected) {
     bounds.extend(pos);
   }
 
-  if (selected) {
-    const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
-    kakaoMapInstance.setCenter(targetPos);
-    if (list.length > 1) {
-      kakaoMapInstance.setLevel(12);
-    } else {
-      kakaoMapInstance.setLevel(4);
+  if (shouldFitMapBounds) {
+    shouldFitMapBounds = false;
+    if (list.length === 1) {
+      kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(list[0].lat, list[0].lng));
+      kakaoMapInstance.setLevel(5);
+    } else if (list.length > 1) {
+      kakaoMapInstance.setBounds(bounds, 48, 48, 48, 48);
     }
-  } else if (list.length > 0) {
-    kakaoMapInstance.setBounds(bounds);
+  } else if (selected) {
+    const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
+    kakaoMapInstance.setLevel(6);
+    kakaoMapInstance.panTo(targetPos);
   }
 }
 
@@ -882,6 +885,10 @@ function setView(view) {
 
   el.gridView.classList.toggle("hidden", !isGrid);
   el.mapView.classList.toggle("hidden", isGrid);
+
+  if (!isGrid) {
+    shouldFitMapBounds = true;
+  }
 
   render();
 }
@@ -1145,6 +1152,7 @@ el.mapBuildingList.addEventListener("click", (e) => {
   const btn = e.target.closest(".map-building-item");
   if (!btn) return;
   state.selectedMapId = btn.dataset.id;
+  shouldFitMapBounds = false;
   renderKakaoMapView(getFilteredBuildings());
 });
 
@@ -1155,12 +1163,14 @@ el.btnScrollTop.addEventListener("click", () => {
 
 el.searchInput.addEventListener("input", (e) => {
   state.search = e.target.value;
+  shouldFitMapBounds = true;
   el.btnClearSearch.classList.toggle("hidden", !state.search);
   render();
 });
 
 el.btnClearSearch.addEventListener("click", () => {
   state.search = "";
+  shouldFitMapBounds = true;
   el.searchInput.value = "";
   el.btnClearSearch.classList.add("hidden");
   render();
@@ -1168,16 +1178,19 @@ el.btnClearSearch.addEventListener("click", () => {
 
 el.awardFilter.addEventListener("change", (e) => {
   state.award = e.target.value;
+  shouldFitMapBounds = true;
   render();
 });
 
 el.regionFilter.addEventListener("change", (e) => {
   state.region = e.target.value;
+  shouldFitMapBounds = true;
   render();
 });
 
 el.visitedFilter.addEventListener("change", (e) => {
   state.visitedFilter = e.target.value;
+  shouldFitMapBounds = true;
   render();
 });
 
@@ -1195,6 +1208,7 @@ el.btnReset.addEventListener("click", () => {
   state.award = "ALL";
   state.region = "ALL";
   state.visitedFilter = "ALL";
+  shouldFitMapBounds = true;
   el.searchInput.value = "";
   el.awardFilter.value = "ALL";
   el.regionFilter.value = "ALL";
