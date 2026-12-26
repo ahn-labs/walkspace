@@ -43,11 +43,14 @@ const el = {
   emptyTitle: document.querySelector(".empty-title"),
   emptyDesc: document.querySelector(".empty-desc"),
 
-  mapSidebarTitle: document.querySelector(".map-sidebar-title"),
+  mapSidebar: document.getElementById("map-sidebar"),
+  btnToggleMapList: document.getElementById("btn-toggle-map-list"),
+  mapSidebarTitle: document.getElementById("map-sidebar-title"),
   mapBuildingList: document.getElementById("map-building-list"),
   kakaoMapContainer: document.getElementById("kakao-map-container"),
   kakaoSdkMap: document.getElementById("kakao-sdk-map"),
   kakaoMapPreview: document.getElementById("kakao-map-preview"),
+  mapSelectedThumb: document.getElementById("map-selected-thumb"),
   mapSelectedInfo: document.getElementById("map-selected-info"),
   btnMapDetail: document.getElementById("btn-map-detail"),
   linkMapKakao: document.getElementById("link-map-kakao"),
@@ -773,10 +776,26 @@ function renderKakaoSdkPins(list, selected) {
 
     window.kakao.maps.event.addListener(marker, "click", () => {
       state.selectedMapId = b.id;
+      shouldFitMapBounds = false;
       const tr = getBuildingText(b, state.lang);
+      const awardLabel = translateAwardLabel(b.awards[0]?.label || "", state.lang);
+      el.mapSelectedThumb.innerHTML = b.photo
+        ? `<img src="${escapeHtml(b.photo)}" alt="${escapeHtml(tr.name)}" referrerpolicy="no-referrer" />`
+        : "🏛️";
+      const d = getDistanceText(b);
+      el.mapSelectedInfo.innerHTML = `
+        <strong>${escapeHtml(tr.name)}${isVisited(b.id) ? ` <span class="map-visited-badge">${escapeHtml(t().visitShort)}</span>` : ""}</strong>
+        <span>${escapeHtml(tr.region)}${d ? " · " + d : ""} · ${escapeHtml(tr.address)}</span>
+      `;
+      el.btnMapDetail.onclick = () => openModal(b);
+      el.linkMapKakao.href = buildKakaoMapUrl(b);
+      el.mapBuildingList.querySelectorAll(".map-building-item").forEach((item) => {
+        item.classList.toggle("active", item.dataset.id === b.id);
+      });
+
       const wrap = document.createElement("div");
       wrap.className = "kakao-popup";
-      wrap.innerHTML = `<strong>${escapeHtml(tr.name)}</strong><span>${escapeHtml(tr.region)} · ${escapeHtml(translateAwardLabel(b.awards[0]?.label || "", state.lang))}</span>`;
+      wrap.innerHTML = `<strong>${escapeHtml(tr.name)}</strong><span>${escapeHtml(tr.region)} · ${escapeHtml(awardLabel)}</span>`;
       const btn = document.createElement("button");
       btn.type = "button";
       btn.textContent = t().mapDetailBtn;
@@ -834,10 +853,17 @@ function renderKakaoMapView(list) {
   const kakaoMapUrl = buildKakaoMapUrl(selected);
   const kakaoDirUrl = buildKakaoDirectionsUrl(selected);
 
+  // 선택된 건물 썸네일 + 요약 갱신
+  el.mapSelectedThumb.innerHTML = selected.photo
+    ? `<img src="${escapeHtml(selected.photo)}" alt="${escapeHtml(selTr.name)}" referrerpolicy="no-referrer" />`
+    : "🏛️";
+  const selDist = getDistanceText(selected);
+  const selDistPart = selDist ? ` · ${selDist}` : "";
   el.mapSelectedInfo.innerHTML = `
     <strong>${escapeHtml(selTr.name)}${isVisited(selected.id) ? ` <span class="map-visited-badge">${escapeHtml(dict.visitShort)}</span>` : ""}</strong>
-    <span>${escapeHtml(selTr.address)}</span>
+    <span>${escapeHtml(selTr.region)}${selDistPart} · ${escapeHtml(selTr.address)}</span>
   `;
+  el.mapSidebarTitle.textContent = `${dict.mapSidebarTitle} (${list.length})`;
   el.btnMapDetail.onclick = () => openModal(selected);
   el.linkMapKakao.href = kakaoMapUrl;
 
@@ -1178,11 +1204,20 @@ el.inputImportRecords.addEventListener("change", (e) => {
   reader.readAsText(file);
 });
 
+el.btnToggleMapList.addEventListener("click", () => {
+  if (window.innerWidth <= 640) {
+    el.mapSidebar.classList.toggle("open");
+  }
+});
+
 el.mapBuildingList.addEventListener("click", (e) => {
   const btn = e.target.closest(".map-building-item");
   if (!btn) return;
   state.selectedMapId = btn.dataset.id;
   shouldFitMapBounds = false;
+  if (window.innerWidth <= 640) {
+    el.mapSidebar.classList.remove("open");
+  }
   renderKakaoMapView(getFilteredBuildings());
 });
 

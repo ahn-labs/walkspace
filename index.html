@@ -125,8 +125,11 @@
     <!-- 지도 뷰 (카카오맵) -->
     <section id="map-view" class="map-section hidden">
       <div class="map-layout">
-        <aside class="map-sidebar">
-          <div class="map-sidebar-title">목록에서 건물 선택</div>
+        <aside class="map-sidebar" id="map-sidebar">
+          <button type="button" id="btn-toggle-map-list" class="map-list-toggle">
+            <span id="map-sidebar-title" class="map-sidebar-title">목록에서 건물 선택</span>
+            <span class="map-list-arrow" aria-hidden="true">▾</span>
+          </button>
           <ul id="map-building-list" class="map-building-list"></ul>
         </aside>
         <div class="map-frame-wrap">
@@ -135,10 +138,13 @@
             <div id="kakao-map-preview" class="kakao-preview-card"></div>
           </div>
           <div class="map-footer">
-            <div id="map-selected-info" class="map-selected-info"></div>
+            <div class="map-selected-card">
+              <div id="map-selected-thumb" class="map-selected-thumb"></div>
+              <div id="map-selected-info" class="map-selected-info"></div>
+            </div>
             <div class="map-footer-actions">
-              <button id="btn-map-detail" class="btn btn-ghost">상세 보기</button>
-              <a id="link-map-kakao" class="btn btn-kakao" target="_blank" rel="noopener noreferrer">카카오맵 열기</a>
+              <button id="btn-map-detail" class="btn btn-primary">상세 보기</button>
+              <a id="link-map-kakao" class="btn btn-kakao" target="_blank" rel="noopener noreferrer">카카오맵</a>
             </div>
           </div>
         </div>

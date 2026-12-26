@@ -762,12 +762,30 @@ body {
   max-width: 100%;
 }
 
+.map-list-toggle {
+  width: 100%;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--border);
+  cursor: default;
+  color: var(--text);
+}
+
+.map-list-arrow {
+  display: none;
+  font-size: 14px;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
 .map-sidebar-title {
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 700;
   color: var(--text-muted);
-  padding: 14px 16px 10px;
-  border-bottom: 1px solid var(--border);
 }
 
 .map-building-list {
@@ -988,25 +1006,69 @@ body {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  flex-wrap: wrap;
-  padding: 12px 16px;
+  padding: 12px 14px;
   border-top: 1px solid var(--border);
   background: var(--surface);
 }
 
+.map-selected-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  flex: 1;
+}
+
+.map-selected-thumb {
+  width: 56px;
+  height: 44px;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--surface-muted);
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.map-selected-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.map-selected-info {
+  min-width: 0;
+}
+
 .map-selected-info strong {
   display: block;
-  font-size: 14.5px;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .map-selected-info span {
-  font-size: 12.5px;
+  display: block;
+  font-size: 12px;
   color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .map-footer-actions {
   display: flex;
-  gap: 8px;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.map-footer-actions .btn {
+  padding: 9px 12px;
+  font-size: 12.5px;
+  white-space: nowrap;
 }
 
 /* 빈 상태 */
@@ -1498,33 +1560,57 @@ body {
     font-size: 12px;
   }
 
-  /* 모바일 지도 뷰: 지도 위, 세로 건물 목록 아래 (가로 스크롤 없음) */
+  /* 모바일 지도 뷰: 시원한 지도 + 선택 카드 + 접이식 목록 */
   .map-layout {
     grid-template-columns: 1fr;
     min-height: auto;
   }
 
+  .map-frame-wrap {
+    order: 1;
+  }
+
   .map-sidebar {
     order: 2;
-    max-height: 250px;
+    max-height: none;
     border-right: none;
     border-top: 1px solid var(--border);
     overflow: hidden;
   }
 
-  .map-sidebar-title {
-    padding: 10px 14px 6px;
+  .map-list-toggle {
+    cursor: pointer;
+    padding: 12px 14px;
+    background: var(--bg);
+    border-bottom: none;
+  }
+
+  .map-list-arrow {
+    display: inline-block;
+  }
+
+  .map-sidebar.open .map-list-toggle {
+    border-bottom: 1px solid var(--border);
+  }
+
+  .map-sidebar.open .map-list-arrow {
+    transform: rotate(180deg);
   }
 
   .map-building-list {
-    display: flex;
+    display: none;
     flex-direction: column;
     width: 100%;
     max-width: 100%;
+    max-height: 260px;
     overflow-x: hidden;
     overflow-y: auto;
-    padding: 6px 12px 12px;
+    padding: 8px 12px 12px;
     gap: 6px;
+  }
+
+  .map-sidebar.open .map-building-list {
+    display: flex;
   }
 
   .map-building-list li {
@@ -1540,35 +1626,19 @@ body {
     background: var(--surface);
   }
 
-  .map-frame-wrap {
-    order: 1;
-  }
-
   .kakao-map-panel {
-    min-height: 360px;
+    min-height: 400px;
     padding: 14px;
   }
 
   .kakao-sdk-map {
-    height: 360px;
-  }
-
-  .kakao-preview-body {
-    padding: 14px 15px 16px;
-  }
-
-  .scroll-top-btn {
-    right: 16px;
-    bottom: calc(18px + env(safe-area-inset-bottom));
-    width: 44px;
-    height: 44px;
-  }
-
-  .map-canvas {
-    height: 340px;
+    height: 420px;
   }
 
   .map-footer {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
     padding: 12px 14px;
   }
 
@@ -1576,6 +1646,11 @@ body {
     width: 100%;
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .map-footer-actions .btn {
+    min-height: 40px;
   }
 
   /* 모바일 바텀시트 스타일 모달 */
