@@ -1124,5 +1124,188 @@ const BUILDINGS = [
     description:
       "딱딱하고 권위적인 보건소 이미지를 벗어나 지역민이 편안하게 드나들 수 있도록 밝은 채광과 역동적인 곡선 조형미를 결합해 지역 정체성을 살렸습니다.",
     highlight: "파도와 고래를 연상시키는 경쾌한 지붕선과 따뜻한 진입 마당을 감상해 보세요."
+  },
+  // === 2010~2018 서울특별시 건축상 대상 & 대구광역시 건축상 대상 ===
+  {
+    id: "place-1-samseong",
+    name: "PLACE 1 (플레이스 1)",
+    englishName: "PLACE 1 Samseong",
+    region: "서울",
+    address: "서울특별시 강남구 영동대로96길 26",
+    lat: 37.5094,
+    lng: 127.0642,
+    architect: "김찬중 (더시스템랩 건축사사무소)",
+    completedYear: 2017,
+    awards: [
+      { category: "서울특별시 건축상", label: "2018 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMzFfMjk4%2FMDAxNTQ4ODkxMDgzNTM1.QtTmKUjsDCSlFFz3Cu6mDk_ci3mkFpH0dhpp-aJ0g_og.WA301bYLCiF4DhZlPxE-svUBZyHifwgbIQd0V3TAdHQg.JPEG.laquint%2F_DSC0908ec.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMzFfMjk4%2FMDAxNTQ4ODkxMDgzNTM1.QtTmKUjsDCSlFFz3Cu6mDk_ci3mkFpH0dhpp-aJ0g_og.WA301bYLCiF4DhZlPxE-svUBZyHifwgbIQd0V3TAdHQg.JPEG.laquint%2F_DSC0908ec.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMzFfMjM0%2FMDAxNTQ4ODkxMDgzODYw.6hIkX5WRVsBviJlTBYUhFPWtQGkaVgy25VR8yK5Ob3gg.7tsM8hYTD2P4J6bI3jzCUqwhjzgtFFCF1hEzpuA-Qmcg.JPEG.laquint%2F_DSC0913ec.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxOTAxMzFfMzUg%2FMDAxNTQ4ODkxMDgyNTA3.oorS-Q8i1HuDScd8uGqNBcuzJVFCrJSMqK-rbj4J91wg.KhI0ra1cSxOqpQa7rYyvQgP6-6adYNrJcB7dCVBiDmAg.JPEG.laquint%2F_DSC0905ec.jpg&type=sc960_832"
+    ],
+    summary: "삼성동 도심에 맑은 유리 프리즘과 정교한 수직 프레임으로 열린 공간감을 만든 복합 사옥.",
+    description:
+      "일반적인 닫힌 은행·오피스 빌딩과 달리, 투명한 유리 외피와 층층이 열리는 중정, 공공 휴게 공간을 결합해 도심의 가로 풍경을 시원하게 바꿔 놓았습니다.",
+    highlight: "정교한 커튼월 디테일과 저층부에 열린 도심형 광장 구성을 살펴보세요."
+  },
+  {
+    id: "hannae-forest-wisdom",
+    name: "한내 지혜의 숲",
+    englishName: "Hannae Forest of Wisdom",
+    region: "서울",
+    address: "서울특별시 노원구 마들로 86-17",
+    lat: 37.6251,
+    lng: 127.0642,
+    architect: "장윤규 (운생동건축사사무소)",
+    completedYear: 2016,
+    awards: [
+      { category: "서울특별시 건축상", label: "2017 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzA5MDlfNzEg%2FMDAxNTA0OTUxODMzNzA5.8m_IKqdlZKjaeN7WjFPcvCIeeSTrDiEbMtyzwUTAWrEg.g8WIdOFASdeSbOtmUrWFmIvlX0lbZ_7lbHuP-j81H4Eg.JPEG.yamako05%2F2016-08-09_105806.jpg&type=sc960_832",
+    summary: "한내근린공원의 나무를 닮은 박공지붕 군집으로 동네 주민의 책 쉼터를 빚은 공공건축.",
+    description:
+      "작은 규모지만 박공지붕을 리드미컬하게 겹쳐 숲속 마을 같은 풍경을 만들었습니다. 공원을 찾은 주민과 아이들이 자연스럽게 드나드는 따뜻한 동네 도서관입니다.",
+    highlight: "연속된 삼각 박공지붕이 공원의 수목과 만들어내는 경쾌한 스카이라인을 감상해 보세요."
+  },
+  {
+    id: "gusan-library-village",
+    name: "구산동도서관마을",
+    englishName: "Gusan-dong Library Village",
+    region: "서울",
+    address: "서울특별시 은평구 연서로13길 29-23",
+    lat: 37.6119,
+    lng: 126.9125,
+    architect: "최재원 (디자인그룹오즈)",
+    completedYear: 2015,
+    awards: [
+      { category: "서울특별시 건축상", label: "2016 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTEwMTVfODMg%2FMDAxNjM0MjUzNzIzNTA3.7LPQmO0U_OtZwDjCiD5uzC82G-9OwZd2yNx156NxEKsg.Eawnk0mRJ1b2V2clIZeXY4u1KYnhDLWb2CEhON4Pz5Mg.JPEG.geou%2F20211014_162156.jpg&type=sc960_832",
+    summary: "오래된 다세대 주택 3채를 허물지 않고 골목째 이어 붙여 만든 독창적인 마을형 도서관.",
+    description:
+      "주민들의 서명으로 탄생한 도서관으로, 기존 주택의 벽돌과 골목길을 내부 서가·열람실로 그대로 살려 ‘마을 전체가 도서관’이 되는 감동적인 재생 건축을 완성했습니다.",
+    highlight: "옛 골목길이 실내 서가 복도로 바뀌어 있는 독특한 공간 경험을 직접 걸어보세요."
+  },
+  {
+    id: "yoon-dongju-museum",
+    name: "윤동주문학관",
+    englishName: "Yun Dong-ju Literature House",
+    region: "서울",
+    address: "서울특별시 종로구 창의문로 119",
+    lat: 37.5924,
+    lng: 126.9669,
+    architect: "이소진 (아뜰리에 리옹 서울)",
+    completedYear: 2012,
+    awards: [
+      { category: "서울특별시 건축상", label: "2014 서울특별시 건축상 대상" }
+    ],
+    photo: "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9C%A4%EB%8F%99%EC%A3%BC%EB%AC%B8%ED%95%99%EA%B4%80_180707_01.jpg?width=960",
+    photos: [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9C%A4%EB%8F%99%EC%A3%BC%EB%AC%B8%ED%95%99%EA%B4%80_180707_01.jpg?width=960",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/%EC%9C%A4%EB%8F%99%EC%A3%BC_%EB%AC%B8%ED%95%99%EA%B4%80_180707_02.jpg?width=960",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Yoon_Dongju_02_(7869285798).jpg?width=960"
+    ],
+    summary: "버려진 청운수도가압장의 물탱크를 ‘열린 우물’과 사색의 방으로 바꾼 시적인 재생 건축.",
+    description:
+      "인왕산 자락의 폐쇄된 물탱크 2개를 허물지 않고, 천장을 튼 ‘열린 우물’과 어두운 ‘닫힌 우물’ 전시실로 되살려 윤동주 시인의 시 세계를 공간으로 빚어냈습니다.",
+    highlight: "물탱크 천장이 뚫려 하늘만 네모나게 보이는 제2전시실(열린 우물)의 고요한 울림이 압권입니다."
+  },
+  {
+    id: "sema-bukseoul",
+    name: "서울시립 북서울미술관",
+    englishName: "SeMA, Buk-Seoul Museum of Art",
+    region: "서울",
+    address: "서울특별시 노원구 동일로 1238",
+    lat: 37.6407,
+    lng: 127.0668,
+    architect: "한종률 (삼우종합건축사사무소)",
+    completedYear: 2013,
+    awards: [
+      { category: "서울특별시 건축상", label: "2013 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5090%2F2013%2F09%2F10%2F20130910000126_0_59_20130910094805.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5090%2F2013%2F09%2F10%2F20130910000126_0_59_20130910094805.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131116_171%2Fksjnn_1384606661014fgFXn_JPEG%2FIMG_2257.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20160903_276%2Fmshmsc_1472879339639ku8Cr_JPEG%2F%25BC%25AD%25BF%25EF%25BD%25C3%25B8%25B3_%25BA%25CF%25BC%25AD%25BF%25EF%25B9%25CC%25BC%25FA%25B0%25FC_%25282%2529.JPG&type=sc960_832"
+    ],
+    summary: "공원의 지형을 그대로 타고 흐르는 지붕과 열린 마당으로 일상 속 미술관을 구현한 수작.",
+    description:
+      "등나무근린공원과 경계 없이 어우러지도록 지형을 따라 부드럽게 내려앉은 저층 미술관입니다. 전시를 보지 않더라도 산책하며 오르내릴 수 있는 열린 지붕 정원이 사랑받습니다.",
+    highlight: "공원에서 미술관 옥상 잔디로 이어지는 완만한 경사로와 밝은 로비를 걸어보세요."
+  },
+  {
+    id: "ssu-student-union",
+    name: "숭실대학교 학생회관",
+    englishName: "Soongsil University Student Union",
+    region: "서울",
+    address: "서울특별시 동작구 상도로 369",
+    lat: 37.4963,
+    lng: 126.9572,
+    architect: "최문규 (가아건축사사무소)",
+    completedYear: 2011,
+    awards: [
+      { category: "서울특별시 건축상", label: "2012 서울특별시 건축상 대상" },
+      { category: "한국건축문화대상", label: "2013 한국건축문화대상 민간 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5035%2F2012%2F08%2F25%2F2012082525546715.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5035%2F2012%2F08%2F25%2F2012082525546715.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxODAxMjBfMjAy%2FMDAxNTE2MzgzNDY5Mzc0.608rx_hvaUl9yDb-ZOfNEN6rgyQOpKKTRfWzuVDb2Ykg.snyNnt0g0NaLsQ1Gv3fayiFETWjUbyTQhM9geE5JYoIg.JPEG.laquint%2F_DSC5961.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20130204_20%2Fviewpt_1359954600047vyiyb_JPEG%2FSPACE_SU_201106_035.jpg&type=sc960_832"
+    ],
+    summary: "경사진 캠퍼스 지형 속에 거대한 계단식 거리와 테라스를 품어낸 학생들의 열린 광장.",
+    description:
+      "숭실대의 가파른 단차를 건축적 즐거움으로 바꾼 대표작입니다. 붉은 벽돌과 투명한 유리, 길게 이어지는 외부 계단이 캠퍼스의 위아래를 자연스럽게 이어줍니다.",
+    highlight: "건물을 관통해 오르는 거대한 외부 계단과 층층이 열리는 테라스에서 캠퍼스를 내려다보세요."
+  },
+  {
+    id: "times-square-seoul",
+    name: "영등포 타임스퀘어",
+    englishName: "Times Square Seoul",
+    region: "서울",
+    address: "서울특별시 영등포구 영중로 15",
+    lat: 37.5170,
+    lng: 126.9032,
+    architect: "이필훈 (정림건축종합건축사사무소)",
+    completedYear: 2009,
+    awards: [
+      { category: "서울특별시 건축상", label: "2010 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20101014_173%2Fawaromi_1287044488872RTOR5_JPEG%2F%25C5%25B8%25C0%25D3%25BD%25BA%25C4%25F9%25BE%25EE-01.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20101014_173%2Fawaromi_1287044488872RTOR5_JPEG%2F%25C5%25B8%25C0%25D3%25BD%25BA%25C4%25F9%25BE%25EE-01.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20101014_246%2Fawaromi_1287044489852A7AX3_JPEG%2F%25C5%25B8%25C0%25D3%25BD%25BA%25C4%25F9%25BE%25EE-06.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20101014_53%2Fawaromi_1287041854564ss4qm_JPEG%2FIMG_9666.jpg&type=sc960_832"
+    ],
+    summary: "거대한 유리 아트리움으로 영등포 도심에 빛과 활력을 불어넣은 복합쇼핑공간.",
+    description:
+      "옛 방직공장 부지를 복합문화공간으로 재생하며, 5층 높이의 투명한 중앙 아트리움을 통해 실내에서도 하늘과 자연광을 온전히 느끼게 설계했습니다.",
+    highlight: "중앙 아트리움의 압도적인 유리 지붕과 옛 경성방직 사무동 보존 건물의 대비를 살펴보세요."
+  },
+  {
+    id: "daegu-samsung-creative",
+    name: "대구삼성창조캠퍼스",
+    englishName: "Daegu Samsung Creative Campus",
+    region: "대구",
+    address: "대구광역시 북구 호암로 51",
+    lat: 35.8857,
+    lng: 128.5964,
+    architect: "삼우종합건축사사무소",
+    completedYear: 2017,
+    awards: [
+      { category: "대구광역시 건축상", label: "2018 대구광역시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDExMjBfMjY4%2FMDAxNzMyMDg5MzAxNDA4.0_exd35x1bGryaysmPC5LqFtjHp2DOLOR4lkDh81yh4g.jsx4swZbctC05e-TihXWowXWM03ajcbDw8kPCSNb3cwg.JPEG%2Finside_1_middle_img.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDExMjBfMjY4%2FMDAxNzMyMDg5MzAxNDA4.0_exd35x1bGryaysmPC5LqFtjHp2DOLOR4lkDh81yh4g.jsx4swZbctC05e-TihXWowXWM03ajcbDw8kPCSNb3cwg.JPEG%2Finside_1_middle_img.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTExMTJfNzYg%2FMDAxNjM2NzEwOTU3MDA1.pkC4iFsKvS935kupq2dA_xonYrTcz8KLkJdS4RttLiog.h3txZH-AwDQzjmrHzlUiE7c96CJU5-HdAjM5bJZUe8Qg.JPEG.hohong21%2FIMG_2608.JPG&type=sc960_832"
+    ],
+    summary: "옛 제일모직 공장의 근대 붉은 벽돌 유산을 시민 문화·창업 공간으로 되살린 대구 대표 재생 건축.",
+    description:
+      "오랜 산업 유산인 제일모직 기숙사와 공장 건물을 보존·리모델링하고 넓은 잔디광장과 현대적 문화시설을 결합해 대구 도심의 활기찬 명소로 탈바꿈시켰습니다.",
+    highlight: "고풍스러운 붉은 벽돌 건물들과 넓은 잔디광장, 현대식 파빌리온이 어우러지는 풍경이 매력적입니다."
   }
 ];

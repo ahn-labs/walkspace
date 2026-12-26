@@ -463,7 +463,25 @@ function populateFilters() {
   }
 
   el.awardFilter.innerHTML = `<option value="ALL">${escapeHtml(dict.allAwards)}</option>`;
-  for (const award of [...awards].sort((a, b) => a.localeCompare(b, "ko"))) {
+  const preferredOrder = [
+    "한국건축문화대상",
+    "한국건축가협회상",
+    "서울특별시 건축상",
+    "부산다운 건축상",
+    "대구광역시 건축상",
+    "경상북도 건축문화상",
+    "제주건축문화대상",
+    "김수근건축상"
+  ];
+  const sortedAwards = [...awards].sort((a, b) => {
+    const ia = preferredOrder.indexOf(a);
+    const ib = preferredOrder.indexOf(b);
+    if (ia !== -1 && ib !== -1) return ia - ib;
+    if (ia !== -1) return -1;
+    if (ib !== -1) return 1;
+    return a.localeCompare(b, "ko");
+  });
+  for (const award of sortedAwards) {
     const opt = document.createElement("option");
     opt.value = award;
     opt.textContent = state.lang === "en" ? (AWARD_CAT_EN[award] || award) : award;

@@ -556,6 +556,70 @@ const BUILDING_EN = {
     summary: "A friendly civic health center expressing Yeongdeok's sea heritage through a graceful curved roof.",
     description: "Replacing rigid institutional design with abundant daylight and sweeping curves inspired by whales and waves, the center feels warm and welcoming to residents.",
     highlight: "Look up at the playful curved roofline evoking Yeongdeok's coastal identity."
+  },
+  "place-1-samseong": {
+    name: "PLACE 1 Samseong",
+    architect: "Kim Chan-joong (The System Lab)",
+    address: "26 Yeongdong-daero 96-gil, Gangnam-gu, Seoul",
+    summary: "A crystalline glass headquarters bringing crisp geometry and open public lounges to Samseong-dong.",
+    description: "Opening up the conventional closed bank-office typology with transparent facades, layered courtyards, and generous civic seating.",
+    highlight: "Notice the refined curtain-wall rhythm and inviting ground-floor plaza."
+  },
+  "hannae-forest-wisdom": {
+    name: "Hannae Forest of Wisdom",
+    architect: "Jang Yoon-gyoo (Unsangdong Architects)",
+    address: "86-17 Madeul-ro, Nowon-gu, Seoul",
+    summary: "A cluster of gabled timber roofs nestled like a village among neighborhood park trees.",
+    description: "Modest in scale yet rich in warmth, the rhythmic peaked roofs invite park strollers and children into a beloved community reading refuge.",
+    highlight: "Admire the playful skyline of repeating gables mingling with mature park foliage."
+  },
+  "gusan-library-village": {
+    name: "Gusan-dong Library Village",
+    architect: "Choi Jae-won (Design Group OZ)",
+    address: "29-23 Yeonseo-ro 13-gil, Eunpyeong-gu, Seoul",
+    summary: "Three aging brick houses stitched together with their alleyways to form a village-scale library.",
+    description: "Born from a grassroots resident petition, the project keeps original brick walls and narrow alleys intact, turning the whole neighborhood into a shared reading room.",
+    highlight: "Walk down the former outdoor alley now reborn as a sunlit bookshelf corridor."
+  },
+  "yoon-dongju-museum": {
+    name: "Yun Dong-ju Literature House",
+    architect: "Lee So-jin (Atelier Liyeo Seoul)",
+    address: "119 Changuimun-ro, Jongno-gu, Seoul",
+    summary: "An abandoned water-pressure station reborn as a poetic museum honoring poet Yun Dong-ju.",
+    description: "Preserving two concrete water tanks beneath Inwangsan Mountain, the museum transforms them into an open sky-framed 'Open Well' and a silent 'Closed Well' gallery.",
+    highlight: "Stand in the Open Well gallery where the sky is framed above raw concrete walls."
+  },
+  "sema-bukseoul": {
+    name: "SeMA, Buk-Seoul Museum of Art",
+    architect: "Han Jong-ryul (Samoo Architects)",
+    address: "1238 Dongil-ro, Nowon-gu, Seoul",
+    summary: "A park-integrated museum whose sweeping green roof flows continuously with the hillside.",
+    description: "Blurring the line between park and building, visitors stroll freely across its landscaped roof even without entering the galleries.",
+    highlight: "Follow the gentle landscaped ramp connecting the park straight to the museum rooftop."
+  },
+  "ssu-student-union": {
+    name: "Soongsil University Student Union",
+    architect: "Choi Moon-kyu (Gaa Architects)",
+    address: "369 Sangdo-ro, Dongjak-gu, Seoul",
+    summary: "A lively stepped street and terraced plaza carved across a steep campus slope.",
+    description: "Turning elevation change into architectural delight, brick, glass, and an expansive outdoor stair connect upper and lower campus life seamlessly.",
+    highlight: "Climb the dramatic open stair cutting through the building for sweeping campus views."
+  },
+  "times-square-seoul": {
+    name: "Times Square Seoul",
+    architect: "Lee Pil-hoon (Junglim Architecture)",
+    address: "15 Yeongjung-ro, Yeongdeungpo-gu, Seoul",
+    summary: "A sunlit five-story glass atrium revitalizing a historic textile mill site in Yeongdeungpo.",
+    description: "Flooding a massive urban shopping complex with daylight while preserving the adjacent historic Gyeongseong Spinning office building.",
+    highlight: "Look up beneath the soaring glass roof and spot the preserved heritage office next door."
+  },
+  "daegu-samsung-creative": {
+    name: "Daegu Samsung Creative Campus",
+    architect: "Samoo Architects & Engineers",
+    address: "51 Hoam-ro, Buk-gu, Daegu",
+    summary: "Historic red-brick Cheil Industries mill buildings reborn as a lively civic and creative park.",
+    description: "Preserving industrial heritage dormitories and factories alongside expansive lawns and modern cultural pavilions in central Daegu.",
+    highlight: "Enjoy the contrast between vintage red-brick halls, open lawns, and crisp modern pavilions."
   }
 };
 

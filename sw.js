@@ -1,4 +1,4 @@
-const CACHE_NAME = "walk-the-space-v7";
+const CACHE_NAME = "walk-the-space-v8";
 const APP_SHELL = [
   "./",
   "./index.html",
