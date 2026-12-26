@@ -41,6 +41,12 @@
   padding: 0;
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Malgun Gothic", sans-serif;
   background: var(--bg);
@@ -740,8 +746,10 @@ body {
 
 .map-layout {
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 280px minmax(0, 1fr);
   min-height: 560px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .map-sidebar {
@@ -750,6 +758,8 @@ body {
   display: flex;
   flex-direction: column;
   max-height: 620px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .map-sidebar-title {
@@ -806,6 +816,9 @@ body {
 .map-frame-wrap {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 
 /* 카카오맵 패널 */
@@ -1503,7 +1516,10 @@ body {
   }
 
   .map-building-list {
+    display: flex;
     flex-direction: row;
+    width: 100%;
+    max-width: 100%;
     overflow-x: auto;
     overflow-y: hidden;
     padding: 6px 12px 12px;

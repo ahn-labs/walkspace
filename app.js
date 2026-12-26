@@ -890,10 +890,15 @@ function renderKakaoMapView(list) {
   `;
 }
 
-// 최상단 이동 플로팅 버튼 및 헤더 압축 상태 갱신
+// 최상단 이동 플로팅 버튼 및 헤더 압축 상태 갱신 (떨림 방지 히스테리시스)
 function updateScrollTopButton() {
   const y = window.scrollY;
-  el.header.classList.toggle("scrolled", y > 40);
+  const isScrolled = el.header.classList.contains("scrolled");
+  if (!isScrolled && y > 80) {
+    el.header.classList.add("scrolled");
+  } else if (isScrolled && y < 16) {
+    el.header.classList.remove("scrolled");
+  }
   const show = state.view === "grid" && y > 360;
   el.btnScrollTop.classList.toggle("hidden", !show);
 }
