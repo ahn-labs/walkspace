@@ -172,12 +172,14 @@ const REGION_EN = {
 };
 
 const REGION_GROUPS = [
-  { key: "수도권", en: "Capital Area", members: ["서울", "인천", "경기"] },
-  { key: "강원권", en: "Gangwon", members: ["강원"] },
-  { key: "충청권", en: "Chungcheong", members: ["세종", "충북", "충남"] },
-  { key: "영남권", en: "Yeongnam", members: ["대구", "경북", "부산", "경남"] },
-  { key: "호남권", en: "Honam", members: ["전북", "전남"] },
-  { key: "제주권", en: "Jeju", members: ["제주"] }
+  { key: "서울", label: "서울", en: "Seoul", members: ["서울"] },
+  { key: "인천·경기", label: "인천 · 경기", en: "Incheon · Gyeonggi", members: ["인천", "경기"] },
+  { key: "부산·경남", label: "부산 · 경남", en: "Busan · Gyeongnam", members: ["부산", "경남"] },
+  { key: "대구·경북", label: "대구 · 경북", en: "Daegu · Gyeongbuk", members: ["대구", "경북"] },
+  { key: "충청·세종", label: "충청 · 세종", en: "Chungcheong · Sejong", members: ["세종", "충북", "충남"] },
+  { key: "강원", label: "강원", en: "Gangwon", members: ["강원"] },
+  { key: "전북·전남", label: "전북 · 전남", en: "Jeonbuk · Jeonnam", members: ["전북", "전남"] },
+  { key: "제주", label: "제주", en: "Jeju", members: ["제주"] }
 ];
 
 const AWARD_CAT_EN = {

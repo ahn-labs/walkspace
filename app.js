@@ -548,28 +548,12 @@ function populateFilters() {
 
   el.regionFilter.innerHTML = `<option value="ALL">${escapeHtml(dict.allRegions)}</option>`;
   for (const group of REGION_GROUPS) {
-    const present = group.members.filter((m) => regions.has(m));
-    if (present.length === 0) continue;
-
-    const groupLabel = state.lang === "en" ? group.en : group.key;
-    const og = document.createElement("optgroup");
-    og.label = groupLabel;
-
-    if (present.length > 1) {
-      const allOpt = document.createElement("option");
-      allOpt.value = `ZONE:${group.key}`;
-      allOpt.textContent = state.lang === "en" ? `All ${group.en}` : `${group.key} 전체`;
-      og.appendChild(allOpt);
-    }
-
-    for (const region of present) {
-      const opt = document.createElement("option");
-      opt.value = region;
-      opt.textContent = state.lang === "en" ? (REGION_EN[region] || region) : region;
-      og.appendChild(opt);
-    }
-
-    el.regionFilter.appendChild(og);
+    const present = group.members.some((m) => regions.has(m));
+    if (!present) continue;
+    const opt = document.createElement("option");
+    opt.value = group.key;
+    opt.textContent = state.lang === "en" ? group.en : group.label;
+    el.regionFilter.appendChild(opt);
   }
   el.regionFilter.value = prevRegion;
 }
@@ -588,10 +572,9 @@ function getFilteredBuildings() {
 
   const list = BUILDINGS.filter((b) => {
     if (state.region !== "ALL") {
-      if (state.region.startsWith("ZONE:")) {
-        const zoneKey = state.region.slice(5);
-        const group = REGION_GROUPS.find((g) => g.key === zoneKey);
-        if (!group || !group.members.includes(b.region)) return false;
+      const group = REGION_GROUPS.find((g) => g.key === state.region);
+      if (group) {
+        if (!group.members.includes(b.region)) return false;
       } else if (b.region !== state.region) {
         return false;
       }
