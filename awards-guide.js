@@ -24,6 +24,11 @@ const AWARD_GUIDE = {
       name: "부산다운 건축상",
       org: "부산광역시",
       desc: "부산의 지형과 바다·도시 경관에 어울리는 우수한 건축물을 발굴해 시상하는 대표 지자체 건축상입니다."
+    },
+    {
+      name: "제주건축문화대상",
+      org: "대한건축사협회 제주특별자치도건축사회 등",
+      desc: "제주의 자연·돌담·풍토와 조화를 이루며 지역의 품격을 높인 우수 건축물을 매년 선정하는 상입니다."
     }
   ],
   en: [
@@ -51,6 +56,11 @@ const AWARD_GUIDE = {
       name: "Busan Architecture Award",
       org: "Busan Metropolitan City",
       desc: "Celebrates standout architecture responding creatively to Busan's dramatic coastline, hills, and civic life."
+    },
+    {
+      name: "Jeju Architecture Award",
+      org: "Jeju Institute of Registered Architects",
+      desc: "Honors contemporary works that respond thoughtfully to Jeju Island's volcanic terrain, stone walls, and climate."
     }
   ]
 };

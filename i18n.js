@@ -143,7 +143,10 @@ const REGION_EN = {
   "세종": "Sejong",
   "부산": "Busan",
   "충북": "Chungbuk",
-  "경남": "Gyeongnam"
+  "경남": "Gyeongnam",
+  "제주": "Jeju",
+  "전북": "Jeonbuk",
+  "강원": "Gangwon"
 };
 
 const AWARD_CAT_EN = {
@@ -151,7 +154,8 @@ const AWARD_CAT_EN = {
   "한국건축가협회상": "KIA Prize",
   "서울특별시 건축상": "Seoul Architecture Award",
   "김수근건축상": "Kim Swoo Geun Prize",
-  "부산다운 건축상": "Busan Architecture Award"
+  "부산다운 건축상": "Busan Architecture Award",
+  "제주건축문화대상": "Jeju Architecture Award"
 };
 
 const BUILDING_EN = {
@@ -330,6 +334,78 @@ const BUILDING_EN = {
     summary: "A transparent, low-slung civic press building symbolizing openness within the National Assembly grounds.",
     description: "Kept deliberately low to respect the axis of the main Assembly Hall, the building uses clear curtain-wall glass and a bright atrium to express transparency and public dialogue.",
     highlight: "Observe its calm horizontal proportion and open lower level connecting toward Yeouido Park."
+  },
+  "gapado-air": {
+    name: "Gapado Artist in Residence",
+    architect: "Hwang Sun-young · Choi Wook (ONE O ONE Architects)",
+    address: "Gapado Island, Daejeong-eup, Seogwipo, Jeju",
+    summary: "Low-slung artist studios and galleries echoing Gapado Island's horizon and stone walls.",
+    description: "Instead of building tall, the project respects the island's gentle terrain and basalt walls, adapting an existing concrete frame into humble studios and exhibition spaces.",
+    highlight: "Feel the sea breeze and sunlight drifting between low walls framing barley fields and ocean."
+  },
+  "incheon-t2": {
+    name: "Incheon International Airport Terminal 2",
+    architect: "Chung Young-kyun (Heerim) · Gensler",
+    address: "446 Je2terminal-daero, Jung-gu, Incheon",
+    summary: "Korea's soaring gateway crowned by a sweeping phoenix-wing roof and sunlit green interiors.",
+    description: "Spanning a vast column-free hall, Terminal 2 draws soft daylight through skylights and blends indoor landscaping with contemporary art for a calm travel experience.",
+    highlight: "Look up beneath the central skylight where daylight washes across the sweeping roof ribs."
+  },
+  "jeonbuk-science-edu": {
+    name: "Jeonbuk Science Education Center",
+    architect: "Lee Gil-hwan (Gil Architects)",
+    address: "836-2 Seonhwa-ro, Iksan, Jeonbuk",
+    summary: "A playful public science center expressing cosmic curves and flowing park circulation.",
+    description: "Curving masses weave seamlessly with surrounding park paths so students encounter science through curiosity and movement rather than rigid classrooms.",
+    highlight: "Notice how the gentle curved facade opens generously onto the public plaza."
+  },
+  "seamark-hotel": {
+    name: "SEAMARQ Hotel",
+    architect: "Richard Meier",
+    address: "2 Haean-ro 406beon-gil, Gangneung, Gangwon",
+    summary: "Pritzker laureate Richard Meier's luminous white geometry overlooking the East Sea.",
+    description: "Set between Gyeongpo Beach and Lake, this pure white modernist landmark creates dramatic light-and-shadow contrast against Korea's deep blue coastline.",
+    highlight: "Visit in bright afternoon sun to enjoy crisp geometric shadows and sweeping sea horizons."
+  },
+  "pangyo-startup-campus": {
+    name: "Pangyo Startup Campus",
+    architect: "Kim Hyun-soo (Haeahn) · DA Group",
+    address: "20 Pangyo-ro 289beon-gil, Bundang-gu, Seongnam, Gyeonggi",
+    summary: "Three interconnected buildings linked by bridges and courtyards designed for serendipitous collaboration.",
+    description: "Bridges unite distinct blocks while an open ground plaza welcomes the surrounding tech district, fostering creative encounters across startups.",
+    highlight: "Walk across the suspended connecting bridges and the open central courtyard."
+  },
+  "snu-kwanjeong-library": {
+    name: "SNU Kwanjeong Library",
+    architect: "Yoo Tae-yong (Tese Architects)",
+    address: "1 Gwanak-ro, Gwanak-gu, Seoul",
+    summary: "A luminous glass extension floating gracefully above Seoul National University's historic library.",
+    description: "Preserving the campus's beloved older library rather than demolishing it, the airy contemporary addition wraps overhead with fine louvers and panoramic Gwanaksan views.",
+    highlight: "View the layered dialogue between old and new facades from the central campus lawn."
+  },
+  "jeonbuk-clubhouse": {
+    name: "Jeonbuk Hyundai Motors Clubhouse",
+    architect: "Cho Byung-wook (Seo Architects)",
+    address: "932 Gwahak-ro, Bongdong-eup, Wanju, Jeonbuk",
+    summary: "An internationally acclaimed sports facility opening horizontally toward lush pitches and hills.",
+    description: "Conceived for athlete recovery and team culture, crisp vertical louvers soften daylight while broad glazing connects interiors straight to the training fields.",
+    highlight: "Admire the calm minimalist facade harmonized with the surrounding green valley."
+  },
+  "jeju-black-house": {
+    name: "Black House Art & Culture Space",
+    architect: "Anytecture Architects",
+    address: "Jeju City, Jeju",
+    summary: "A contemplative Jeju cultural space crafted from charred timber, concrete, light, and shadow.",
+    description: "Interpreting Jeju's volcanic landscape and memory through raw textures, restrained black timber and crisp concrete frame quiet shafts of daylight inside.",
+    highlight: "Notice the striking tactile contrast between charred wood and smooth concrete walls."
+  },
+  "jeju-janwol": {
+    name: "Janwol",
+    architect: "Kang Hae-cheon (Z_Lab)",
+    address: "Myeongwol-ri, Hallim-eup, Jeju City, Jeju",
+    summary: "A poetic Jeju village house that carves open its roof to preserve centuries-old hackberry trees.",
+    description: "Built gently around ancient trees and stone walls in Myeongwol-ri, Janwol exemplifies architecture that defers to nature with quiet grace.",
+    highlight: "Look up where the trimmed roofline invites sky and tree branches directly into the courtyard."
   }
 };
 
@@ -341,6 +417,7 @@ function translateAwardLabel(label, lang) {
     .replace("서울특별시 건축상", "Seoul Architecture Award")
     .replace("김수근문화상 (건축 부문)", "Kim Swoo Geun Cultural Prize (Architecture)")
     .replace("부산다운 건축상", "Busan Architecture Award")
+    .replace("제주건축문화대상", "Jeju Architecture Award")
     .replace("공공 대상 (대통령상)", "Public Grand Prize (Presidential Award)")
     .replace("민간 대상 (대통령상)", "Private Grand Prize (Presidential Award)")
     .replace("일반주거 대상 (대통령상)", "Residential Grand Prize (Presidential Award)")

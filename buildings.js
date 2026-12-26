@@ -495,5 +495,217 @@ const BUILDINGS = [
     description:
       "국회의사당의 엄숙한 축을 방해하지 않도록 낮은 높이로 앉히면서도, 투명한 커튼월과 밝은 아트리움을 통해 개방성과 투명성을 건축 언어로 담아냈습니다. 기자실과 시민 편의시설이 자연스럽게 공존합니다.",
     highlight: "한강변 여의도 공원과 이어지는 열린 저층부와 단정한 수평 비례가 돋보입니다."
+  },
+  // === 2015~2019 한국건축문화대상 & 제주건축문화대상 대표작 ===
+  {
+    id: "gapado-air",
+    name: "가파도 문화예술창작공간",
+    englishName: "Gapado Artist in Residence",
+    region: "제주",
+    address: "제주특별자치도 서귀포시 대정읍 가파로",
+    lat: 33.1684,
+    lng: 126.2712,
+    architect: "황선영 · 최욱 (원오원아키텍스)",
+    completedYear: 2018,
+    awards: [
+      { category: "한국건축문화대상", label: "2019 한국건축문화대상 공공 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAxMTBfMTcz%2FMDAxNzM2NDg3NzMwOTk4.AEoZ5-syh4DSlitrXr_JIEzKRBfGO8qxc2WQML6kLlwg.KR7_zd-vbi_R7XN96Y5W6zhxutFp-4mrZyJYW9s-1WYg.JPEG%2FKakaoTalk_20250103_163948554_21.jpg&type=sc960_832",
+    summary: "가파도의 낮은 수평선과 돌담을 닮은 나지막한 예술가 레지던스 및 전시 공간.",
+    description:
+      "높은 건물을 세우는 대신 섬의 지형과 오래된 돌담을 그대로 존중하며, 버려진 콘크리트 골조를 재생해 소박한 창작·전시 공간으로 다듬었습니다. 가파도 프로젝트의 핵심 거점으로 지역 주민과 예술가가 자연스럽게 만납니다.",
+    highlight: "바다와 보리밭이 한눈에 펼쳐지는 낮은 담장 사이로 스며드는 바람과 빛이 인상적입니다."
+  },
+  {
+    id: "incheon-t2",
+    name: "인천국제공항 제2여객터미널",
+    englishName: "Incheon International Airport Terminal 2",
+    region: "인천",
+    address: "인천광역시 중구 제2터미널대로 446",
+    lat: 37.4682,
+    lng: 126.4337,
+    architect: "정영균 (희림종합건축사사무소) · 겐슬러",
+    completedYear: 2017,
+    awards: [
+      { category: "한국건축문화대상", label: "2018 한국건축문화대상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMjBfMjcw%2FMDAxNTEzNzQ2MzcxODIx.oESq7T9Z7vZYFfsnv66kbDlwMm3Ube5cAoPppPJDh5wg.5uCAFdTD1x-7SHykSHogG_iVj__z7FKnkuiUNkbndSsg.JPEG.beyond_2848%2F0008_01.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzEyMjBfMjcw%2FMDAxNTEzNzQ2MzcxODIx.oESq7T9Z7vZYFfsnv66kbDlwMm3Ube5cAoPppPJDh5wg.5uCAFdTD1x-7SHykSHogG_iVj__z7FKnkuiUNkbndSsg.JPEG.beyond_2848%2F0008_01.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA0MTBfNjYg%2FMDAxNzc1Nzg5NjU1MjU0.Hl_h7CY7wpKGRFYIAHmjeKpwE9wM5ecGV9e0-WpldjYg.oUq1E9S12YRae1XW0OWotQQAqXGsXSXbYXaRUYE93CAg.JPEG%2FL-23256.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzExMThfNTcg%2FMDAxNzAwMzE0ODQ3MTcx.BuaCtdz_Pz_0xauYPWbMqlvDnpBaux8P9JM2LU_wuowg.3tIYYKHQQeR-HDlMiBqrboRZ6vICXmWKyqqBkdOT02Yg.JPEG.imeps99bw%2F1.jpg&type=sc960_832"
+    ],
+    summary: "전통 봉황의 날개를 형상화한 대공간 지붕과 자연 채광이 어우러진 대한민국의 관문.",
+    description:
+      "거대한 무주(기둥 없는) 대공간을 유지하면서도 천창을 통해 부드러운 자연광을 깊숙이 끌어들이고, 실내 조경과 예술 작품을 배치해 여행객에게 쾌적한 첫인상을 전합니다.",
+    highlight: "출국장 중앙 천창 아래로 쏟아지는 자연광과 곡선 지붕의 리듬감을 올려다보세요."
+  },
+  {
+    id: "jeonbuk-science-edu",
+    name: "전라북도 과학교육원",
+    englishName: "Jeonbuk Science Education Center",
+    region: "전북",
+    address: "전북특별자치도 익산시 선화로 836-2",
+    lat: 35.9636,
+    lng: 126.9825,
+    architect: "이길환 (길건축사사무소)",
+    completedYear: 2016,
+    awards: [
+      { category: "한국건축문화대상", label: "2017 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5380%2F2017%2F09%2F13%2F0000251538_001_20170913104113636.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5380%2F2017%2F09%2F13%2F0000251538_001_20170913104113636.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA3MDZfMjI0%2FMDAxNTk0MDEzODc0ODEx.1pePiCq_da2lSPvivKMQ8DUYtXAZ0FGjgvTsan01NO0g.PfpM5nmrkl45_JR9PHIMOBcNIo3amidxf5nf1-zICEkg.JPEG.museumsu1%2F%25C1%25D6%25B0%25E6%25C5%25F5%25BD%25C3%25B5%25B5-%25BA%25B8%25C1%25A4-3.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F052%2F2017%2F11%2F03%2F201711031403567378_img_0_20171103140701314.jpg&type=sc960_832"
+    ],
+    summary: "우주의 원리와 자연 지형을 부드러운 곡면과 마당으로 풀어낸 체험형 과학교육 건축.",
+    description:
+      "호기심을 자극하는 곡선 매스와 외부 공원 동선을 유기적으로 엮어 학생들이 놀이처럼 과학을 접할 수 있도록 설계했습니다. 기능성과 조형미를 균형 있게 구현한 공공건축 대표작입니다.",
+    highlight: "전면 광장에서 이어지는 완만한 곡선 외관과 개방감 있는 중앙 홀의 공간감을 살펴보세요."
+  },
+  {
+    id: "seamark-hotel",
+    name: "씨마크 호텔",
+    englishName: "SEAMARQ Hotel",
+    region: "강원",
+    address: "강원특별자치도 강릉시 해안로406번길 2",
+    lat: 37.7955,
+    lng: 128.9189,
+    architect: "리처드 마이어 (Richard Meier)",
+    completedYear: 2015,
+    awards: [
+      { category: "한국건축문화대상", label: "2016 한국건축문화대상 민간 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2016%2F10%2F24%2F1L2TH47YVP_1_99_20161024132408.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2016%2F10%2F24%2F1L2TH47YVP_1_99_20161024132408.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAyMjJfMTU4%2FMDAxNzA4NTYzNTk3OTcy.nCvq4qN4CBPx_M0PetRpFEfmuvfePrCCN9iyPdrlpVog.A-nVzflSrNHZ_DRnvp7xofmRaw9cUrwaPWTVpCS2nawg.JPEG%2Fimg_2.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAyMjJfMjgx%2FMDAxNzA4NTYzNTA3MzA3.wcxpWJ7tvPJc6P5aRFC_uO40UBFvmm-gxSJ_EhX225og.y89MHqAyYagH--e4rLrGq-c5OS9lJxgqImbSv_uFsNog.JPEG%2Fimg_3.jpg&type=sc960_832"
+    ],
+    summary: "프리츠커상 거장 리처드 마이어의 백색 기하학이 동해 바다와 만나는 강릉의 랜드마크.",
+    description:
+      "경포 해변과 경포호 사이에 자리한 순백의 모더니즘 건축물로, 푸른 동해 바다와 맑은 하늘을 배경 삼아 극적인 명암 대비를 보여줍니다. 로비와 인피니티풀 어디서든 바다가 건축의 일부처럼 펼쳐집니다.",
+    highlight: "햇빛이 강한 낮에 백색 벽면에 떨어지는 날카로운 그림자와 동해 수평선의 대비가 압권입니다."
+  },
+  {
+    id: "pangyo-startup-campus",
+    name: "판교 스타트업 캠퍼스",
+    englishName: "Pangyo Startup Campus",
+    region: "경기",
+    address: "경기도 성남시 분당구 판교로289번길 20",
+    lat: 37.4005,
+    lng: 127.1086,
+    architect: "김현수 (해안종합건축사사무소) · 디에이그룹",
+    completedYear: 2015,
+    awards: [
+      { category: "한국건축문화대상", label: "2016 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2016%2F10%2F24%2F1L2TI3PMEZ_2_99_20161024131702.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2016%2F10%2F24%2F1L2TI3PMEZ_2_99_20161024131702.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjExMDVfMTUy%2FMDAxNDc4MzI0MzQyMzU1.hfFGj87GaUo0075UvyDnXmav1N0QCCj0eRWO_3xa45Ig.kwRFgNqBoea1cmn4N24XVFbwY4qZWUyXnERFSvN9N8Mg.JPEG.pola-archi%2F%25C6%25C7%25B1%25B3_%25BC%25BE%25C5%25CD7.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNjExMDVfMjI3%2FMDAxNDc4MzI0MzQxMjE3.fNHul86-Ps7vUQJ8YCcOass9Nb5-Ri8SFtfo_dZUhssg.oT_HIGDD2s1PgZoyZCLQjtphfsC1K_NegvpKwL2mYd8g.JPEG.pola-archi%2F%25C6%25C7%25B1%25B3_%25BC%25BE%25C5%25CD2.jpg&type=sc960_832"
+    ],
+    summary: "세 개의 건물동이 열린 브리지와 중정으로 연결되어 우연한 만남을 유도하는 창업 플랫폼.",
+    description:
+      "서로 다른 기업과 창업가가 자연스럽게 교류하도록 수평·수직 브리지로 매스를 엮고, 1층을 열린 광장으로 비워 도시와 소통하게 만들었습니다.",
+    highlight: "건물 사이를 공중에서 이어주는 연결 브리지와 개방형 야외 마당을 걸어보세요."
+  },
+  {
+    id: "snu-kwanjeong-library",
+    name: "서울대학교 관정도서관",
+    englishName: "SNU Kwanjeong Library",
+    region: "서울",
+    address: "서울특별시 관악구 관악로 1",
+    lat: 37.4601,
+    lng: 126.9522,
+    architect: "유태용 (테제건축사사무소)",
+    completedYear: 2014,
+    awards: [
+      { category: "한국건축문화대상", label: "2015 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2015%2F11%2F04%2Fsed012015110421133387_99_20151104221106.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2015%2F11%2F04%2Fsed012015110421133387_99_20151104221106.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20141127_206%2Fgortz04_1417034195562VmhEJ_JPEG%2F20141121-_044.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20150710_280%2Flawyergo_1436470388892unhk7_JPEG%2F20150709_175958.jpg&type=sc960_832"
+    ],
+    summary: "오래된 중앙도서관 위에 떠 있는 듯 얹힌 유리 매스로 역사와 현대를 공존시킨 증축 건축.",
+    description:
+      "기존 캠퍼스의 중심인 중앙도서관을 허물지 않고, 그 위와 뒤편을 감싸는 경쾌한 현대식 열람동을 증축해 새로운 상징을 만들었습니다. 햇빛을 조절하는 세밀한 루버와 관악산을 향한 파노라마 조망이 돋보입니다.",
+    highlight: "캠퍼스 중앙 잔디광장에서 신·구 도서관이 겹쳐 보이는 극적인 입면 구도가 포인트입니다."
+  },
+  {
+    id: "jeonbuk-clubhouse",
+    name: "전북현대 축구단 클럽하우스",
+    englishName: "Jeonbuk Hyundai Motors Clubhouse",
+    region: "전북",
+    address: "전북특별자치도 완주군 봉동읍 과학로 932",
+    lat: 35.9554,
+    lng: 127.1476,
+    architect: "조병욱 (서아키텍스)",
+    completedYear: 2013,
+    awards: [
+      { category: "한국건축문화대상", label: "2015 한국건축문화대상 민간 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5348%2F2015%2F09%2F23%2F2015092310511101585_1_99_20150923105604.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5348%2F2015%2F09%2F23%2F2015092310511101585_1_99_20150923105604.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5119%2F2015%2F04%2F15%2Fjeonbuk_clubhouse-jeonbuk_99_20150415220004.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fcafefiles.naver.net%2FMjAxODA5MjlfMjc1%2FMDAxNTM4MjE1MDA3Mzk4.BgsC1N-9NzwZwSbDHVUhBvi1Hcqb3RA-Lp7awBAO2LAg.Pzgg6qqaLsv_c7hYmVK1vxlpGJGtJA7N-8JIo8r474cg.JPEG.bgp303800%2FexternalFile.jpg&type=sc960_832"
+    ],
+    summary: "훈련장 잔디와 산세를 향해 시원하게 펼쳐지는 스포츠 건축의 국제적 수작.",
+    description:
+      "단순한 숙소·훈련 시설을 넘어 선수들의 회복과 집중, 팀 문화를 담는 공간으로 설계되었습니다. 수직 루버가 빛을 정제하고 전면 창이 드넓은 잔디 구장과 주변 산자락을 시원하게 끌어들입니다.",
+    highlight: "세계 유수 건축 매체에서도 극찬한 절제된 파사드와 잔디 구장과의 수평적 연계가 인상적입니다."
+  },
+  {
+    id: "jeju-black-house",
+    name: "검은집 예술문화공간",
+    englishName: "Black House Art & Culture Space",
+    region: "제주",
+    address: "제주특별자치도 제주시",
+    lat: 33.4890,
+    lng: 126.4983,
+    architect: "건축사사무소 애니텍처",
+    completedYear: 2024,
+    awards: [
+      { category: "제주건축문화대상", label: "2025 제주건축문화대상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5452%2F2025%2F10%2F30%2F0000169598_003_20251030161010184.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5452%2F2025%2F10%2F30%2F0000169598_003_20251030161010184.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMjRfMjgx%2FMDAxNzYxMjk1NjIwMzI0.yKT1VmtDVA21yRQx4d212yFwzq0QDqYAd-Sugk_PW5Yg.l-HraQQGlP3PaowTMx3M2wjsxIAFd9nzQ2YxTiqW1XIg.PNG%2F%253F%258A%25A4%253F%2581%25AC%25EB%25A6%25B0%25EC%2583%25B7_2025-10-24_154056.png&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEwMjRfOTkg%2FMDAxNzYxMjk1NDc3MDY2.zfAPHqC2M8nv21hNyjAScSE4iG0Bb_w0nBlMzruvbTsg.k_hCmf5csVYIoTEa09Kw6Hm_WC_PDsHimHKMewUKyDYg.PNG%2F%25BD%25BA%25C5%25A9%25B8%25B0%25BC%25A6_2025-10-24_153357.png&type=sc960_832"
+    ],
+    summary: "검게 그을린 목재와 노출 콘크리트, 빛과 어둠의 대비로 제주의 역사를 사유하는 공간.",
+    description:
+      "제주의 자연과 시간을 재료의 질감으로 깊이 있게 풀어낸 예술문화공간입니다. 절제된 검은 외피 안으로 스미는 한 줄기 빛이 관람객에게 차분하고 깊은 감각적 경험을 선사합니다.",
+    highlight: "탄화 목재의 거친 질감과 반듯한 콘크리트 벽면이 이루는 고요한 대비를 살펴보세요."
+  },
+  {
+    id: "jeju-janwol",
+    name: "잔월",
+    englishName: "Janwol",
+    region: "제주",
+    address: "제주특별자치도 제주시 한림읍 명월리",
+    lat: 33.3941,
+    lng: 126.2647,
+    architect: "강해천 (지랩건축사사무소)",
+    completedYear: 2021,
+    awards: [
+      { category: "제주건축문화대상", label: "2021 제주건축문화대상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5255%2F2021%2F10%2F20%2F20_715326_20211021160002140.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5255%2F2021%2F10%2F20%2F20_715326_20211021160002140.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTEwMjJfMTI2%2FMDAxNjM0OTA5NDYyNjYx.8hk6kWSuFLpq0IbSm-oDdoNCshJaX87NsiqZkkXpPFAg.GxU1Kgc-kBP91umgF031IJm_5Y4xo5NLFSwe3o63CSIg.JPEG.designpress2016%2Fc41cc186056a1.jpeg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTEwMjJfMTg4%2FMDAxNjM0ODk5OTQ5ODAx.omlKB1lSpwRJWhdiEAYfZU74C1dBy6qn7IZlrzjsjy8g.qmIBJ0qh8azLlDFeuqnCMYDymHrtARA4CI-m0MR5iAYg.PNG.designpress2016%2Fimage.png&type=sc960_832"
+    ],
+    summary: "오래된 팽나무를 베지 않고 지붕을 비워 자연과 함께 숨 쉬는 제주 마을 건축.",
+    description:
+      "명월리 마을의 오랜 팽나무와 돌담을 피하고 감싸며 배치된 건축물입니다. ‘나무를 위해 지붕을 잘라냈다’는 평가처럼 자연을 거스르지 않는 태도와 제주의 고요한 정취가 아름답게 담겼습니다.",
+    highlight: "처마와 지붕을 비워 하늘과 팽나무 가지가 마당으로 들어오는 장면을 감상해 보세요."
   }
 ];
