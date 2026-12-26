@@ -22,26 +22,51 @@
 </head>
 <body>
   <div class="app">
-    <!-- 헤더 -->
+    <!-- 고정 상단 헤더 -->
     <header class="header">
-      <div class="brand">
-        <img src="icon.svg" alt="공간을 걷다 아이콘" class="brand-mark-img" />
-        <div>
-          <h1>공간을 걷다</h1>
-          <p class="subtitle">수상 건축물의 위치 · 사진 · 해설을 한눈에 보는 답사 가이드</p>
+      <div class="header-top">
+        <div class="brand">
+          <img src="icon.svg" alt="공간을 걷다 아이콘" class="brand-mark-img" />
+          <div>
+            <h1>공간을 걷다</h1>
+            <p class="subtitle">수상 건축물의 위치 · 사진 · 해설을 한눈에 보는 답사 가이드</p>
+          </div>
+        </div>
+
+        <div class="header-utils">
+          <button id="btn-awards-guide" class="util-btn" type="button" aria-label="건축상 안내">
+            🏆 상 안내
+          </button>
+          <button id="btn-export-records" class="util-btn" type="button" aria-label="답사 기록 백업">
+            백업
+          </button>
+          <label class="util-btn file-label" aria-label="답사 기록 복원">
+            복원
+            <input id="input-import-records" type="file" accept=".json,application/json" hidden />
+          </label>
+          <button id="btn-lang-toggle" class="util-btn" type="button" aria-label="Switch language">
+            EN
+          </button>
+          <button id="btn-theme-toggle" class="util-btn" type="button" aria-label="테마 전환">
+            🌙 다크
+          </button>
         </div>
       </div>
+    </header>
 
-      <div class="header-right">
-        <button id="btn-awards-guide" class="theme-btn" type="button" aria-label="건축상 안내">
-          🏆 상 안내
-        </button>
-        <button id="btn-lang-toggle" class="theme-btn" type="button" aria-label="Switch language">
-          EN
-        </button>
-        <button id="btn-theme-toggle" class="theme-btn" type="button" aria-label="테마 전환">
-          🌙 다크
-        </button>
+    <!-- 깔끔하게 정리된 검색 & 필터 바 -->
+    <section class="toolbar">
+      <div class="toolbar-top">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="search-input"
+            placeholder="건물명, 설계자, 지역, 수상명 검색..."
+          />
+          <button id="btn-clear-search" class="clear-btn hidden" aria-label="검색어 지우기">×</button>
+        </div>
+
         <div class="view-switch" role="tablist" aria-label="보기 방식 전환">
           <button id="btn-view-grid" class="switch-btn active" role="tab" aria-selected="true">
             카드 보기
@@ -50,19 +75,6 @@
             지도 보기
           </button>
         </div>
-      </div>
-    </header>
-
-    <!-- 검색 & 필터 바 -->
-    <section class="toolbar">
-      <div class="search-box">
-        <span class="search-icon">🔍</span>
-        <input
-          type="text"
-          id="search-input"
-          placeholder="건물명, 설계자, 지역, 수상명 검색..."
-        />
-        <button id="btn-clear-search" class="clear-btn hidden" aria-label="검색어 지우기">×</button>
       </div>
 
       <div class="filters">
@@ -87,7 +99,7 @@
       </div>
     </section>
 
-    <!-- 결과 요약 + 방문 진행률 + 백업 -->
+    <!-- 결과 요약 + 방문 진행률 -->
     <div class="summary-bar">
       <div class="summary-left">
         <span id="result-count">총 0개 건축물</span>
@@ -96,15 +108,7 @@
           <div id="progress-fill" class="progress-fill"></div>
         </div>
       </div>
-      <div class="summary-actions">
-        <button id="btn-nearby" class="mini-btn" type="button">📍 내 주변</button>
-        <button id="btn-export-records" class="mini-btn" type="button">백업</button>
-        <label class="mini-btn file-label">
-          복원
-          <input id="input-import-records" type="file" accept=".json,application/json" hidden />
-        </label>
-        <button id="btn-reset-filters" class="reset-btn hidden">필터 초기화</button>
-      </div>
+      <button id="btn-reset-filters" class="reset-btn hidden">필터 초기화</button>
     </div>
 
     <!-- 카드 갤러리 뷰 -->

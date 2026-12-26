@@ -53,7 +53,6 @@ const el = {
   resultCount: document.getElementById("result-count"),
   visitedProgress: document.getElementById("visited-progress"),
   progressFill: document.getElementById("progress-fill"),
-  btnNearby: document.getElementById("btn-nearby"),
   btnExportRecords: document.getElementById("btn-export-records"),
   inputImportRecords: document.getElementById("input-import-records"),
   btnReset: document.getElementById("btn-reset-filters"),
@@ -230,8 +229,6 @@ function requestNearbyLocation() {
       state.userCoords = { lat: pos.coords.latitude, lng: pos.coords.longitude };
       state.sort = "distance";
       el.sortSelect.value = "distance";
-      el.btnNearby.classList.add("active");
-      el.btnNearby.textContent = dict.btnNearbyOn;
       showToast(dict.gpsReady);
       render();
     },
@@ -259,7 +256,6 @@ function applyLanguage(lang) {
   el.btnMap.textContent = dict.viewMap;
   el.searchInput.placeholder = dict.searchPlaceholder;
   el.btnClearSearch.setAttribute("aria-label", dict.clearSearch);
-  el.btnNearby.textContent = state.userCoords ? dict.btnNearbyOn : dict.btnNearby;
   el.btnExportRecords.textContent = dict.btnBackup;
   el.inputImportRecords.parentElement.childNodes[0].textContent = dict.btnRestore + " ";
   el.btnReset.textContent = dict.resetFilters;
@@ -892,8 +888,6 @@ el.btnThemeToggle.addEventListener("click", () => {
 
 el.btnGrid.addEventListener("click", () => setView("grid"));
 el.btnMap.addEventListener("click", () => setView("map"));
-
-el.btnNearby.addEventListener("click", requestNearbyLocation);
 
 el.btnExportRecords.addEventListener("click", () => {
   const blob = new Blob([JSON.stringify(records, null, 2)], { type: "application/json" });
