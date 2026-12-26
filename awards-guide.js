@@ -29,6 +29,16 @@ const AWARD_GUIDE = {
       name: "제주건축문화대상",
       org: "대한건축사협회 제주특별자치도건축사회 등",
       desc: "제주의 자연·돌담·풍토와 조화를 이루며 지역의 품격을 높인 우수 건축물을 매년 선정하는 상입니다."
+    },
+    {
+      name: "대구광역시 건축상",
+      org: "대구광역시",
+      desc: "대구 지역의 품격과 공공성을 높인 우수 건축물을 선정하며, 기준에 미달하면 대상을 선정하지 않는 엄격한 심사로 알려져 있습니다."
+    },
+    {
+      name: "경상북도 건축문화상",
+      org: "경상북도",
+      desc: "경북 전역의 자연·역사·지역 커뮤니티와 조화를 이루는 우수한 공공·민간 건축물을 매년 시상하는 상입니다."
     }
   ],
   en: [
@@ -61,6 +71,16 @@ const AWARD_GUIDE = {
       name: "Jeju Architecture Award",
       org: "Jeju Institute of Registered Architects",
       desc: "Honors contemporary works that respond thoughtfully to Jeju Island's volcanic terrain, stone walls, and climate."
+    },
+    {
+      name: "Daegu Architecture Award",
+      org: "Daegu Metropolitan City",
+      desc: "Recognizes standout architecture elevating Daegu's urban quality, known for strict jurying that awards the Grand Prize only to truly exceptional works."
+    },
+    {
+      name: "Gyeongbuk Architecture Award",
+      org: "Gyeongsangbuk-do Province",
+      desc: "Celebrates civic and private architecture harmonized with North Gyeongsang's landscapes, heritage, and local communities."
     }
   ]
 };

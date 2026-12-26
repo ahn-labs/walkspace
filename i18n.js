@@ -148,7 +148,9 @@ const REGION_EN = {
   "전북": "Jeonbuk",
   "강원": "Gangwon",
   "충남": "Chungnam",
-  "전남": "Jeonnam"
+  "전남": "Jeonnam",
+  "대구": "Daegu",
+  "경북": "Gyeongbuk"
 };
 
 const AWARD_CAT_EN = {
@@ -157,7 +159,9 @@ const AWARD_CAT_EN = {
   "서울특별시 건축상": "Seoul Architecture Award",
   "김수근건축상": "Kim Swoo Geun Prize",
   "부산다운 건축상": "Busan Architecture Award",
-  "제주건축문화대상": "Jeju Architecture Award"
+  "제주건축문화대상": "Jeju Architecture Award",
+  "대구광역시 건축상": "Daegu Architecture Award",
+  "경상북도 건축문화상": "Gyeongbuk Architecture Award"
 };
 
 const BUILDING_EN = {
@@ -512,6 +516,46 @@ const BUILDING_EN = {
     summary: "A town-scale civic complex uniting library, welfare, and youth spaces around a sunny plaza.",
     description: "Replacing scattered municipal buildings with one warm brick-and-timber village, the complex anchors everyday community life in Seocheon.",
     highlight: "Notice the welcoming human scale and lively central plaza connecting every building."
+  },
+  "daegu-kansong": {
+    name: "Daegu Kansong Art Museum",
+    architect: "Choi Moon-kyu (Yonsei Univ.) · Gaa Architects",
+    address: "70 Misulgwan-ro, Suseong-gu, Daegu",
+    summary: "Daegu's first Grand Prize winner in six years, preserving pine forests and terrain as 'a museum embracing nature'.",
+    description: "Sitting gently along the slopes of Daedeoksan Mountain, the museum preserves existing pines while weaving stepped water courts and stone-paved madangs into a serene cultural sanctuary.",
+    highlight: "Walk the pine-lined approach into the calm stone courtyard mirrored by shallow water."
+  },
+  "sangju-fish-center": {
+    name: "Sangju Ornamental Fish Business Center",
+    architect: "Design Team",
+    address: "Nakdong-myeon, Sangju, Gyeongbuk",
+    summary: "A calm, low-slung brick and concrete civic center honoring the sloping terrain near the Nakdong River.",
+    description: "Responding gently to its riverside hillside, crisp horizontal proportions and warm brick paired with raw concrete elevate everyday regional public architecture.",
+    highlight: "Admire the grounded horizontal brick-and-concrete facade following the site contour."
+  },
+  "yeongdeok-stay-roow": {
+    name: "Stay Roow Yeongdeok",
+    architect: "Design Team",
+    address: "Coastal Road, Yeongdeok-eup, Yeongdeok, Gyeongbuk",
+    summary: "A refined East Sea coastal retreat balancing expansive ocean horizons with calm geometry.",
+    description: "Carefully placed walls and openings frame dramatic sea views while offering quiet privacy along Korea's scenic Route 7 coast.",
+    highlight: "Notice how crisp vertical masses contrast peacefully with the endless sea horizon."
+  },
+  "gimcheon-innovation-center": {
+    name: "Gimcheon Complex Innovation Center",
+    architect: "D&B Architects",
+    address: "Yulgok-dong Innovation City, Gimcheon, Gyeongbuk",
+    summary: "An open civic hub bringing library, exhibition, and community programs together for Gimcheon.",
+    description: "Layering vibrant public programs around bright communal spaces, the center acts as an inviting social anchor for the innovation district.",
+    highlight: "Explore the sunlit central atrium flowing seamlessly into the park plaza."
+  },
+  "yeongdeok-health-center": {
+    name: "Yeongdeok Public Health Center",
+    architect: "Design Team",
+    address: "Deokgok-ri, Yeongdeok-eup, Yeongdeok, Gyeongbuk",
+    summary: "A friendly civic health center expressing Yeongdeok's sea heritage through a graceful curved roof.",
+    description: "Replacing rigid institutional design with abundant daylight and sweeping curves inspired by whales and waves, the center feels warm and welcoming to residents.",
+    highlight: "Look up at the playful curved roofline evoking Yeongdeok's coastal identity."
   }
 };
 
@@ -524,6 +568,8 @@ function translateAwardLabel(label, lang) {
     .replace("김수근문화상 (건축 부문)", "Kim Swoo Geun Cultural Prize (Architecture)")
     .replace("부산다운 건축상", "Busan Architecture Award")
     .replace("제주건축문화대상", "Jeju Architecture Award")
+    .replace("대구광역시 건축상", "Daegu Architecture Award")
+    .replace("경상북도 건축문화상", "Gyeongbuk Architecture Award")
     .replace("공공 대상 (대통령상)", "Public Grand Prize (Presidential Award)")
     .replace("민간 대상 (대통령상)", "Private Grand Prize (Presidential Award)")
     .replace("일반주거 대상 (대통령상)", "Residential Grand Prize (Presidential Award)")

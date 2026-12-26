@@ -1010,5 +1010,119 @@ const BUILDINGS = [
     description:
       "흩어져 있던 군민 편의시설을 한곳에 모아 낮은 처마와 넓은 중앙 광장으로 연결했습니다. 소도시 공공건축이 어떻게 일상의 중심이 될 수 있는지 보여주었습니다.",
     highlight: "따뜻한 벽돌과 목재, 열린 광장으로 이어지는 친근한 마을형 배치를 살펴보세요."
+  },
+  // === 대구광역시 건축상 & 경상북도 건축문화상 대상 ===
+  {
+    id: "daegu-kansong",
+    name: "대구간송미술관",
+    englishName: "Daegu Kansong Art Museum",
+    region: "대구",
+    address: "대구광역시 수성구 미술관로 70",
+    lat: 35.8294,
+    lng: 128.6743,
+    architect: "최문규 (연세대) · 가아건축사사무소",
+    completedYear: 2024,
+    awards: [
+      { category: "대구광역시 건축상", label: "2025 대구광역시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMDJfNDgg%2FMDAxNzY0NjUxMzY4OTA2.KBMrBsY2TDATV44N1l5BJs11xSdYTL8D0ilmFxhWPSog.Ehavq6pFa7e6scxzeKQnK_u-TIFs1HuJg_niezriZNkg.JPEG%2F%253F_%25B4%25EB%25B1%25B8%25B0%25A3%25BC%25DB%25B9%25CC%25BC%25FA%25B0%25FC.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMDJfNDgg%2FMDAxNzY0NjUxMzY4OTA2.KBMrBsY2TDATV44N1l5BJs11xSdYTL8D0ilmFxhWPSog.Ehavq6pFa7e6scxzeKQnK_u-TIFs1HuJg_niezriZNkg.JPEG%2F%253F_%25B4%25EB%25B1%25B8%25B0%25A3%25BC%25DB%25B9%25CC%25BC%25FA%25B0%25FC.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMDJfMTc2%2FMDAxNzY0NjUwMjkzNjE3.6WCELsyWAg01JUPmQfgYP2ZEOwQOE5vc1I-2xZWAMfQg.t3HnHXJ40bhd5_sAgYiEegFM1Ueo0qN22hqxUe8WVJ0g.JPEG%2F16.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTAyMTBfMjA3%2FMDAxNzM5MTk3Mzg0MTk1.2RGltmGqmTiHBNrZ8eH1S0skEa062xij3eFhR8c_lvog.h7bAd-Q9ib-ZRzr4nAEmlMeYwGEV0RLA0voZCiFEROsg.JPEG%2F900%25A3%25DFAddText%25A3%25DF02%25A3%25AD10%25A3%25AD11.22.33.jpg&type=sc960_832"
+    ],
+    summary: "원지형과 소나무 숲을 보존하며 ‘자연을 담는 미술관’으로 완성된 6년 만의 대구시 건축상 대상작.",
+    description:
+      "대덕산 자락의 경사와 기존 수목을 최대한 지키며 전시실을 지형 속에 차분히 앉혔습니다. 소나무 숲 진입로와 열린 박석 마당, 계단식 수공간이 한국 전통 공간의 정취를 현대적으로 되살립니다.",
+    highlight: "소나무 사이로 이어지는 완만한 진입로와 수공간에 비친 박석 마당의 단정한 비례를 느껴보세요."
+  },
+  {
+    id: "sangju-fish-center",
+    name: "상주 내수면관상어비즈니스센터",
+    englishName: "Sangju Ornamental Fish Business Center",
+    region: "경북",
+    address: "경상북도 상주시 낙동면",
+    lat: 36.4472,
+    lng: 128.2735,
+    architect: "내수면관상어비즈니스센터 설계팀",
+    completedYear: 2024,
+    awards: [
+      { category: "경상북도 건축문화상", label: "2025 경상북도 건축문화상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MDhfMTMx%2FMDAxNzc4MjAyMzM0ODY1.v34hcYwcR_Dlc6n31V9t8zGxzSWg-dnrdIruS8JT6VMg.48JglTboeCNIGm6GE3hOLzvMEY4dEiItCKYG0hYflMwg.JPEG%2F900_20260503_121529.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA1MDhfMTMx%2FMDAxNzc4MjAyMzM0ODY1.v34hcYwcR_Dlc6n31V9t8zGxzSWg-dnrdIruS8JT6VMg.48JglTboeCNIGm6GE3hOLzvMEY4dEiItCKYG0hYflMwg.JPEG%2F900_20260503_121529.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimage.nmv.naver.net%2Fcafe_2026_02_25_1177%2F37cYVPMWgi_03.jpg&type=sc960_832"
+    ],
+    summary: "낙동강 인근 경사 지형을 살린 수평적 저층 매스와 벽돌·노출 콘크리트 조화가 돋보이는 공공건축.",
+    description:
+      "산지와 낙동강변 경관에 순응하는 낮은 수평 비례로 설계되어 자연 속에 단정하게 자리 잡았습니다. 붉은 벽돌과 노출 콘크리트의 차분한 대비가 지역 공공시설의 품격을 높였습니다.",
+    highlight: "경사지를 따라 안정감 있게 펼쳐지는 벽돌·콘크리트 입면의 수평선을 감상해 보세요."
+  },
+  {
+    id: "yeongdeok-stay-roow",
+    name: "영덕 스테이 로오우",
+    englishName: "Stay Roow Yeongdeok",
+    region: "경북",
+    address: "경상북도 영덕군 영덕읍 해안도로 일대",
+    lat: 36.4150,
+    lng: 129.4060,
+    architect: "스테이 로오우 설계팀",
+    completedYear: 2024,
+    awards: [
+      { category: "경상북도 건축문화상", label: "2024 경상북도 건축문화상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F421%2F2024%2F08%2F28%2F0007754135_001_20240828091810024.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F421%2F2024%2F08%2F28%2F0007754135_001_20240828091810024.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMDdfMTYy%2FMDAxNzI4MjkwNDg3Mzky.NAczlABcC4VQNk9dlSK4t3pNhCzqVRmtMkzTxiGERkEg.RD-nJ9dGi9DQp7RBEAO0FnRoJlXT_62ZlMCgxlIN22gg.JPEG%2F20240828185226_b9995e607ab2ca859871774747ca03f3_qy7b_%25281%2529.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5656%2F2024%2F08%2F28%2F0000145743_001_20240828095407824.png&type=sc960_832"
+    ],
+    summary: "영덕 동해안 7번 국도변에 바다 조망을 극대화한 수평·수직 비례의 숙박 건축물.",
+    description:
+      "거친 동해 바다를 향한 시선을 막지 않으면서 프라이버시를 지키는 정교한 창과 벽의 배치가 돋보이는 작품입니다. 절제된 재료로 바다 풍경을 온전히 돋보이게 합니다.",
+    highlight: "수평의 바다와 대비되는 단정한 수직 매스 및 프레임 너머 오션뷰 구도가 매력적입니다."
+  },
+  {
+    id: "gimcheon-innovation-center",
+    name: "김천복합혁신센터",
+    englishName: "Gimcheon Complex Innovation Center",
+    region: "경북",
+    address: "경상북도 김천시 율곡동 혁신도시",
+    lat: 36.1136,
+    lng: 128.1820,
+    architect: "디앤비건축사사무소",
+    completedYear: 2022,
+    awards: [
+      { category: "경상북도 건축문화상", label: "2022 경상북도 건축문화상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5533%2F2022%2F10%2F26%2F0000188703_001_20221026163006434.JPG&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5533%2F2022%2F10%2F26%2F0000188703_001_20221026163006434.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5321%2F2018%2F07%2F16%2F0000109843_001_20180716030524409.jpg&type=sc960_832"
+    ],
+    summary: "김천혁신도시 주민을 위한 문화·소통·창업 기능을 하나로 엮은 열린 복합 공공건축.",
+    description:
+      "도서관, 전시, 커뮤니티 공간을 입체적으로 결합해 혁신도시의 활력 거점 역할을 하는 건축물입니다. 밝은 개방감과 명쾌한 동선 계획으로 높은 평가를 받았습니다.",
+    highlight: "열린 중앙 아트리움과 주변 공원 녹지로 자연스럽게 이어지는 전면 광장을 살펴보세요."
+  },
+  {
+    id: "yeongdeok-health-center",
+    name: "영덕군 보건소 (고래의 꿈)",
+    englishName: "Yeongdeok Public Health Center",
+    region: "경북",
+    address: "경상북도 영덕군 영덕읍 덕곡리",
+    lat: 36.4158,
+    lng: 129.3652,
+    architect: "영덕군 보건소 설계팀",
+    completedYear: 2020,
+    awards: [
+      { category: "경상북도 건축문화상", label: "2020 경상북도 건축문화상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5377%2F2020%2F11%2F01%2F0000160419_001_20201101173731079.jpg&type=sc960_832",
+    summary: "영덕의 바다와 고래 이미지를 밝고 친근한 곡선 지붕에 담아낸 지역 공공 보건 건축.",
+    description:
+      "딱딱하고 권위적인 보건소 이미지를 벗어나 지역민이 편안하게 드나들 수 있도록 밝은 채광과 역동적인 곡선 조형미를 결합해 지역 정체성을 살렸습니다.",
+    highlight: "파도와 고래를 연상시키는 경쾌한 지붕선과 따뜻한 진입 마당을 감상해 보세요."
   }
 ];
