@@ -20,6 +20,7 @@ let records = loadRecords(); // { [id]: { visited, wishlist, date, note } }
 let activeBuilding = null;
 let galleryIndex = 0;
 let toastTimer = null;
+let isClosingFromPopstate = false;
 
 // DOM 참조
 const el = {
@@ -771,11 +772,42 @@ function openModal(building) {
 
   el.modal.classList.remove("hidden");
   document.body.style.overflow = "hidden";
+
+  if (!history.state || history.state.modal !== "detail") {
+    history.pushState({ modal: "detail", id: building.id }, "");
+  }
 }
 
-function closeModal() {
+function closeModal(fromPopstate = false) {
+  if (el.modal.classList.contains("hidden")) return;
   el.modal.classList.add("hidden");
   document.body.style.overflow = "";
+
+  if (!fromPopstate && history.state && history.state.modal === "detail") {
+    isClosingFromPopstate = true;
+    history.back();
+  }
+}
+
+function openGuideModal() {
+  renderAwardsGuide();
+  el.guideModal.classList.remove("hidden");
+  document.body.style.overflow = "hidden";
+
+  if (!history.state || history.state.modal !== "guide") {
+    history.pushState({ modal: "guide" }, "");
+  }
+}
+
+function closeGuideModal(fromPopstate = false) {
+  if (el.guideModal.classList.contains("hidden")) return;
+  el.guideModal.classList.add("hidden");
+  document.body.style.overflow = "";
+
+  if (!fromPopstate && history.state && history.state.modal === "guide") {
+    isClosingFromPopstate = true;
+    history.back();
+  }
 }
 
 // 전체 갱신
@@ -816,19 +848,24 @@ el.modalHero.addEventListener("touchend", (e) => {
 }, { passive: true });
 
 // 이벤트 연결
-el.btnAwardsGuide.addEventListener("click", () => {
-  renderAwardsGuide();
-  el.guideModal.classList.remove("hidden");
-  document.body.style.overflow = "hidden";
+// 브라우저/모바일 뒤로가기 버튼으로 팝업 닫기
+window.addEventListener("popstate", () => {
+  if (isClosingFromPopstate) {
+    isClosingFromPopstate = false;
+    return;
+  }
+  if (!el.modal.classList.contains("hidden")) {
+    closeModal(true);
+  } else if (!el.guideModal.classList.contains("hidden")) {
+    closeGuideModal(true);
+  }
 });
-el.btnCloseGuide.addEventListener("click", () => {
-  el.guideModal.classList.add("hidden");
-  document.body.style.overflow = "";
-});
+
+el.btnAwardsGuide.addEventListener("click", openGuideModal);
+el.btnCloseGuide.addEventListener("click", () => closeGuideModal(false));
 el.guideModal.addEventListener("click", (e) => {
   if (e.target === el.guideModal) {
-    el.guideModal.classList.add("hidden");
-    document.body.style.overflow = "";
+    closeGuideModal(false);
   }
 });
 
@@ -962,17 +999,16 @@ el.inputVisitNote.addEventListener("input", (e) => {
   render();
 });
 
-el.btnCloseModal.addEventListener("click", closeModal);
+el.btnCloseModal.addEventListener("click", () => closeModal(false));
 el.modal.addEventListener("click", (e) => {
-  if (e.target === el.modal) closeModal();
+  if (e.target === el.modal) closeModal(false);
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     if (!el.guideModal.classList.contains("hidden")) {
-      el.guideModal.classList.add("hidden");
-      document.body.style.overflow = "";
+      closeGuideModal(false);
     } else if (!el.modal.classList.contains("hidden")) {
-      closeModal();
+      closeModal(false);
     }
   } else if (!el.modal.classList.contains("hidden") && activeBuilding) {
     if (e.key === "ArrowLeft") {
@@ -988,7 +1024,7 @@ document.addEventListener("keydown", (e) => {
 el.btnShowOnMap.addEventListener("click", () => {
   if (!activeBuilding) return;
   state.selectedMapId = activeBuilding.id;
-  closeModal();
+  closeModal(false);
   setView("map");
 });
 
