@@ -29,6 +29,7 @@ let shouldFitMapBounds = true;
 
 // DOM 참조
 const el = {
+  header: document.querySelector(".header"),
   appTitle: document.querySelector(".brand h1"),
   appSubtitle: document.querySelector(".subtitle"),
   btnAwardsGuide: document.getElementById("btn-awards-guide"),
@@ -875,9 +876,11 @@ function renderKakaoMapView(list) {
   `;
 }
 
-// 최상단 이동 플로팅 버튼 표시 갱신
+// 최상단 이동 플로팅 버튼 및 헤더 압축 상태 갱신
 function updateScrollTopButton() {
-  const show = state.view === "grid" && window.scrollY > 360;
+  const y = window.scrollY;
+  el.header.classList.toggle("scrolled", y > 40);
+  const show = state.view === "grid" && y > 360;
   el.btnScrollTop.classList.toggle("hidden", !show);
 }
 

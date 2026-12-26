@@ -65,6 +65,31 @@ body {
   margin: 0 -20px 18px;
   padding: calc(12px + env(safe-area-inset-top)) 20px 12px;
   backdrop-filter: blur(10px);
+  transition: padding 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header.scrolled {
+  padding: calc(6px + env(safe-area-inset-top)) 20px 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.header.scrolled .brand-mark-img {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+}
+
+.header.scrolled .brand h1 {
+  font-size: 16px;
+}
+
+.header.scrolled .subtitle {
+  display: none;
+}
+
+.header.scrolled .util-btn {
+  padding: 5px 9px;
+  font-size: 11.5px;
 }
 
 .header-top {
@@ -1307,6 +1332,31 @@ body {
     width: 36px;
     height: 36px;
     border-radius: 10px;
+    transition: width 0.2s ease, height 0.2s ease;
+  }
+
+  .header.scrolled {
+    padding: calc(6px + env(safe-area-inset-top)) 14px 6px;
+  }
+
+  .header.scrolled .header-top {
+    gap: 4px;
+  }
+
+  .header.scrolled .brand-mark-img {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+  }
+
+  .header.scrolled .brand h1 {
+    font-size: 14.5px;
+  }
+
+  .header.scrolled .util-btn {
+    padding: 4px 2px;
+    font-size: 10.5px;
+    min-height: 28px;
   }
 
   .brand h1 {
