@@ -39,10 +39,11 @@ const el = {
 
   mapSidebarTitle: document.querySelector(".map-sidebar-title"),
   mapBuildingList: document.getElementById("map-building-list"),
-  googleMapFrame: document.getElementById("google-map-frame"),
+  kakaoMapPreview: document.getElementById("kakao-map-preview"),
   mapSelectedInfo: document.getElementById("map-selected-info"),
   btnMapDetail: document.getElementById("btn-map-detail"),
-  linkMapGoogle: document.getElementById("link-map-google"),
+  linkMapKakao: document.getElementById("link-map-kakao"),
+  btnScrollTop: document.getElementById("btn-scroll-top"),
 
   searchInput: document.getElementById("search-input"),
   btnClearSearch: document.getElementById("btn-clear-search"),
@@ -263,7 +264,7 @@ function applyLanguage(lang) {
   el.emptyDesc.textContent = dict.emptyDesc;
   el.mapSidebarTitle.textContent = dict.mapSidebarTitle;
   el.btnMapDetail.textContent = dict.mapDetailBtn;
-  el.linkMapGoogle.textContent = dict.mapOpenGoogle;
+  el.linkMapKakao.textContent = dict.mapOpenGoogle;
 
   // 필터 옵션 번역
   el.visitedFilter.options[0].textContent = dict.visitedAll;
@@ -357,14 +358,12 @@ function buildFallbackHtml(building) {
   `;
 }
 
-function buildGoogleMapEmbedUrl(building) {
-  return `https://maps.google.com/maps?q=${encodeURIComponent(building.lat + "," + building.lng)}&z=16&output=embed&hl=${t().mapLang}`;
+function buildKakaoMapUrl(building) {
+  return `https://map.kakao.com/link/map/${encodeURIComponent(building.name)},${building.lat},${building.lng}`;
 }
 
-function buildGoogleMapLinkUrl(building) {
-  const tr = getBuildingText(building, state.lang);
-  const query = encodeURIComponent(`${tr.name} ${tr.address}`);
-  return `https://www.google.com/maps/search/?api=1&query=${query}`;
+function buildKakaoDirectionsUrl(building) {
+  return `https://map.kakao.com/link/to/${encodeURIComponent(building.name)},${building.lat},${building.lng}`;
 }
 
 function createCardBadgesRight(building) {
@@ -603,8 +602,8 @@ function renderGrid(list) {
   }
 }
 
-// 구글맵 뷰 렌더링
-function renderGoogleMapView(list) {
+// 카카오맵 뷰 렌더링
+function renderKakaoMapView(list) {
   if (list.length === 0) {
     el.mapView.classList.add("hidden");
     el.emptyState.classList.remove("hidden");
@@ -638,18 +637,40 @@ function renderGoogleMapView(list) {
     })
     .join("");
 
-  const embedUrl = buildGoogleMapEmbedUrl(selected);
-  if (el.googleMapFrame.src !== embedUrl) {
-    el.googleMapFrame.src = embedUrl;
-  }
-
   const selTr = getBuildingText(selected, state.lang);
+  const awardLabel = translateAwardLabel(selected.awards[0]?.label || "", state.lang);
+  const kakaoMapUrl = buildKakaoMapUrl(selected);
+  const kakaoDirUrl = buildKakaoDirectionsUrl(selected);
+
+  el.kakaoMapPreview.innerHTML = `
+    <div class="kakao-preview-media">
+      ${selected.photo ? `<img src="${escapeHtml(selected.photo)}" alt="${escapeHtml(selTr.name)}" referrerpolicy="no-referrer" />` : buildFallbackHtml(selected)}
+    </div>
+    <div class="kakao-preview-body">
+      <p class="card-award">🏆 ${escapeHtml(awardLabel)}</p>
+      <h3>${escapeHtml(selTr.name)}</h3>
+      <p class="kakao-preview-addr">📍 ${escapeHtml(selTr.address)}</p>
+      <p class="kakao-preview-coords">${selected.lat.toFixed(4)}, ${selected.lng.toFixed(4)}</p>
+      <div class="kakao-btn-row">
+        <a class="btn btn-kakao" href="${kakaoMapUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(dict.mapKakaoView)}</a>
+        <a class="btn btn-ghost" href="${kakaoDirUrl}" target="_blank" rel="noopener noreferrer">${escapeHtml(dict.mapKakaoDir)}</a>
+      </div>
+      <p class="kakao-key-note">💡 ${escapeHtml(dict.mapKakaoNote)}</p>
+    </div>
+  `;
+
   el.mapSelectedInfo.innerHTML = `
     <strong>${escapeHtml(selTr.name)}${isVisited(selected.id) ? ` <span class="map-visited-badge">${escapeHtml(dict.visitShort)}</span>` : ""}</strong>
     <span>${escapeHtml(selTr.address)}</span>
   `;
   el.btnMapDetail.onclick = () => openModal(selected);
-  el.linkMapGoogle.href = buildGoogleMapLinkUrl(selected);
+  el.linkMapKakao.href = kakaoMapUrl;
+}
+
+// 최상단 이동 플로팅 버튼 표시 갱신
+function updateScrollTopButton() {
+  const show = state.view === "grid" && window.scrollY > 360;
+  el.btnScrollTop.classList.toggle("hidden", !show);
 }
 
 // 보기 전환
@@ -835,8 +856,9 @@ function render() {
   if (state.view === "grid") {
     renderGrid(list);
   } else {
-    renderGoogleMapView(list);
+    renderKakaoMapView(list);
   }
+  updateScrollTopButton();
 }
 
 // 모바일 갤러리 스와이프 지원
@@ -925,7 +947,12 @@ el.mapBuildingList.addEventListener("click", (e) => {
   const btn = e.target.closest(".map-building-item");
   if (!btn) return;
   state.selectedMapId = btn.dataset.id;
-  renderGoogleMapView(getFilteredBuildings());
+  renderKakaoMapView(getFilteredBuildings());
+});
+
+window.addEventListener("scroll", updateScrollTopButton, { passive: true });
+el.btnScrollTop.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
 el.searchInput.addEventListener("input", (e) => {

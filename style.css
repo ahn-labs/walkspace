@@ -731,6 +731,118 @@ body {
   flex-direction: column;
 }
 
+/* 카카오맵 패널 */
+.kakao-map-panel {
+  width: 100%;
+  min-height: 480px;
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  flex: 1;
+}
+
+.kakao-preview-card {
+  width: 100%;
+  max-width: 520px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.kakao-preview-media {
+  aspect-ratio: 16 / 9;
+  background: var(--surface-muted);
+  overflow: hidden;
+}
+
+.kakao-preview-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.kakao-preview-body {
+  padding: 18px 20px 20px;
+}
+
+.kakao-preview-body h3 {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.kakao-preview-addr {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.kakao-preview-coords {
+  font-size: 12px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.kakao-btn-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.btn-kakao {
+  background: #fee500;
+  color: #191919;
+  font-weight: 700;
+}
+
+.btn-kakao:hover {
+  background: #f5dc00;
+}
+
+.kakao-key-note {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: var(--bg);
+  border-radius: 9px;
+  padding: 9px 11px;
+  line-height: 1.5;
+}
+
+/* 최상단 이동 플로팅 버튼 */
+.scroll-top-btn {
+  position: fixed;
+  right: 20px;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: var(--dark);
+  color: var(--dark-text);
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.24);
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.scroll-top-btn:hover {
+  transform: translateY(-2px);
+}
+
+.scroll-top-btn:active {
+  transform: scale(0.94);
+}
+
 .map-canvas {
   width: 100%;
   height: 540px;
@@ -1229,6 +1341,22 @@ body {
 
   .map-frame-wrap {
     order: 1;
+  }
+
+  .kakao-map-panel {
+    min-height: 360px;
+    padding: 14px;
+  }
+
+  .kakao-preview-body {
+    padding: 14px 15px 16px;
+  }
+
+  .scroll-top-btn {
+    right: 16px;
+    bottom: calc(18px + env(safe-area-inset-bottom));
+    width: 44px;
+    height: 44px;
   }
 
   .map-canvas {

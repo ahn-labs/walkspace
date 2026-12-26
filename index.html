@@ -121,7 +121,7 @@
       <p class="empty-desc">검색어나 필터를 초기화해 다시 확인해 보세요.</p>
     </div>
 
-    <!-- 지도 뷰 (구글맵) -->
+    <!-- 지도 뷰 (카카오맵) -->
     <section id="map-view" class="map-section hidden">
       <div class="map-layout">
         <aside class="map-sidebar">
@@ -129,25 +129,25 @@
           <ul id="map-building-list" class="map-building-list"></ul>
         </aside>
         <div class="map-frame-wrap">
-          <iframe
-            id="google-map-frame"
-            class="map-canvas"
-            title="구글맵 위치"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen
-          ></iframe>
+          <div id="kakao-map-container" class="kakao-map-panel">
+            <div id="kakao-map-preview" class="kakao-preview-card"></div>
+          </div>
           <div class="map-footer">
             <div id="map-selected-info" class="map-selected-info"></div>
             <div class="map-footer-actions">
               <button id="btn-map-detail" class="btn btn-ghost">상세 보기</button>
-              <a id="link-map-google" class="btn btn-primary" target="_blank" rel="noopener noreferrer">구글맵 크게 열기</a>
+              <a id="link-map-kakao" class="btn btn-kakao" target="_blank" rel="noopener noreferrer">카카오맵 열기</a>
             </div>
           </div>
         </div>
       </div>
     </section>
   </div>
+
+  <!-- 최상단 이동 플로팅 버튼 -->
+  <button id="btn-scroll-top" class="scroll-top-btn hidden" type="button" aria-label="맨 위로 이동" title="맨 위로">
+    ↑
+  </button>
 
   <!-- 건물 상세 모달 -->
   <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
