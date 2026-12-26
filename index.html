@@ -77,18 +77,12 @@
         </div>
       </div>
 
-      <div class="filters">
+      <div class="filters filters-three">
         <select id="award-filter" class="select" aria-label="건축상 필터">
           <option value="ALL">모든 건축상</option>
         </select>
         <select id="region-filter" class="select" aria-label="지역 필터">
           <option value="ALL">모든 지역</option>
-        </select>
-        <select id="visited-filter" class="select" aria-label="방문 여부 필터">
-          <option value="ALL">전체 (방문 여부)</option>
-          <option value="VISITED">방문 완료만</option>
-          <option value="WISHLIST">가보고 싶음만</option>
-          <option value="UNVISITED">미방문만</option>
         </select>
         <select id="sort-select" class="select" aria-label="정렬">
           <option value="awardYear">수상 최신순</option>
@@ -99,16 +93,23 @@
       </div>
     </section>
 
-    <!-- 결과 요약 + 방문 진행률 -->
+    <!-- 방문 여부 선택 필터 칩 + 진행률 -->
     <div class="summary-bar">
+      <div class="visit-chips" id="visit-chips" role="group" aria-label="방문 여부 선택 필터">
+        <button type="button" class="visit-chip active" data-value="ALL">전체</button>
+        <button type="button" class="visit-chip" data-value="VISITED">방문 완료</button>
+        <button type="button" class="visit-chip" data-value="WISHLIST">가보고 싶음</button>
+        <button type="button" class="visit-chip" data-value="UNVISITED">미방문</button>
+      </div>
+
       <div class="summary-left">
         <span id="result-count">총 0개 건축물</span>
         <span id="visited-progress" class="visited-progress">방문 0 / 0</span>
         <div class="progress-track" aria-hidden="true">
           <div id="progress-fill" class="progress-fill"></div>
         </div>
+        <button id="btn-reset-filters" class="reset-btn hidden">초기화</button>
       </div>
-      <button id="btn-reset-filters" class="reset-btn hidden">필터 초기화</button>
     </div>
 
     <!-- 카드 갤러리 뷰 -->

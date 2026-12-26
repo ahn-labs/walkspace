@@ -56,7 +56,7 @@ const el = {
   btnClearSearch: document.getElementById("btn-clear-search"),
   awardFilter: document.getElementById("award-filter"),
   regionFilter: document.getElementById("region-filter"),
-  visitedFilter: document.getElementById("visited-filter"),
+  visitChips: document.getElementById("visit-chips"),
   sortSelect: document.getElementById("sort-select"),
   resultCount: document.getElementById("result-count"),
   visitedProgress: document.getElementById("visited-progress"),
@@ -328,11 +328,16 @@ function applyLanguage(lang) {
   el.btnMapDetail.textContent = dict.mapDetailBtn;
   el.linkMapKakao.textContent = dict.mapOpenGoogle;
 
-  // 필터 옵션 번역
-  el.visitedFilter.options[0].textContent = dict.visitedAll;
-  el.visitedFilter.options[1].textContent = dict.visitedOnly;
-  el.visitedFilter.options[2].textContent = dict.wishlistOnly;
-  el.visitedFilter.options[3].textContent = dict.unvisitedOnly;
+  // 방문 여부 선택 필터 칩 번역
+  const chipLabels = {
+    ALL: dict.visitedAll,
+    VISITED: dict.visitedOnly,
+    WISHLIST: dict.wishlistOnly,
+    UNVISITED: dict.unvisitedOnly
+  };
+  el.visitChips.querySelectorAll(".visit-chip").forEach((btn) => {
+    btn.textContent = chipLabels[btn.dataset.value] || btn.textContent;
+  });
 
   // 정렬 옵션 번역
   el.sortSelect.options[0].textContent = dict.sortAwardYear;
@@ -1171,8 +1176,13 @@ el.regionFilter.addEventListener("change", (e) => {
   render();
 });
 
-el.visitedFilter.addEventListener("change", (e) => {
-  state.visitedFilter = e.target.value;
+el.visitChips.addEventListener("click", (e) => {
+  const btn = e.target.closest(".visit-chip");
+  if (!btn) return;
+  state.visitedFilter = btn.dataset.value;
+  el.visitChips.querySelectorAll(".visit-chip").forEach((c) => {
+    c.classList.toggle("active", c.dataset.value === state.visitedFilter);
+  });
   shouldFitMapBounds = true;
   render();
 });
@@ -1195,7 +1205,9 @@ el.btnReset.addEventListener("click", () => {
   el.searchInput.value = "";
   el.awardFilter.value = "ALL";
   el.regionFilter.value = "ALL";
-  el.visitedFilter.value = "ALL";
+  el.visitChips.querySelectorAll(".visit-chip").forEach((c) => {
+    c.classList.toggle("active", c.dataset.value === "ALL");
+  });
   el.btnClearSearch.classList.add("hidden");
   render();
 });
