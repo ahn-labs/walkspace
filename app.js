@@ -74,6 +74,8 @@ const el = {
   modalArchitect: document.getElementById("modal-architect"),
   modalYear: document.getElementById("modal-year"),
   modalAddress: document.getElementById("modal-address"),
+  labelFromHere: document.getElementById("label-from-here"),
+  modalDistanceInfo: document.getElementById("modal-distance-info"),
   modalDescription: document.getElementById("modal-description"),
   modalHighlight: document.getElementById("modal-highlight"),
   modalNoteHeading: document.getElementById("modal-note-heading"),
@@ -224,6 +226,56 @@ function getDistanceText(building) {
   return km < 1 ? `${Math.round(km * 1000)}m` : `${km.toFixed(1)}km`;
 }
 
+// 도로 계수 기반 자동차 예상 거리 및 소요 시간 계산
+function estimateDriving(building) {
+  if (!state.userCoords) return null;
+  const straightKm = calcDistanceKm(state.userCoords.lat, state.userCoords.lng, building.lat, building.lng);
+  const roadKm = Math.max(0.2, straightKm * 1.28);
+  const avgSpeed = roadKm < 10 ? 25 : roadKm < 40 ? 45 : 75; // km/h
+  const totalMin = Math.max(3, Math.round((roadKm / avgSpeed) * 60));
+
+  const dict = t();
+  const h = Math.floor(totalMin / 60);
+  const m = totalMin % 60;
+  let timeText = "";
+  if (h > 0 && m > 0) timeText = `${dict.hourUnit(h)} ${dict.minUnit(m)}`;
+  else if (h > 0) timeText = dict.hourUnit(h);
+  else timeText = dict.minUnit(m);
+
+  return {
+    roadKm: roadKm < 10 ? roadKm.toFixed(1) : String(Math.round(roadKm)),
+    timeText
+  };
+}
+
+function updateModalDistanceUI(building) {
+  const dict = t();
+  el.labelFromHere.textContent = dict.labelFromHere;
+  el.modalDistanceInfo.innerHTML = "";
+
+  const est = estimateDriving(building);
+  if (!est) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "inline-gps-btn";
+    btn.textContent = dict.btnCalcDistance;
+    btn.addEventListener("click", () => requestNearbyLocation());
+    el.modalDistanceInfo.appendChild(btn);
+    return;
+  }
+
+  const main = document.createElement("span");
+  main.className = "drive-estimate";
+  main.textContent = dict.driveEstimate(est.roadKm, est.timeText);
+
+  const sub = document.createElement("span");
+  sub.className = "drive-sub";
+  sub.textContent = dict.driveNote;
+
+  el.modalDistanceInfo.appendChild(main);
+  el.modalDistanceInfo.appendChild(sub);
+}
+
 function requestNearbyLocation() {
   const dict = t();
   if (!navigator.geolocation) {
@@ -238,6 +290,9 @@ function requestNearbyLocation() {
       el.sortSelect.value = "distance";
       showToast(dict.gpsReady);
       render();
+      if (activeBuilding && !el.modal.classList.contains("hidden")) {
+        updateModalDistanceUI(activeBuilding);
+      }
     },
     () => {
       showToast(dict.gpsError);
@@ -909,6 +964,7 @@ function openModal(building) {
   el.modalDescription.textContent = tr.description;
   el.modalHighlight.textContent = tr.highlight;
 
+  updateModalDistanceUI(building);
   updateModalRecordUI(building.id);
 
   const query = encodeURIComponent(`${building.name} ${building.address}`);

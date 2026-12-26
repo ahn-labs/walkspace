@@ -1124,6 +1124,41 @@ body {
   grid-column: span 2;
 }
 
+.distance-info-dd {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.inline-gps-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.inline-gps-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.drive-estimate {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.drive-sub {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
 .info-grid dt {
   font-size: 11.5px;
   font-weight: 700;
