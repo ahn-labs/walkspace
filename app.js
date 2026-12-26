@@ -417,9 +417,21 @@ function createMediaElement(building) {
     const img = document.createElement("img");
     img.src = building.photo;
     img.alt = tr.name;
-    img.loading = "lazy";
+    img.loading = "eager";
+    img.decoding = "async";
     img.referrerPolicy = "no-referrer";
+    let retried = false;
     img.addEventListener("error", () => {
+      // 일시적인 네트워크 지연/429 제한 시 1회 자동 재시도 후 다음 사진으로 폴백
+      if (!retried) {
+        retried = true;
+        setTimeout(() => {
+          const photos = getBuildingPhotos(building);
+          const nextUrl = photos.length > 1 ? photos[1] : building.photo;
+          img.src = nextUrl;
+        }, 900);
+        return;
+      }
       wrap.innerHTML = buildFallbackHtml(building);
       const pill = document.createElement("span");
       pill.className = "region-pill";

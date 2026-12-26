@@ -1,9 +1,10 @@
-const CACHE_NAME = "walk-the-space-v1";
+const CACHE_NAME = "walk-the-space-v2";
 const APP_SHELL = [
   "./",
   "./index.html",
   "./style.css",
   "./buildings.js",
+  "./awards-guide.js",
   "./i18n.js",
   "./app.js",
   "./icon.svg",
@@ -26,23 +27,21 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
+// 네트워크 우선(최신 파일 즉시 반영), 오프라인일 때만 캐시 사용
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const fetchPromise = fetch(event.request)
-        .then((res) => {
-          if (res && res.ok) {
-            const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-          }
-          return res;
-        })
-        .catch(() => cached);
-      return cached || fetchPromise;
-    })
+    fetch(event.request)
+      .then((res) => {
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
