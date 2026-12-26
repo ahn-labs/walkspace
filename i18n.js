@@ -172,14 +172,14 @@ const REGION_EN = {
 };
 
 const REGION_GROUPS = [
-  { key: "서울", label: "서울", en: "Seoul", members: ["서울"] },
-  { key: "인천·경기", label: "인천 · 경기", en: "Incheon · Gyeonggi", members: ["인천", "경기"] },
-  { key: "부산·경남", label: "부산 · 경남", en: "Busan · Gyeongnam", members: ["부산", "경남"] },
-  { key: "대구·경북", label: "대구 · 경북", en: "Daegu · Gyeongbuk", members: ["대구", "경북"] },
-  { key: "충청·세종", label: "충청 · 세종", en: "Chungcheong · Sejong", members: ["세종", "충북", "충남"] },
-  { key: "강원", label: "강원", en: "Gangwon", members: ["강원"] },
-  { key: "전북·전남", label: "전북 · 전남", en: "Jeonbuk · Jeonnam", members: ["전북", "전남"] },
-  { key: "제주", label: "제주", en: "Jeju", members: ["제주"] }
+  { key: "서울", label: "서울", en: "Seoul", members: ["서울"], center: { lat: 37.5519, lng: 126.9918, level: 8 } },
+  { key: "인천·경기", label: "인천 · 경기", en: "Incheon · Gyeonggi", members: ["인천", "경기"], center: { lat: 37.4138, lng: 126.9500, level: 10 } },
+  { key: "부산·경남", label: "부산 · 경남", en: "Busan · Gyeongnam", members: ["부산", "경남"], center: { lat: 35.1500, lng: 128.9200, level: 10 } },
+  { key: "대구·경북", label: "대구 · 경북", en: "Daegu · Gyeongbuk", members: ["대구", "경북"], center: { lat: 36.1200, lng: 128.7500, level: 11 } },
+  { key: "충청·세종", label: "충청 · 세종", en: "Chungcheong · Sejong", members: ["세종", "충북", "충남"], center: { lat: 36.4500, lng: 127.0500, level: 10 } },
+  { key: "강원", label: "강원", en: "Gangwon", members: ["강원"], center: { lat: 37.7955, lng: 128.9189, level: 9 } },
+  { key: "전북·전남", label: "전북 · 전남", en: "Jeonbuk · Jeonnam", members: ["전북", "전남"], center: { lat: 35.3000, lng: 126.9000, level: 11 } },
+  { key: "제주", label: "제주", en: "Jeju", members: ["제주"], center: { lat: 33.3617, lng: 126.5292, level: 10 } }
 ];
 
 const AWARD_CAT_EN = {

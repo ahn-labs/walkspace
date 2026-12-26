@@ -747,12 +747,32 @@ function renderKakaoSdkPins(list, selected) {
 
   if (shouldFitMapBounds) {
     shouldFitMapBounds = false;
-    if (list.length === 1) {
-      kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(list[0].lat, list[0].lng));
-      kakaoMapInstance.setLevel(5);
-    } else if (list.length > 1) {
-      kakaoMapInstance.setBounds(bounds, 48, 48, 48, 48);
-    }
+    setTimeout(() => {
+      if (!kakaoMapInstance) return;
+      kakaoMapInstance.relayout();
+
+      const regionGroup = state.region !== "ALL"
+        ? REGION_GROUPS.find((g) => g.key === state.region)
+        : null;
+
+      if (list.length === 1) {
+        kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(list[0].lat, list[0].lng));
+        kakaoMapInstance.setLevel(5);
+      } else if (regionGroup && regionGroup.center && !state.search.trim()) {
+        kakaoMapInstance.setCenter(
+          new window.kakao.maps.LatLng(regionGroup.center.lat, regionGroup.center.lng)
+        );
+        kakaoMapInstance.setLevel(regionGroup.center.level);
+      } else if (list.length > 1) {
+        // 대한민국 전체일 때는 남한 중심 기준으로 깔끔하게 표시
+        if (state.region === "ALL" && state.award === "ALL" && state.visitedFilter === "ALL" && !state.search.trim()) {
+          kakaoMapInstance.setCenter(new window.kakao.maps.LatLng(36.35, 127.8));
+          kakaoMapInstance.setLevel(13);
+        } else {
+          kakaoMapInstance.setBounds(bounds, 56, 56, 56, 56);
+        }
+      }
+    }, 60);
   } else if (selected) {
     const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
     kakaoMapInstance.setLevel(6);
