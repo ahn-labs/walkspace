@@ -75,9 +75,7 @@ const el = {
   inputVisitNote: document.getElementById("input-visit-note"),
   btnModalVisited: document.getElementById("btn-modal-visited"),
   btnModalWish: document.getElementById("btn-modal-wish"),
-  btnShowOnMap: document.getElementById("btn-show-on-map"),
   linkPhotos: document.getElementById("link-photos"),
-  linkGoogle: document.getElementById("link-google"),
   linkNaver: document.getElementById("link-naver"),
   linkKakao: document.getElementById("link-kakao"),
 
@@ -295,9 +293,7 @@ function applyLanguage(lang) {
   }
   el.modalNoteHeading.textContent = dict.noteHeading;
   el.inputVisitNote.placeholder = dict.notePlaceholder;
-  el.btnShowOnMap.textContent = dict.btnShowOnMap;
   el.linkPhotos.textContent = dict.btnMorePhotos;
-  el.linkGoogle.textContent = dict.btnGoogleDir;
   el.linkNaver.textContent = dict.btnNaver;
   el.linkKakao.textContent = dict.btnKakao;
 
@@ -766,7 +762,6 @@ function openModal(building) {
 
   const query = encodeURIComponent(`${building.name} ${building.address}`);
   el.linkPhotos.href = buildPhotoSearchUrl(building);
-  el.linkGoogle.href = buildGoogleMapLinkUrl(building);
   el.linkNaver.href = `https://map.naver.com/p/search/${query}`;
   el.linkKakao.href = `https://map.kakao.com/link/to/${encodeURIComponent(building.name)},${building.lat},${building.lng}`;
 
@@ -1019,13 +1014,6 @@ document.addEventListener("keydown", (e) => {
       renderModalGallery(activeBuilding);
     }
   }
-});
-
-el.btnShowOnMap.addEventListener("click", () => {
-  if (!activeBuilding) return;
-  state.selectedMapId = activeBuilding.id;
-  closeModal(false);
-  setView("map");
 });
 
 // Service Worker 등록 (오프라인 지원)
