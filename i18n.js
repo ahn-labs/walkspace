@@ -171,6 +171,15 @@ const REGION_EN = {
   "경북": "Gyeongbuk"
 };
 
+const REGION_GROUPS = [
+  { key: "수도권", en: "Capital Area", members: ["서울", "인천", "경기"] },
+  { key: "강원권", en: "Gangwon", members: ["강원"] },
+  { key: "충청권", en: "Chungcheong", members: ["세종", "충북", "충남"] },
+  { key: "영남권", en: "Yeongnam", members: ["대구", "경북", "부산", "경남"] },
+  { key: "호남권", en: "Honam", members: ["전북", "전남"] },
+  { key: "제주권", en: "Jeju", members: ["제주"] }
+];
+
 const AWARD_CAT_EN = {
   "한국건축문화대상": "Korea Architecture Award",
   "한국건축가협회상": "KIA Prize",

@@ -546,11 +546,29 @@ function populateFilters() {
   el.awardFilter.value = prevAward;
 
   el.regionFilter.innerHTML = `<option value="ALL">${escapeHtml(dict.allRegions)}</option>`;
-  for (const region of [...regions].sort((a, b) => a.localeCompare(b, "ko"))) {
-    const opt = document.createElement("option");
-    opt.value = region;
-    opt.textContent = state.lang === "en" ? (REGION_EN[region] || region) : region;
-    el.regionFilter.appendChild(opt);
+  for (const group of REGION_GROUPS) {
+    const present = group.members.filter((m) => regions.has(m));
+    if (present.length === 0) continue;
+
+    const groupLabel = state.lang === "en" ? group.en : group.key;
+    const og = document.createElement("optgroup");
+    og.label = groupLabel;
+
+    if (present.length > 1) {
+      const allOpt = document.createElement("option");
+      allOpt.value = `ZONE:${group.key}`;
+      allOpt.textContent = state.lang === "en" ? `All ${group.en}` : `${group.key} 전체`;
+      og.appendChild(allOpt);
+    }
+
+    for (const region of present) {
+      const opt = document.createElement("option");
+      opt.value = region;
+      opt.textContent = state.lang === "en" ? (REGION_EN[region] || region) : region;
+      og.appendChild(opt);
+    }
+
+    el.regionFilter.appendChild(og);
   }
   el.regionFilter.value = prevRegion;
 }
@@ -568,7 +586,15 @@ function getFilteredBuildings() {
   const q = state.search.trim().toLowerCase();
 
   const list = BUILDINGS.filter((b) => {
-    if (state.region !== "ALL" && b.region !== state.region) return false;
+    if (state.region !== "ALL") {
+      if (state.region.startsWith("ZONE:")) {
+        const zoneKey = state.region.slice(5);
+        const group = REGION_GROUPS.find((g) => g.key === zoneKey);
+        if (!group || !group.members.includes(b.region)) return false;
+      } else if (b.region !== state.region) {
+        return false;
+      }
+    }
     if (state.award !== "ALL" && !b.awards.some((a) => a.category === state.award)) return false;
     if (state.visitedFilter === "VISITED" && !isVisited(b.id)) return false;
     if (state.visitedFilter === "WISHLIST" && !isWishlisted(b.id)) return false;
