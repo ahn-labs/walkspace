@@ -734,12 +734,54 @@ body {
 /* 카카오맵 패널 */
 .kakao-map-panel {
   width: 100%;
-  min-height: 480px;
+  min-height: 500px;
   background: var(--bg);
   display: grid;
   place-items: center;
   padding: 24px;
   flex: 1;
+  position: relative;
+}
+
+.kakao-map-panel.sdk-active {
+  padding: 0;
+  display: block;
+}
+
+.kakao-sdk-map {
+  width: 100%;
+  height: 520px;
+}
+
+.kakao-popup {
+  padding: 8px 10px;
+  min-width: 170px;
+  font-family: inherit;
+  color: #1c1d1f;
+}
+
+.kakao-popup strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.kakao-popup span {
+  display: block;
+  font-size: 11.5px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.kakao-popup button {
+  border: none;
+  background: #1c1d1f;
+  color: #fff;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
 .kakao-preview-card {
@@ -1346,6 +1388,10 @@ body {
   .kakao-map-panel {
     min-height: 360px;
     padding: 14px;
+  }
+
+  .kakao-sdk-map {
+    height: 360px;
   }
 
   .kakao-preview-body {

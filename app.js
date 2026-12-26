@@ -21,6 +21,10 @@ let activeBuilding = null;
 let galleryIndex = 0;
 let toastTimer = null;
 let isClosingFromPopstate = false;
+let kakaoSdkPromise = null;
+let kakaoMapInstance = null;
+let kakaoMarkers = [];
+let kakaoInfoWindow = null;
 
 // DOM 참조
 const el = {
@@ -39,6 +43,8 @@ const el = {
 
   mapSidebarTitle: document.querySelector(".map-sidebar-title"),
   mapBuildingList: document.getElementById("map-building-list"),
+  kakaoMapContainer: document.getElementById("kakao-map-container"),
+  kakaoSdkMap: document.getElementById("kakao-sdk-map"),
   kakaoMapPreview: document.getElementById("kakao-map-preview"),
   mapSelectedInfo: document.getElementById("map-selected-info"),
   btnMapDetail: document.getElementById("btn-map-detail"),
@@ -602,6 +608,86 @@ function renderGrid(list) {
   }
 }
 
+function getKakaoJsKey() {
+  return String(window.WALKSPACE_CONFIG?.kakaoJsKey || "").trim();
+}
+
+function loadKakaoSdk(key) {
+  if (window.kakao && window.kakao.maps && window.kakao.maps.LatLng) {
+    return Promise.resolve();
+  }
+  if (kakaoSdkPromise) return kakaoSdkPromise;
+
+  kakaoSdkPromise = new Promise((resolve, reject) => {
+    const script = document.createElement("script");
+    script.src = `https://dapi.kakao.com/v2/maps/sdk.js?appkey=${encodeURIComponent(key)}&autoload=false`;
+    script.async = true;
+    script.onload = () => {
+      if (window.kakao && window.kakao.maps) {
+        window.kakao.maps.load(() => resolve());
+      } else {
+        reject(new Error("kakao sdk missing"));
+      }
+    };
+    script.onerror = () => reject(new Error("kakao sdk load error"));
+    document.head.appendChild(script);
+  });
+
+  return kakaoSdkPromise;
+}
+
+function renderKakaoSdkPins(list, selected) {
+  if (!kakaoMapInstance || !window.kakao?.maps) return;
+
+  for (const m of kakaoMarkers) m.setMap(null);
+  kakaoMarkers = [];
+
+  if (!kakaoInfoWindow) {
+    kakaoInfoWindow = new window.kakao.maps.InfoWindow({ removable: true });
+  }
+
+  const bounds = new window.kakao.maps.LatLngBounds();
+
+  for (const b of list) {
+    const pos = new window.kakao.maps.LatLng(b.lat, b.lng);
+    const marker = new window.kakao.maps.Marker({
+      position: pos,
+      map: kakaoMapInstance,
+      title: getBuildingText(b, state.lang).name
+    });
+
+    window.kakao.maps.event.addListener(marker, "click", () => {
+      state.selectedMapId = b.id;
+      const tr = getBuildingText(b, state.lang);
+      const wrap = document.createElement("div");
+      wrap.className = "kakao-popup";
+      wrap.innerHTML = `<strong>${escapeHtml(tr.name)}</strong><span>${escapeHtml(tr.region)} · ${escapeHtml(translateAwardLabel(b.awards[0]?.label || "", state.lang))}</span>`;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = t().mapDetailBtn;
+      btn.addEventListener("click", () => openModal(b));
+      wrap.appendChild(btn);
+      kakaoInfoWindow.setContent(wrap);
+      kakaoInfoWindow.open(kakaoMapInstance, marker);
+    });
+
+    kakaoMarkers.push(marker);
+    bounds.extend(pos);
+  }
+
+  if (selected) {
+    const targetPos = new window.kakao.maps.LatLng(selected.lat, selected.lng);
+    kakaoMapInstance.setCenter(targetPos);
+    if (list.length > 1) {
+      kakaoMapInstance.setLevel(12);
+    } else {
+      kakaoMapInstance.setLevel(4);
+    }
+  } else if (list.length > 0) {
+    kakaoMapInstance.setBounds(bounds);
+  }
+}
+
 // 카카오맵 뷰 렌더링
 function renderKakaoMapView(list) {
   if (list.length === 0) {
@@ -638,10 +724,47 @@ function renderKakaoMapView(list) {
     .join("");
 
   const selTr = getBuildingText(selected, state.lang);
-  const awardLabel = translateAwardLabel(selected.awards[0]?.label || "", state.lang);
   const kakaoMapUrl = buildKakaoMapUrl(selected);
   const kakaoDirUrl = buildKakaoDirectionsUrl(selected);
 
+  el.mapSelectedInfo.innerHTML = `
+    <strong>${escapeHtml(selTr.name)}${isVisited(selected.id) ? ` <span class="map-visited-badge">${escapeHtml(dict.visitShort)}</span>` : ""}</strong>
+    <span>${escapeHtml(selTr.address)}</span>
+  `;
+  el.btnMapDetail.onclick = () => openModal(selected);
+  el.linkMapKakao.href = kakaoMapUrl;
+
+  const key = getKakaoJsKey();
+  if (key) {
+    el.kakaoMapContainer.classList.add("sdk-active");
+    el.kakaoMapPreview.classList.add("hidden");
+    el.kakaoSdkMap.classList.remove("hidden");
+
+    loadKakaoSdk(key)
+      .then(() => {
+        if (!kakaoMapInstance) {
+          kakaoMapInstance = new window.kakao.maps.Map(el.kakaoSdkMap, {
+            center: new window.kakao.maps.LatLng(selected.lat, selected.lng),
+            level: 12
+          });
+        }
+        kakaoMapInstance.relayout();
+        renderKakaoSdkPins(list, selected);
+      })
+      .catch(() => {
+        el.kakaoMapContainer.classList.remove("sdk-active");
+        el.kakaoSdkMap.classList.add("hidden");
+        el.kakaoMapPreview.classList.remove("hidden");
+      });
+    return;
+  }
+
+  // 앱 키 미설정 시 안내 카드 표시
+  el.kakaoMapContainer.classList.remove("sdk-active");
+  el.kakaoSdkMap.classList.add("hidden");
+  el.kakaoMapPreview.classList.remove("hidden");
+
+  const awardLabel = translateAwardLabel(selected.awards[0]?.label || "", state.lang);
   el.kakaoMapPreview.innerHTML = `
     <div class="kakao-preview-media">
       ${selected.photo ? `<img src="${escapeHtml(selected.photo)}" alt="${escapeHtml(selTr.name)}" referrerpolicy="no-referrer" />` : buildFallbackHtml(selected)}
@@ -658,13 +781,6 @@ function renderKakaoMapView(list) {
       <p class="kakao-key-note">💡 ${escapeHtml(dict.mapKakaoNote)}</p>
     </div>
   `;
-
-  el.mapSelectedInfo.innerHTML = `
-    <strong>${escapeHtml(selTr.name)}${isVisited(selected.id) ? ` <span class="map-visited-badge">${escapeHtml(dict.visitShort)}</span>` : ""}</strong>
-    <span>${escapeHtml(selTr.address)}</span>
-  `;
-  el.btnMapDetail.onclick = () => openModal(selected);
-  el.linkMapKakao.href = kakaoMapUrl;
 }
 
 // 최상단 이동 플로팅 버튼 표시 갱신

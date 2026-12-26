@@ -130,6 +130,7 @@
         </aside>
         <div class="map-frame-wrap">
           <div id="kakao-map-container" class="kakao-map-panel">
+            <div id="kakao-sdk-map" class="kakao-sdk-map hidden"></div>
             <div id="kakao-map-preview" class="kakao-preview-card"></div>
           </div>
           <div class="map-footer">
@@ -226,6 +227,8 @@
   <!-- 토스트 알림 -->
   <div id="toast" class="toast hidden"></div>
 
+  <!-- 환경 설정 (배포 시 GitHub Actions가 Secrets로 자동 생성) -->
+  <script src="config.js" onerror="window.WALKSPACE_CONFIG = { kakaoJsKey: '' };"></script>
   <!-- 건축물 데이터 -->
   <script src="buildings.js"></script>
   <!-- 건축상 안내 데이터 -->
