@@ -707,5 +707,308 @@ const BUILDINGS = [
     description:
       "명월리 마을의 오랜 팽나무와 돌담을 피하고 감싸며 배치된 건축물입니다. ‘나무를 위해 지붕을 잘라냈다’는 평가처럼 자연을 거스르지 않는 태도와 제주의 고요한 정취가 아름답게 담겼습니다.",
     highlight: "처마와 지붕을 비워 하늘과 팽나무 가지가 마당으로 들어오는 장면을 감상해 보세요."
+  },
+  // === 서울특별시 건축상 대상 (2020~2025) ===
+  {
+    id: "core-disassembly",
+    name: "코어해체시스템",
+    englishName: "Core Disassembly System",
+    region: "서울",
+    address: "서울특별시 성동구 성수동 (디스이즈네버댓 사옥)",
+    lat: 37.5446,
+    lng: 127.0560,
+    architect: "윤한진 · 한승재 · 한양규 (푸하하하프렌즈)",
+    completedYear: 2024,
+    awards: [
+      { category: "서울특별시 건축상", label: "2025 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMjBfOTcg%2FMDAxNzYzNjI0NDQwMTY4.SjYm0PyH-W2d96RkuG6Uqb0y2jkPusWcEUrp6LaeKcAg.R1lPaTVhlGcZGbOzH6svWTGhD7DXZnrQuirADvBDM70g.JPEG%2F1.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMjBfOTcg%2FMDAxNzYzNjI0NDQwMTY4.SjYm0PyH-W2d96RkuG6Uqb0y2jkPusWcEUrp6LaeKcAg.R1lPaTVhlGcZGbOzH6svWTGhD7DXZnrQuirADvBDM70g.JPEG%2F1.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMjBfMTI5%2FMDAxNzYzNjI0NzMyNjA1.P-vPthMLTmu6BtDFdKgfQ65pc3q3UpVAanFgB3aKjDEg.F-wJbZrrFX9ljMOlHEAaFA08xd57ata2JjifrDjfCSIg.JPEG%2F7.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTExMjBfNDAg%2FMDAxNzYzNjI0NzMxNzQ3.rR2m52P0YUlDIxzStBHqdM0P3_cDyNsdN6Gftcy8FWQg.VXLDXbFlAp6tDURehbDTlqxDDzTy9OPhykSJrkb6n-sg.JPEG%2F6.jpg&type=sc960_832"
+    ],
+    summary: "건물 중앙의 코어를 과감히 해체·분산시켜 성수동 골목의 활기를 내부로 끌어들이는 사옥.",
+    description:
+      "일반적인 업무용 건물의 닫힌 계단실·엘리베이터 코어 공식을 깨고 동선을 외곽으로 펼쳐, 층간 소통과 거리와의 열린 관계를 실험한 작품입니다. 패션 브랜드 사옥다운 유쾌하고 대담한 공간 해석이 돋보입니다.",
+    highlight: "거리에서 내부의 계단과 움직임이 자연스럽게 드러나는 파사드를 살펴보세요."
+  },
+  {
+    id: "hannam-cloud",
+    name: "CLOUD (클라우드)",
+    englishName: "CLOUD Hannam",
+    region: "서울",
+    address: "서울특별시 용산구 한남동",
+    lat: 37.5364,
+    lng: 127.0012,
+    architect: "위진복 · 홍석규 (에스아이그룹)",
+    completedYear: 2023,
+    awards: [
+      { category: "서울특별시 건축상", label: "2024 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEwMTFfMTAx%2FMDAxNzI4NjAzMDk1MTg0.9cinIzAsZG7gDQFXu7PNhYBLrJ9fxErIFwaMtwsPKIgg.zBKwPNaGhW9rgN-x1pUetq4UdWO1WUWnw8jk-i7dU4Ug.JPEG%2F1728602920703.jpeg&type=sc960_832",
+    summary: "구름처럼 겹쳐진 테라스와 열린 공간감으로 한남동 경사지에 새 풍경을 더한 건축물.",
+    description:
+      "고밀도 도심 속에서도 비움과 중첩을 통해 빛·바람·시선을 열어둔 작품으로, 주변 골목의 스케일과 세련되게 조응하며 서울의 새로운 도시 건축 가능성을 보여주었습니다.",
+    highlight: "겹겹이 쌓인 발코니와 빛이 스미는 입체적인 매스 구성을 눈여겨보세요."
+  },
+  {
+    id: "lg-arts-center-seoul",
+    name: "LG아트센터 서울",
+    englishName: "LG Arts Center Seoul",
+    region: "서울",
+    address: "서울특별시 강서구 마곡중앙로 136",
+    lat: 37.5656,
+    lng: 126.8271,
+    architect: "안도 타다오 · 김태집 (간삼건축)",
+    completedYear: 2022,
+    awards: [
+      { category: "서울특별시 건축상", label: "2023 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTEyMjZfMjkx%2FMDAxNzY2Njc1MjA1MjEx.GSgOLyfG-1iMa1frB5ZqUyqefK-4HNykT09339Q9Ye8g.GuTtDnbvlXGRCTMtRaZDJWsLWvPeo0HaW3FScY9Iocgg.JPEG%2F20251219%25A3%25DF113128.jpg&type=sc960_832",
+    summary: "길이 80m의 거대한 콘크리트 튜브가 지하철과 공원, 공연장을 하나로 관통하는 명작.",
+    description:
+      "프리츠커상 거장 안도 타다오의 대표작으로, 노출 콘크리트로 빚은 거대한 타원형 ‘튜브’가 보행로를 따라 로비와 서울식물원을 연결합니다. 공연 관람객뿐 아니라 시민 누구나 걷고 머무는 열린 문화공간입니다.",
+    highlight: "사선으로 뻗은 80m 콘크리트 튜브 내부의 압도적인 빛과 원근감을 직접 걸어보세요."
+  },
+  {
+    id: "seoul-seojin-school",
+    name: "서울서진학교",
+    englishName: "Seoul Seojin School",
+    region: "서울",
+    address: "서울특별시 강서구 양천로55길 64",
+    lat: 37.5637,
+    lng: 126.8482,
+    architect: "유종수 · 김빈 (에스아이그룹)",
+    completedYear: 2020,
+    awards: [
+      { category: "서울특별시 건축상", label: "2021 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA4MDlfMjk4%2FMDAxNjYwMDE5NjQwNjI3.42_N7N2DP3fJI5igmfgkCakQe89ppUQnzOJeQMlWDYAg.kGYCCdtGyYkfZeh7tFEISVh1CdUufaDMbhrmOptFyYAg.JPEG.kiabiz%2F20220514_141033.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA4MDlfMjk4%2FMDAxNjYwMDE5NjQwNjI3.42_N7N2DP3fJI5igmfgkCakQe89ppUQnzOJeQMlWDYAg.kGYCCdtGyYkfZeh7tFEISVh1CdUufaDMbhrmOptFyYAg.JPEG.kiabiz%2F20220514_141033.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5846%2F2021%2F05%2F11%2F1163P6_20210511161414869.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5364%2F2021%2F08%2F10%2F0000530019_001_20210810104223436.jpg&type=sc960_832"
+    ],
+    summary: "적은 공사비로도 품격 있고 따뜻한 특수학교 공간을 완성한 공공건축의 귀감.",
+    description:
+      "단순하고 밝은 구조와 세심한 배려가 담긴 동선으로 ‘보통의 학교’처럼 편안한 공간을 구현했습니다. 학생들의 감각과 안전을 존중하면서도 뛰어난 건축적 완성도로 큰 울림을 주었습니다.",
+    highlight: "절제된 재료와 따뜻한 자연광이 어우러지는 열린 중정과 복도 공간을 살펴보세요."
+  },
+  {
+    id: "clio-hq",
+    name: "클리오 사옥",
+    englishName: "CLIO Cosmetics HQ",
+    region: "서울",
+    address: "서울특별시 성동구 왕십리로 66",
+    lat: 37.5435,
+    lng: 127.0448,
+    architect: "임재용 (건축사사무소 오씨에이)",
+    completedYear: 2019,
+    awards: [
+      { category: "서울특별시 건축상", label: "2020 서울특별시 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMTFfMTcy%2FMDAxNjA1MDg1MjYzNzAz.Iw3ZNzq6v5vA1NOyILv8ET6HqyvfasdEMSNiSYlTkE4g.MtioT6T7Uu-kffHQM8vN4Pn4zR5Q6M2pA0EX7NmoNvQg.JPEG.thgml_fjqm%2F5.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDExMTFfMTcy%2FMDAxNjA1MDg1MjYzNzAz.Iw3ZNzq6v5vA1NOyILv8ET6HqyvfasdEMSNiSYlTkE4g.MtioT6T7Uu-kffHQM8vN4Pn4zR5Q6M2pA0EX7NmoNvQg.JPEG.thgml_fjqm%2F5.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5254%2F2019%2F01%2F28%2F0000075266_001_20190128110105609.jpg&type=sc960_832"
+    ],
+    summary: "서울숲 맞은편에서 붉은 벽돌과 투명한 유리를 세련되게 대비시킨 성수동의 대표 사옥.",
+    description:
+      "성수동 특유의 붉은 벽돌 맥락을 현대적으로 재해석해, 견고한 외피와 서울숲을 향해 시원하게 열린 내부 라운지를 균형 있게 담아냈습니다.",
+    highlight: "서울숲 산책로에서 바라보는 정돈된 벽돌 매스와 저녁 무렵의 따뜻한 조명 효과가 매력적입니다."
+  },
+  // === 부산다운 건축상 대상 (2021~2024) ===
+  {
+    id: "busan-bukhang-marina",
+    name: "부산항 북항 마리나",
+    englishName: "Busan North Port Marina",
+    region: "부산",
+    address: "부산광역시 중구 충장대로 24 일원",
+    lat: 35.1116,
+    lng: 129.0439,
+    architect: "정림건축종합건축사사무소",
+    completedYear: 2023,
+    awards: [
+      { category: "부산다운 건축상", label: "2024 부산다운 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F658%2F2024%2F10%2F16%2F0000086000_001_20241017030240067.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5202%2F2024%2F04%2F09%2F0000291578_001_20240409142005977.jpg&type=sc960_832"
+    ],
+    summary: "부산항의 바다와 도시를 다시 이어주는 열린 수변 랜드마크.",
+    description:
+      "오랜 기간 항만 시설로 닫혀 있던 북항 수변을 시민에게 돌려주는 재개발 사업의 상징 건축물입니다. 부드러운 수평 지붕과 개방형 테라스로 바다 조망을 극대화했습니다.",
+    highlight: "북항친수공원에서 바라보는 시원한 파사드와 부산항대교 야경이 어우러지는 풍경을 감상해 보세요."
+  },
+  {
+    id: "bongsan-center",
+    name: "베리베리굿 봉산센터",
+    englishName: "Berry Very Good Bongsan Center",
+    region: "부산",
+    address: "부산광역시 영도구 봉산마을",
+    lat: 35.0958,
+    lng: 129.0510,
+    architect: "플로건축사사무소",
+    completedYear: 2022,
+    awards: [
+      { category: "부산다운 건축상", label: "2023 부산다운 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5002%2F2023%2F09%2F01%2F0002417149_001_20230901082601582.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5002%2F2023%2F09%2F01%2F0002417149_001_20230901082601582.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDExMDZfMTMw%2FMDAxNzMwODU4ODIwNDQx.3MdxDnQn8acUQPdOdZRfxhy8eiz9iArlzpntKMTEcgcg.uKc2nWIL4SLUhXB93L5GriFgOeW8V2o5KLM1J-f_1Esg.JPEG%2F%25BF%25CD%25C0%25CE%25B5%25E5_5.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5291%2F2022%2F12%2F06%2F0001683295_001_20221206164804552.jpg&type=sc960_832"
+    ],
+    summary: "영도 산복도로 빈집 골목에 새로운 활기를 불어넣은 도시재생 코워킹 스페이스.",
+    description:
+      "가파른 영도 봉산마을의 골목길과 부산항 조망을 살려, 주민과 창작자가 자연스럽게 어울리는 소규모 거점 공간을 섬세하게 엮었습니다.",
+    highlight: "테라스와 창문 너머로 펼쳐지는 부산항과 영도 지붕들의 파노라마가 매력적입니다."
+  },
+  {
+    id: "millac-the-market",
+    name: "밀락더마켓",
+    englishName: "Millac The Market",
+    region: "부산",
+    address: "부산광역시 수영구 민락수변로17번길 56",
+    lat: 35.1544,
+    lng: 129.1286,
+    architect: "엘제이엘건축사사무소 · 이권건축사사무소",
+    completedYear: 2022,
+    awards: [
+      { category: "부산다운 건축상", label: "2022 부산다운 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDlfMjM1%2FMDAxNzU0NzIwMzM0ODUz.7p1fEiKt-6wqCzaPEVVCzWCIbNphdeNlf2Z70-_ZLY0g.8Hcaf-ItOAjI4fH0hzMvRFQgPZLCnKFm-qdzq37TPjkg.JPEG%2F41-%25C1%25D6%25C3%25E2%25C0%25D4%25B1%25B8.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDlfMjM1%2FMDAxNzU0NzIwMzM0ODUz.7p1fEiKt-6wqCzaPEVVCzWCIbNphdeNlf2Z70-_ZLY0g.8Hcaf-ItOAjI4fH0hzMvRFQgPZLCnKFm-qdzq37TPjkg.JPEG%2F41-%25C1%25D6%25C3%25E2%25C0%25D4%25B1%25B8.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjExMjlfMjEz%2FMDAxNjY5NzEzMTEyNzI5.6Lz6NfLq-JvhWFU7doUyX7QI92sdSsLI2UIZaUNYxhMg.Tt84mC-4f7Xeq_E8kt--EO6Yk5DKHy3x8X8YNhmW50Ig.JPEG.haein7779%2F20221127%25A3%25DF123759.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MTFfMjM4%2FMDAxNjgxMjE4OTM3ODYw.h-B3kTnqpJf5qe-U9fmFh-JGNZzWMvwSoyN3UYLA-bcg.US7jdFUafR_d9m8CrKw8wWlZ5Xuz3v8h0Kz5xfLe3u8g.JPEG.hjarsr%2Foutput_245090356.jpg&type=sc960_832"
+    ],
+    summary: "광안대교를 실내 스탠드 좌석으로 품은 ‘문화의 부두’형 복합문화공간.",
+    description:
+      "항구의 창고 같은 시원한 철골·벽돌 공간과 대형 통창을 결합해, 사계절 내내 광안대교와 바다를 감상하며 머물 수 있는 새로운 수변 커뮤니티 거점을 만들었습니다.",
+    highlight: "바다를 향해 계단식으로 펼쳐진 오션뷰 스탠드와 해 질 녘 광안대교 야경이 압권입니다."
+  },
+  {
+    id: "aloysius-base-1968",
+    name: "알로이시오기지 1968",
+    englishName: "Aloysius Base 1968",
+    region: "부산",
+    address: "부산광역시 서구 감천로 11",
+    lat: 35.0933,
+    lng: 129.0135,
+    architect: "김형종",
+    completedYear: 2020,
+    awards: [
+      { category: "부산다운 건축상", label: "2021 부산다운 건축상 대상" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5538%2F2021%2F11%2F03%2F0000024970_001_20211103111203152..jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5538%2F2021%2F11%2F03%2F0000024970_001_20211103111203152..jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjEwMjVfMjY5%2FMDAxNjY2NjY5NDAyMDI2.Yp4h9d7yx5bQUakVldpWXXRKP5AZxXvuR0YvSfHEUqcg.WRgGyuzYx0TK9J6x5Aj8As4_2ZxesrdoZybW8OgB5TQg.JPEG.www1007%2FKakaoTalk_20221017_092622258_26.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5551%2F2021%2F11%2F03%2F0000152125_001_20211103151203150.jpg&type=sc960_832"
+    ],
+    summary: "1968년 폐교를 따뜻한 교육·문화·텃밭 기지로 되살린 부산 리모델링 대표작.",
+    description:
+      "오래된 학교의 골조와 기억을 존중하면서도 목재와 열린 테라스, 스마트팜 등을 더해 아이들과 지역 주민이 함께 배우고 어울리는 활기찬 공간으로 재생했습니다.",
+    highlight: "옛 학교 복도의 질감과 새로 더해진 따뜻한 목조 공간이 만드는 시간의 층위를 느껴보세요."
+  },
+  // === 2011~2014 한국건축문화대상 대표 대상 ===
+  {
+    id: "daum-space-dot-one",
+    name: "다음 스페이스닷원",
+    englishName: "Daum Space.1",
+    region: "제주",
+    address: "제주특별자치도 제주시 첨단로 242",
+    lat: 33.4507,
+    lng: 126.5707,
+    architect: "조민석 (매스스터디스)",
+    completedYear: 2012,
+    awards: [
+      { category: "한국건축문화대상", label: "2012 한국건축문화대상 민간 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140610_229%2Fzijix_1402362806940Oq8cB_JPEG%2F24.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20140610_229%2Fzijix_1402362806940Oq8cB_JPEG%2F24.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAzMTFfMjcx%2FMDAxNDg5MjM5Njc5OTA2.Goa_MSRc6g2S2Gpn7plj7dzFaa4SknqRAjzGMduI8JAg.u5R9iKIzYPUfVCNOVJlmBEdNlW9qLZ3A6xV_oEDvQ3Yg.JPEG.archmadang%2FRESIZE-00483.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAzMTFfMjg2%2FMDAxNDg5MjM5NjgwODgx.BxoQ6qWkhd4mGT1RqQyA65S3LjKC7lKCRz7pASFEOU4g.FWa1Vycs9p6_LbyW7h6F15Nm0R9gri3pFhdegBqjpRYg.JPEG.archmadang%2FRESIZE-00492.jpg&type=sc960_832"
+    ],
+    summary: "제주 오름과 화산동굴을 모티브로 한 붉은 송이색 노출 콘크리트 사옥.",
+    description:
+      "제주의 자연색인 붉은 화산송이를 콘크리트에 섞어 오름처럼 굽이치는 대지 위에 부드럽게 앉힌 한국 현대건축의 아이콘입니다. 외부와 내부가 유연하게 이어지며 창의적인 업무 문화를 담았습니다.",
+    highlight: "한라산을 향해 열린 붉은빛 노출 콘크리트 파사드와 유기적인 아치형 필로티가 인상적입니다."
+  },
+  {
+    id: "lee-ungno-house",
+    name: "이응노의 집",
+    englishName: "Lee Ungno's House",
+    region: "충남",
+    address: "충청남도 홍성군 홍북읍 이응노로 61-7",
+    lat: 36.6470,
+    lng: 126.6787,
+    architect: "조성룡",
+    completedYear: 2011,
+    awards: [
+      { category: "한국건축문화대상", label: "2013 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131105_136%2Fhsgstory_13836393458781KBgv_JPEG%2F4%25B0%25A1%25C0%25BB%25BB%25F6_%25BF%25C0%25B8%25A5_%25C0%25CC%25C0%25C0%25B3%25EB%25C0%25C7_%25C1%25FD_%25282%2529.JPG&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20131105_136%2Fhsgstory_13836393458781KBgv_JPEG%2F4%25B0%25A1%25C0%25BB%25BB%25F6_%25BF%25C0%25B8%25A5_%25C0%25CC%25C0%25C0%25B3%25EB%25C0%25C7_%25C1%25FD_%25282%2529.JPG&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5101%2F2013%2F11%2F04%2F2013110501000144500000001_59_20131104104203.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20141101_24%2Fmyy71_1414849715469JbKSw_JPEG%2FIMG_6768.JPG&type=sc960_832"
+    ],
+    summary: "고암 이응노 화백의 문자추상처럼 간결하고 고요하게 들판에 앉힌 생가기념관.",
+    description:
+      "거창한 기념비 대신 나지막한 백색 볼륨과 연꽃지, 흙담, 옛 초가 생가를 조용히 엮어내어 한국 추상미술 거장의 예술정신을 건축으로 번역했습니다.",
+    highlight: "기념관 앞 연못에 비치는 단정한 백색 벽면과 복원된 초가 생가의 대비가 아름답습니다."
+  },
+  {
+    id: "gosan-yoon-seondo",
+    name: "고산 윤선도 유물전시관",
+    englishName: "Gosan Yun Seondo Museum",
+    region: "전남",
+    address: "전라남도 해남군 해남읍 녹우당길 130",
+    lat: 34.5614,
+    lng: 126.6152,
+    architect: "김상식",
+    completedYear: 2010,
+    awards: [
+      { category: "한국건축문화대상", label: "2011 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2011%2F10%2F26%2Fl391204201110261655120.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2011%2F10%2F26%2Fl391204201110261655120.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20111007_194%2Fseraphim5_1317965502464xjPun_JPEG%2F20110925-%25C0%25B1%25BC%25B1%25B5%25B5_%25C0%25AF%25B9%25B0%25C0%25FC%25BD%25C3%25B0%25FC_%25B3%25AA%25BF%25CD%25BC%25AD.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F011%2F2011%2F10%2F26%2Fl391204201110261654502.jpg&type=sc960_832"
+    ],
+    summary: "녹우당의 고즈넉한 품격을 해치지 않도록 땅속으로 낮게 스며든 역사 전시관.",
+    description:
+      "해남 윤씨 종가 녹우당과 비자나무 숲의 경관을 지키기 위해 전시 공간을 반지하로 배치하고 잔디 지붕과 돌담으로 마무리한 절제미의 극치입니다.",
+    highlight: "전통 한옥 녹우당으로 이어지는 조용한 돌담 진입로와 자연 속 지붕 경관을 함께 둘러보세요."
+  },
+  {
+    id: "seocheon-spring-village",
+    name: "서천 봄의 마을",
+    englishName: "Seocheon Spring Village",
+    region: "충남",
+    address: "충청남도 서천군 서천읍 군청로 23",
+    lat: 36.0772,
+    lng: 126.6915,
+    architect: "이흥재 (비드종합건축사사무소)",
+    completedYear: 2011,
+    awards: [
+      { category: "한국건축문화대상", label: "2012 한국건축문화대상 공공 대상 (대통령상)" }
+    ],
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20121108_60%2Fwoorikangsan_1352373917825XY3i4_JPEG%2F2230_10_03.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2F20121108_60%2Fwoorikangsan_1352373917825XY3i4_JPEG%2F2230_10_03.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAxNzAyMDdfOTYg%2FMDAxNDg2NDQ2NjA4NzYw.FqrptGHab6ee3it_XGU1JIOFBu1vawo0og2D52LrDHcg.BuoKBWsKfxNzXxJf2i65GVHceYChXX_MpMhrN5EsKiIg.JPEG.vide21%2Fseo6.jpg&type=sc960_832"
+    ],
+    summary: "도서관·복지관·청소년센터·광장을 하나의 열린 마을로 엮어낸 지방 공공복합건축 모범작.",
+    description:
+      "흩어져 있던 군민 편의시설을 한곳에 모아 낮은 처마와 넓은 중앙 광장으로 연결했습니다. 소도시 공공건축이 어떻게 일상의 중심이 될 수 있는지 보여주었습니다.",
+    highlight: "따뜻한 벽돌과 목재, 열린 광장으로 이어지는 친근한 마을형 배치를 살펴보세요."
   }
 ];

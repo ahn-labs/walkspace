@@ -146,7 +146,9 @@ const REGION_EN = {
   "경남": "Gyeongnam",
   "제주": "Jeju",
   "전북": "Jeonbuk",
-  "강원": "Gangwon"
+  "강원": "Gangwon",
+  "충남": "Chungnam",
+  "전남": "Jeonnam"
 };
 
 const AWARD_CAT_EN = {
@@ -406,6 +408,110 @@ const BUILDING_EN = {
     summary: "A poetic Jeju village house that carves open its roof to preserve centuries-old hackberry trees.",
     description: "Built gently around ancient trees and stone walls in Myeongwol-ri, Janwol exemplifies architecture that defers to nature with quiet grace.",
     highlight: "Look up where the trimmed roofline invites sky and tree branches directly into the courtyard."
+  },
+  "core-disassembly": {
+    name: "Core Disassembly System",
+    architect: "Yoon Han-jin · Han Seung-jae · Han Yang-gyu (FHHH Friends)",
+    address: "Seongsu-dong, Seongdong-gu, Seoul",
+    summary: "A bold Seongsu office that breaks open its central core to weave street vitality throughout the building.",
+    description: "Reinventing the typical enclosed office core by dispersing circulation along the perimeter, this headquarters turns everyday movement into lively architectural expression.",
+    highlight: "Notice how open stairways and activity animate the facade from the Seongsu street."
+  },
+  "hannam-cloud": {
+    name: "CLOUD Hannam",
+    architect: "Wi Jin-bok · Hong Seok-gyu (SI Group)",
+    address: "Hannam-dong, Yongsan-gu, Seoul",
+    summary: "Layered, cloud-like terraces opening light, air, and views across a dense Hannam hillside.",
+    description: "Through thoughtful voids and overlapping planes, CLOUD creates calm breathing room inside a bustling Seoul neighborhood.",
+    highlight: "Observe the delicate rhythm of stacked terraces catching changing daylight."
+  },
+  "lg-arts-center-seoul": {
+    name: "LG Arts Center Seoul",
+    architect: "Tadao Ando · Kim Tae-jip (Gansam)",
+    address: "136 Magokjungang-ro, Gangseo-gu, Seoul",
+    summary: "An 80-meter exposed concrete Tube by Tadao Ando uniting subway, park, and theater.",
+    description: "Cutting diagonally across the complex, the dramatic oval concrete corridor invites visitors and everyday strollers alike into a soaring play of light and perspective.",
+    highlight: "Walk the full length of the 80 m concrete Tube to feel its shifting geometry and light."
+  },
+  "seoul-seojin-school": {
+    name: "Seoul Seojin School",
+    architect: "Yoo Jong-soo · Kim Bin (SI Group)",
+    address: "64 Yangcheon-ro 55-gil, Gangseo-gu, Seoul",
+    summary: "A deeply humane special-needs school proving quiet dignity and warmth on a modest budget.",
+    description: "Filled with soft daylight, clear circulation, and calm materials, the school creates an inviting everyday home for students and teachers.",
+    highlight: "Experience the gentle proportions and sunlit courtyards along the main corridor."
+  },
+  "clio-hq": {
+    name: "CLIO Cosmetics HQ",
+    architect: "Lim Jae-yong (OCA Architects)",
+    address: "66 Wangsimni-ro, Seongdong-gu, Seoul",
+    summary: "A refined brick-and-glass headquarters opening generously toward Seoul Forest.",
+    description: "Reinterpreting Seongsu's brick industrial heritage in crisp contemporary lines, the building balances solid craft with airy park-facing lounges.",
+    highlight: "View the clean brick facade from Seoul Forest as warm evening light glows inside."
+  },
+  "busan-bukhang-marina": {
+    name: "Busan North Port Marina",
+    architect: "Junglim Architecture",
+    address: "24 Chungjang-daero area, Jung-gu, Busan",
+    summary: "An open waterfront landmark reconnecting Busan's historic harbor back to citizens.",
+    description: "Transforming a once-restricted port edge into a welcoming civic marina, sweeping horizontal decks maximize panoramic sea and bridge views.",
+    highlight: "Take in the waterfront facade paired with evening views of the Busan Harbor Bridge."
+  },
+  "bongsan-center": {
+    name: "Berry Very Good Bongsan Center",
+    architect: "Flo Architects",
+    address: "Bongsan Village, Yeongdo-gu, Busan",
+    summary: "A neighborhood regeneration hub breathing creative life into Yeongdo's hillside alleys.",
+    description: "Woven sensitively into steep village steps and overlooking Busan Harbor, the center invites residents and makers to share views and stories.",
+    highlight: "Look out over harbor cranes and cascading hillside roofs from the open terraces."
+  },
+  "millac-the-market": {
+    name: "Millac The Market",
+    architect: "LJL Architects · Ekwon Architects",
+    address: "56 Millaksubyeon-ro 17beon-gil, Suyeong-gu, Busan",
+    summary: "A vibrant cultural wharf framing Gwangan Bridge behind tiered indoor ocean-view seating.",
+    description: "Combining breezy warehouse steel and brick with expansive glazing, Millac The Market turns Busan's seafront into a year-round civic living room.",
+    highlight: "Sit on the wide stepped theater seating facing Gwangan Bridge at sunset."
+  },
+  "aloysius-base-1968": {
+    name: "Aloysius Base 1968",
+    architect: "Kim Hyung-jong",
+    address: "11 Gamcheon-ro, Seo-gu, Busan",
+    summary: "A beloved 1968 school reborn as a warm hub for education, culture, and community.",
+    description: "Preserving the original school frame while weaving in timber interiors, terraces, and urban gardens creates an inspiring model of adaptive reuse.",
+    highlight: "Notice the gentle dialogue between historic concrete corridors and warm new wood inserts."
+  },
+  "daum-space-dot-one": {
+    name: "Daum Space.1",
+    architect: "Cho Min-suk (Mass Studies)",
+    address: "242 Cheomdan-ro, Jeju City, Jeju",
+    summary: "An iconic Jeju headquarters crafted in volcanic-red exposed concrete evoking island oreums.",
+    description: "Blended with local volcanic scoria, the sweeping low-slung campus flows across the hillside like a natural geological formation.",
+    highlight: "Admire the sculpted red-toned concrete arches framed against Hallasan Mountain."
+  },
+  "lee-ungno-house": {
+    name: "Lee Ungno's House",
+    architect: "Cho Sung-ryong",
+    address: "61-7 Leeungno-ro, Hongbuk-eup, Hongseong, Chungnam",
+    summary: "A serene memorial museum translating master painter Lee Ungno's abstract spirit into quiet planes.",
+    description: "Rather than a loud monument, crisp white walls, lotus ponds, and the restored thatched birthplace rest harmoniously across rural fields.",
+    highlight: "Enjoy the calm reflection of white gallery walls across the lotus pond."
+  },
+  "gosan-yoon-seondo": {
+    name: "Gosan Yun Seondo Museum",
+    architect: "Kim Sang-sik",
+    address: "130 Nokudang-gil, Haenam-eup, Haenam, Jeonnam",
+    summary: "A restrained, half-buried heritage museum deferring gracefully to historic Nokudang.",
+    description: "Tucked beneath turf roofs and stone walls to protect the views of the historic residence and nutmeg grove, the museum exemplifies quiet reverence.",
+    highlight: "Walk the stone-walled approach linking the museum directly to traditional Nokudang."
+  },
+  "seocheon-spring-village": {
+    name: "Seocheon Spring Village",
+    architect: "Lee Heung-jae (VID Architects)",
+    address: "23 Guncheong-ro, Seocheon-eup, Seocheon, Chungnam",
+    summary: "A town-scale civic complex uniting library, welfare, and youth spaces around a sunny plaza.",
+    description: "Replacing scattered municipal buildings with one warm brick-and-timber village, the complex anchors everyday community life in Seocheon.",
+    highlight: "Notice the welcoming human scale and lively central plaza connecting every building."
   }
 };
 
