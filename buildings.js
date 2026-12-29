@@ -389,11 +389,11 @@ const BUILDINGS = [
     awards: [
       { category: "한국건축문화대상", label: "2022 한국건축문화대상 민간 대상 (대통령상)" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTU1%2FMDAxNjgxOTk0OTc1MDcx.dO0W7modRNRD8CSnu1DaIis65wBqvJt1J33bhy_AeUUg.mdjbFJDV8yBt967gv49ahoJVHIR01bvxdwT8XFhTomIg.JPEG.mochajava0%2F20230420%25A3%25DF170310.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjZfMjMz%2FMDAxNzAzNTU4NDA2OTU5.sDts3vUDJFjX_dO0ERM-WVj_6DpNR1LaADa3IKuuJf0g.TGty4c-cG-j4oE_iYzeJwUS2GB_WfzcYs43KPGJLqSsg.JPEG.designpress2016%2F1-01_%25BB%25EF%25BF%25EC%252B%25C8%25AB%25BC%25BA%25C1%25D8.jpg&type=sc960_832",
     photos: [
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTU1%2FMDAxNjgxOTk0OTc1MDcx.dO0W7modRNRD8CSnu1DaIis65wBqvJt1J33bhy_AeUUg.mdjbFJDV8yBt967gv49ahoJVHIR01bvxdwT8XFhTomIg.JPEG.mochajava0%2F20230420%25A3%25DF170310.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfNzEg%2FMDAxNjgxOTk0OTcyNTc0.0d9baDfoeMHYfO2bDEU-IoKMfp_4bWeeiS1606H0yH4g.zQhfJxVwIary_GW55usXYh81kNmN754W0tSQWtginCEg.JPEG.mochajava0%2F20230420%25A3%25DF165055.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTAx%2FMDAxNjgxOTk0OTczMDA1.KqhOLcn0K-kFDDg_t3_K0-Fcn-ReouD5k0DI53mrWagg.x4FESE011UoQENlafi3UVOrwV0BThnjfYKYNQN4gDnkg.JPEG.mochajava0%2F20230420%25A3%25DF170034.jpg&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjZfMjMz%2FMDAxNzAzNTU4NDA2OTU5.sDts3vUDJFjX_dO0ERM-WVj_6DpNR1LaADa3IKuuJf0g.TGty4c-cG-j4oE_iYzeJwUS2GB_WfzcYs43KPGJLqSsg.JPEG.designpress2016%2F1-01_%25BB%25EF%25BF%25EC%252B%25C8%25AB%25BC%25BA%25C1%25D8.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMjA4MjJfMTg3%2FMDAxNjYxMTc4MTA3NTI2.xXFm9HvwK2hkMaPfJDm5Ej-gVDYDEBtuiq8t2seX4oEg.4-9kw2bDNMt07uso2OwghDgLStrBNuDSq4A6hL3HhpUg.JPEG.artlife%2F23.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTU1%2FMDAxNjgxOTk0OTc1MDcx.dO0W7modRNRD8CSnu1DaIis65wBqvJt1J33bhy_AeUUg.mdjbFJDV8yBt967gv49ahoJVHIR01bvxdwT8XFhTomIg.JPEG.mochajava0%2F20230420%25A3%25DF170310.jpg&type=sc960_832"
     ],
     summary: "로봇·AI·클라우드 기술이 건물 인프라 자체에 녹아든 세계 최초 로봇 친화형 빌딩.",
     description:
@@ -833,11 +833,11 @@ const BUILDINGS = [
     awards: [
       { category: "부산다운 건축상", label: "2024 부산다운 건축상 대상" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTBfMTAw%2FMDAxNzQ2ODYxOTQwMTUw.CvfcfVmVB10gYlbPx97DB9rXcvwdqtmdtUFJFtaVESgg.I1dMDJVP0XK-K4jSuxedldsN89d2QfMXlyW9cUoWrrYg.JPEG%2F20.12p6.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDZfMTE3%2FMDAxNzA0NDk4NTM3NjM2.GXJkgDX5FvMaDlAKyJEPlzFIhVhaMPb0tljHS_RSfJ8g.HfFd0AFsI2Gn_nJF8tRO5qh5eaWO5DwBsEyMMbh1fQUg.JPEG.hyechon49%2F1704498537849.jpg&type=sc960_832",
     photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDAxMDZfMTE3%2FMDAxNzA0NDk4NTM3NjM2.GXJkgDX5FvMaDlAKyJEPlzFIhVhaMPb0tljHS_RSfJ8g.HfFd0AFsI2Gn_nJF8tRO5qh5eaWO5DwBsEyMMbh1fQUg.JPEG.hyechon49%2F1704498537849.jpg&type=sc960_832",
       "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTBfMTAw%2FMDAxNzQ2ODYxOTQwMTUw.CvfcfVmVB10gYlbPx97DB9rXcvwdqtmdtUFJFtaVESgg.I1dMDJVP0XK-K4jSuxedldsN89d2QfMXlyW9cUoWrrYg.JPEG%2F20.12p6.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F658%2F2024%2F10%2F16%2F0000086000_001_20241017030240067.jpg&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832"
     ],
     summary: "부산항의 바다와 도시를 다시 이어주는 열린 수변 랜드마크.",
     description:
