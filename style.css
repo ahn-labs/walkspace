@@ -1468,49 +1468,51 @@ body {
     font-size: 12px;
   }
 
-  /* 모바일 검색 + 뷰 전환 + 2x2 필터 */
+  /* 모바일 검색 + 뷰 전환 + 필터 (슬림 높이) */
   .toolbar {
-    padding: 10px;
-    gap: 8px;
-    margin-bottom: 12px;
+    padding: 7px 8px;
+    gap: 5px;
+    margin-bottom: 8px;
   }
 
   .toolbar-top {
     flex-direction: column;
     align-items: stretch;
-    gap: 8px;
+    gap: 5px;
   }
 
   .search-box {
-    min-height: 42px;
-    padding: 0 12px;
+    min-height: 36px;
+    padding: 0 10px;
   }
 
   .search-box input {
-    font-size: 15px; /* iOS 자동 줌 방지 */
+    padding: 6px 0;
+    font-size: 14px;
   }
 
   .view-switch {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    padding: 3px;
   }
 
   .switch-btn {
-    padding: 8px 10px;
-    font-size: 13px;
-    min-height: 36px;
+    padding: 5px 8px;
+    font-size: 12.5px;
+    min-height: 30px;
     text-align: center;
   }
 
   .filters {
     grid-template-columns: 1fr 1fr 1fr;
-    gap: 6px;
+    gap: 5px;
   }
 
   .select {
-    min-height: 40px;
-    padding: 7px 7px;
-    font-size: 12px;
+    min-height: 34px;
+    padding: 4px 6px;
+    font-size: 11.5px;
   }
 
   .visit-chips {
@@ -1522,15 +1524,16 @@ body {
   }
 
   .visit-chip {
-    padding: 6px 11px;
-    font-size: 12px;
+    padding: 4px 10px;
+    font-size: 11.5px;
     flex-shrink: 0;
   }
 
   /* 요약 바 */
   .summary-bar {
-    font-size: 12.5px;
-    margin-bottom: 12px;
+    font-size: 12px;
+    margin-bottom: 8px;
+    gap: 6px;
   }
 
   .progress-track {
@@ -1627,12 +1630,12 @@ body {
   }
 
   .kakao-map-panel {
-    min-height: 400px;
-    padding: 14px;
+    min-height: 290px;
+    padding: 10px;
   }
 
   .kakao-sdk-map {
-    height: 420px;
+    height: 290px;
   }
 
   .map-footer {
