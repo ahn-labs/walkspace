@@ -174,11 +174,11 @@ const BUILDINGS = [
     awards: [
       { category: "한국건축문화대상", label: "2026 한국건축문화대상 공공 대상 (대통령상)" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F018%2F2024%2F08%2F22%2F0005816953_001_20240822111611002.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjhfNjcg%2FMDAxNzkzMTgyODc3OTQ1.topwADP3u1g0BB3YhBzJfEzmZPHBjLOG1O5bJ2_FNWsg.s7Avx2VLK6UMco3P7mSuJPyFFd30wIhNg7vO5WGBEbUg.JPEG%2FKakaoTalk_20261028_191806328_06.jpg&type=sc960_832",
     photos: [
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F018%2F2024%2F08%2F22%2F0005816953_001_20240822111611002.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMDA3MDFfMjI3%2FMDAxNTkzNTc2MjMwMDI0.fTiGGqKzhO9cVJVDLaGyBQzIq2BwsDAC4cLxoPjSS9cg.3X3ElaRdkBXkVIcWHnkOTUn-T1yUJkn4_WElPqYHvVEg.PNG.hkc0929%2F202006301334247230227-2-144159.png&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5138%2F2021%2F09%2F27%2F0000321477_001_20210927142012944.png&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjhfNjcg%2FMDAxNzkzMTgyODc3OTQ1.topwADP3u1g0BB3YhBzJfEzmZPHBjLOG1O5bJ2_FNWsg.s7Avx2VLK6UMco3P7mSuJPyFFd30wIhNg7vO5WGBEbUg.JPEG%2FKakaoTalk_20261028_191806328_06.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjEwMjhfMTIw%2FMDAxNzkzMTgyODgwMjA4.88VFgj_UFYucDLj48mOk7CU8GELf0vksoY7WhZwyFBcg.0e1Uvb33ZAjfl6XM4rUoUFZPmKHitbU5cpDtS3D8VZUg.JPEG%2FKakaoTalk_20261028_191806328_01.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F629%2F2026%2F03%2F12%2F202667331773300302_20260312170510458.jpg&type=sc960_832"
     ],
     summary: "금나래중앙공원의 지형과 수목을 품고 서남권 시민과 소통하는 열린 미술관.",
     description:
@@ -294,11 +294,11 @@ const BUILDINGS = [
     awards: [
       { category: "한국건축문화대상", label: "2024 한국건축문화대상 민간 대상 (대통령상)" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA3MzFfMTQg%2FMDAxNzUzOTM1ODA1MTA4.G8s4x5w-VyAGeEaNR1tOpIPxbAAVuXZU6QLYyER-oJwg.s1-3U3haXgLm8i-rE0Ylc2faHj2cVGr4_YgQ8nORVcUg.JPEG%2FKakaoTalk_20250614_230119945.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTVfMTcz%2FMDAxNzU3OTAxMzI1MDM5.NB2dV5oG9GM0rLEvVCXo_PaR-O4xu4z2Qklipid56rYg.cKlrky2eXXi4A7fnQ-cknxv52XqWz3UroqtPPbS0HT8g.JPEG%2F08.jpg&type=sc960_832",
     photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA5MTVfMTcz%2FMDAxNzU3OTAxMzI1MDM5.NB2dV5oG9GM0rLEvVCXo_PaR-O4xu4z2Qklipid56rYg.cKlrky2eXXi4A7fnQ-cknxv52XqWz3UroqtPPbS0HT8g.JPEG%2F08.jpg&type=sc960_832",
       "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA3MzFfMTQg%2FMDAxNzUzOTM1ODA1MTA4.G8s4x5w-VyAGeEaNR1tOpIPxbAAVuXZU6QLYyER-oJwg.s1-3U3haXgLm8i-rE0Ylc2faHj2cVGr4_YgQ8nORVcUg.JPEG%2FKakaoTalk_20250614_230119945.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDhfODIg%2FMDAxNzU0NjIwOTM3Mjc2.qrqfQW23xLQE_HKe_537dsz8TA6dJOJLYxToOwNKQBwg.ey3ZEzyTya1wDX4FMwDe3fuUO_g4c3atxorO90Jl-94g.JPEG%2F20250529_163754.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F001%2F2024%2F10%2F29%2FAKR20241029056000003_01_i_P4_20241029110124962.jpg&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA4MDhfODIg%2FMDAxNzU0NjIwOTM3Mjc2.qrqfQW23xLQE_HKe_537dsz8TA6dJOJLYxToOwNKQBwg.ey3ZEzyTya1wDX4FMwDe3fuUO_g4c3atxorO90Jl-94g.JPEG%2F20250529_163754.jpg&type=sc960_832"
     ],
     summary: "크고 작은 건축물 군집이 자연환경과 조화를 이루며 지속가능성을 담아낸 공장 건축.",
     description:
@@ -389,10 +389,11 @@ const BUILDINGS = [
     awards: [
       { category: "한국건축문화대상", label: "2022 한국건축문화대상 민간 대상 (대통령상)" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjZfMTkw%2FMDAxNzAzNTYzNDcyMDAw.b84Z1CkwNJGn2gjCRO1Gcp7fPXuaUC3fH4y3n5oJGOAg.PTkIC6hi5umEqTqlxc1q5GlaUJl6jqhVKQMnqHNngQIg.JPEG.designpress2016%2F2-07_%25C0%25AF%25B7%25A6%252B%25B0%25AD%25B9%25CE%25B1%25B8.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTU1%2FMDAxNjgxOTk0OTc1MDcx.dO0W7modRNRD8CSnu1DaIis65wBqvJt1J33bhy_AeUUg.mdjbFJDV8yBt967gv49ahoJVHIR01bvxdwT8XFhTomIg.JPEG.mochajava0%2F20230420%25A3%25DF170310.jpg&type=sc960_832",
     photos: [
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzEyMjZfMTkw%2FMDAxNzAzNTYzNDcyMDAw.b84Z1CkwNJGn2gjCRO1Gcp7fPXuaUC3fH4y3n5oJGOAg.PTkIC6hi5umEqTqlxc1q5GlaUJl6jqhVKQMnqHNngQIg.JPEG.designpress2016%2F2-07_%25C0%25AF%25B7%25A6%252B%25B0%25AD%25B9%25CE%25B1%25B8.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzAxMDRfMTE1%2FMDAxNjcyODI5NjUzMTE5.1fdidhBFu_KbyYNbicd0oBuDcKmhu8gmnzePxXzut0kg.WOk9QTyP0BUnkVAe1Ux9r5-AsiRLCsBhe5ir3DycTPgg.JPEG.scv5319%2FK-042.jpg&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTU1%2FMDAxNjgxOTk0OTc1MDcx.dO0W7modRNRD8CSnu1DaIis65wBqvJt1J33bhy_AeUUg.mdjbFJDV8yBt967gv49ahoJVHIR01bvxdwT8XFhTomIg.JPEG.mochajava0%2F20230420%25A3%25DF170310.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfNzEg%2FMDAxNjgxOTk0OTcyNTc0.0d9baDfoeMHYfO2bDEU-IoKMfp_4bWeeiS1606H0yH4g.zQhfJxVwIary_GW55usXYh81kNmN754W0tSQWtginCEg.JPEG.mochajava0%2F20230420%25A3%25DF165055.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMzA0MjBfMTAx%2FMDAxNjgxOTk0OTczMDA1.KqhOLcn0K-kFDDg_t3_K0-Fcn-ReouD5k0DI53mrWagg.x4FESE011UoQENlafi3UVOrwV0BThnjfYKYNQN4gDnkg.JPEG.mochajava0%2F20230420%25A3%25DF170034.jpg&type=sc960_832"
     ],
     summary: "로봇·AI·클라우드 기술이 건물 인프라 자체에 녹아든 세계 최초 로봇 친화형 빌딩.",
     description:
@@ -832,11 +833,11 @@ const BUILDINGS = [
     awards: [
       { category: "부산다운 건축상", label: "2024 부산다운 건축상 대상" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTBfMTAw%2FMDAxNzQ2ODYxOTQwMTUw.CvfcfVmVB10gYlbPx97DB9rXcvwdqtmdtUFJFtaVESgg.I1dMDJVP0XK-K4jSuxedldsN89d2QfMXlyW9cUoWrrYg.JPEG%2F20.12p6.jpg&type=sc960_832",
     photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNTA1MTBfMTAw%2FMDAxNzQ2ODYxOTQwMTUw.CvfcfVmVB10gYlbPx97DB9rXcvwdqtmdtUFJFtaVESgg.I1dMDJVP0XK-K4jSuxedldsN89d2QfMXlyW9cUoWrrYg.JPEG%2F20.12p6.jpg&type=sc960_832",
       "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5017%2F2024%2F10%2F17%2F0000387899_002_20241017132007636.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F658%2F2024%2F10%2F16%2F0000086000_001_20241017030240067.jpg&type=sc960_832",
-      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5202%2F2024%2F04%2F09%2F0000291578_001_20240409142005977.jpg&type=sc960_832"
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F658%2F2024%2F10%2F16%2F0000086000_001_20241017030240067.jpg&type=sc960_832"
     ],
     summary: "부산항의 바다와 도시를 다시 이어주는 열린 수변 랜드마크.",
     description:
@@ -1479,7 +1480,12 @@ const BUILDINGS = [
     awards: [
       { category: "한국건축가협회상", label: "2021 한국건축가협회상" }
     ],
-    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA2MDNfMzcg%2FMDAxNzgwNDk1NzY1NDUx.pS-z9jbacmEdjRnsaSzfK8LLlipSuIeffBqLNef2sPQg._DTPqPkc18-25tIXUt-KFeGAcwLyYR0349de-6B-lQgg.PNG%2F%25C0%25CE%25BF%25D5%25BB%25EA_%25BD%25A3%25BC%25D3%25BD%25B0%25C5%25CD.png&type=sc960_832",
+    photo: "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5784%2F2022%2F01%2F06%2F0000002687_002_20220106091203447.jpg&type=sc960_832",
+    photos: [
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fimgnews.naver.net%2Fimage%2F5784%2F2022%2F01%2F06%2F0000002687_002_20220106091203447.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNDEyMTJfMjM1%2FMDAxNzMzOTk1OTUyNDI1.9b8daV7ELdObIzo4-9x7HklzpeMbyRcPW74-woPk2fMg.JhSe4njLwRtK1_EvN2Gyt58rXiYpL0GM7W3Uz3tn2mEg.JPEG%2FSE-ba60c2e7-5d7d-48de-9d4d-7804c8f89708_%25281%2529.jpg&type=sc960_832",
+      "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyMTEyMzBfMTkw%2FMDAxNjQwODUwNTEwOTU0.LFJYNPDPGRYG2XdnSADkJGAJCFYtkRSWXrEKz9pw0_4g.Vn2AoPUIa5kVxSgStpfe-54AX-iHwsSUGAhggv_MfiUg.JPEG.youngbly%2FIMG_0648.jpg&type=sc960_832"
+    ],
     summary: "군사 초소였던 콘크리트 벙커 위에 따뜻한 목조 서재를 얹어 서울을 내려다보는 숲속 쉼터.",
     description:
       "분단과 통제의 흔적이었던 인왕산 3분초를 철거하는 대신, 그 위에 정교한 목조 지붕과 열린 창을 더해 시민들이 사색하고 쉬는 공간으로 재생했습니다.",
